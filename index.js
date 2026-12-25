@@ -38,10 +38,17 @@ for (const T of document.querySelectorAll('.town')) {
   new ResizeObserver(draw).observe(T); draw();
   if (sp.matches) addEventListener('scroll', () => { const y = innerHeight * .62; let k = -1; li.forEach((l, i) => { if (l.getBoundingClientRect().top <= y) k = i; }); if (k >= 0) on(k); }, {passive: true});
 }
-// 名前かよみがなで一覧を絞る。区切りは、当てはまる人がいる潮流だけ残す
-const F = document.querySelector('.find input'), strip = s => s.replace(/\s/g, '');
-F.addEventListener('input', () => { const w = strip(F.value); let g = null, n = 0;
-  for (const l of PP.children) { if (l.classList.contains('gh')) { g = l; l.hidden = !!w; continue; } const hit = !w || strip(l.querySelector('.nm').textContent).includes(w); l.hidden = !hit; if (hit) { n++; if (g) g.hidden = false; } }
-  F.nextElementSibling.textContent = w ? n + '人' : ''; });
+// 名前かよみがなで一覧を絞り、選んだ順に並べる。潮流の区切りは、潮流の順で全員を出すときだけ示す
+const F = document.querySelector('.find input'), strip = s => s.replace(/\s/g, ''), O = document.querySelector('.find select'), ALL = [...PP.children];
+function list() {
+  const w = strip(F.value), v = O.value, val = l => +l.dataset.k.split(',')[v], kana = l => l.querySelector('small').textContent; let g = null, n = 0;
+  PP.append(...(v === '' ? ALL : [...ALL].sort((a, b) => a.classList.contains('gh') || b.classList.contains('gh') ? b.classList.contains('gh') - a.classList.contains('gh') : v === 'k' ? kana(a).localeCompare(kana(b), 'ja') : v < 2 ? val(a) - val(b) : val(b) - val(a))));
+  for (const l of PP.children) {
+    if (l.classList.contains('gh')) { g = l; l.hidden = !!w || v !== ''; continue; }
+    const hit = !w || strip(l.querySelector('.nm').textContent).includes(w); l.hidden = !hit; l.querySelector('.sv').textContent = {2: '満' + val(l) + '歳', 3: '住まい ' + val(l) + 'か所', 4: '作品 ' + val(l) + '点'}[v] || '';
+    if (hit) { n++; if (g && v === '') g.hidden = false; } }
+  F.nextElementSibling.textContent = w ? n + '人' : '';
+}
+F.addEventListener('input', list); O.addEventListener('change', list); if (O.value || F.value) list();
 // 押した人の肖像が、人物のページの肖像まで移動して見える
 for (const a of document.querySelectorAll('.ppl a')) a.addEventListener('click', () => { for (const i of document.querySelectorAll('.ppl img')) i.style.viewTransitionName = ''; a.querySelector('img').style.viewTransitionName = 'face'; });

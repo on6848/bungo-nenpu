@@ -1,5 +1,5 @@
 :root{--ink:#1f2328;--sub:#5b6470;--line:#d9dde2;--pale:#f4f5f6;--mark:#1f4e79;--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP",serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*{box-sizing:border-box}html{scroll-padding-top:16px}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.8 "Hiragino Sans","Yu Gothic UI","Noto Sans JP","Noto Sans CJK JP",sans-serif;-webkit-text-size-adjust:100%}
 a{color:inherit;text-decoration-color:#a9b2bc;text-underline-offset:3px}a:hover{text-decoration-color:var(--mark)}a:focus-visible,summary:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
 main{max-width:1240px;margin:0 auto;padding:0 28px}h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}small{font-size:.8em;color:var(--sub)}p{margin:0}img{display:block;max-width:100%}
@@ -75,23 +75,18 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .era-box{margin:8px 0 4px calc(var(--d) + var(--n) + 14px);background:var(--pale);border-radius:6px;padding:10px 14px;font-size:13px;line-height:1.65;color:#434b55}.eg+.eg{margin-top:8px}.eg>p{display:flex;align-items:center;gap:6px;font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--sub)}.eg .ic{width:16px;height:16px}.eg ul{list-style:none;margin:2px 0 0;padding:0}.eg li{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px}.eg li time{color:var(--sub);font-variant-numeric:tabular-nums}.eg li b{margin-right:8px;color:var(--ink)}.eg li a{margin-left:8px;font-size:11px;color:var(--sub)}
 .noctx .era-box{display:none}.ctx{display:flex;gap:8px;align-items:center;font-size:14px;margin:0 0 4px;cursor:pointer;width:max-content}.noctx .yr:not(:has(ol li)){display:none}
 @media(max-width:860px){.person .top{position:static;height:auto;padding-top:12px;padding-bottom:12px}.here{display:none}.person .yr>h2{top:34vh}.maps{top:0;height:34vh}.person{scroll-padding-top:36vh}.era-box{margin-left:calc(var(--d) + var(--n) - 24px)}.eg li{display:block}.eg li time{margin-right:6px}}
-/* 読み込みと画面遷移の動き。動きを減らす設定では出さない */
+/* 動かすのは 4 か所だけ：一生の図の帯、潮流の図の帯、押した人の肖像の移動、読んだ位置の線。文字・写真・一覧は動かさない */
 @media(prefers-reduced-motion:no-preference){
 @view-transition{navigation:auto}
+::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation:none}::view-transition-old(root){display:none}
 .person .face{view-transition-name:face}
-@keyframes rise{from{opacity:0;translate:0 16px}}@keyframes grow{from{transform:scaleX(0)}}@keyframes pop{from{opacity:0;scale:.2}}@keyframes photo{from{opacity:0;clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
-.home h1{animation:rise .6s ease-out backwards}.lead,.jump{animation:rise .6s .12s ease-out backwards}
-.hero>div>*{animation:rise .5s ease-out backwards}.hero>div>:nth-child(2){animation-delay:.08s}.hero>div>:nth-child(3){animation-delay:.16s}.hero>div>:nth-child(n+4){animation-delay:.24s}
-.face{animation:photo .7s ease-out backwards}
-.trend .bar i{transform-origin:left;animation:grow .7s cubic-bezier(.2,.7,.2,1) backwards}.trend li .bar i{animation-delay:calc(var(--i) * 35ms + .2s)}
-.life rect{transform-box:fill-box;transform-origin:left;animation:grow .5s calc(var(--d) * .9 + .25s) ease-out backwards}.life circle{transform-box:fill-box;transform-origin:center;animation:pop .35s calc(var(--d) * .9 + .45s) ease-out backwards}
-@supports ((animation-timeline:view()) and (animation-range:entry)){
-.it,.era-box,.ph,.town li{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 110px}
-.ppl .bar i{transform-origin:left;animation:grow linear backwards;animation-timeline:view();animation-range:entry 0% cover 25%}
-body.person::after{content:"";position:fixed;left:0;top:0;width:100%;height:3px;z-index:1001;background:var(--mark);transform-origin:left;animation:grow linear;animation-timeline:scroll()}}
+@keyframes grow{from{transform:scaleX(0)}}
+.trend .bar i{transform-origin:left;animation:grow .6s ease-out backwards}
+.life rect{transform-box:fill-box;transform-origin:left;animation:grow .6s ease-out backwards}
+@supports (animation-timeline:scroll()){body.person::after{content:"";position:fixed;left:0;top:0;width:100%;height:3px;z-index:1001;background:var(--mark);transform-origin:left;animation:grow linear;animation-timeline:scroll()}}
 }
 .home h1{font-size:clamp(34px,7.6vw,88px);word-break:keep-all}
-.k好 .nd{border-color:var(--mark);border-width:2px}.k好 .nd .ic{stroke:var(--mark)}.kd{font-size:12px;font-weight:700;color:var(--mark);margin-right:8px}
+.k好 .nd{border-color:var(--mark);border-width:2px}.k好 .nd .ic{stroke:var(--mark)}
 
 /* 戦争の期間（赤茶の帯）と、時代の区切りの出来事 */
 .axis div.sp{display:block}.axis div{height:84px}.axis .wars,.axis .marks{position:absolute;left:0;right:0;margin:0;height:18px}.axis .wars{top:45px}.axis .marks{top:65px}
@@ -107,3 +102,12 @@ body.person::after{content:"";position:fixed;left:0;top:0;width:100%;height:3px;
 @media(max-width:860px){.ppl .bar i{height:12px;padding:15px 0 0;overflow:visible;justify-content:flex-start;align-items:flex-start;color:var(--ink);font-size:11px;line-height:1.2;white-space:nowrap;background-clip:border-box;box-sizing:border-box}.ppl .bar em+em::before{content:"〜"}}
 .nm small{word-break:keep-all;line-height:1.5}
 .k写 img{width:110px;height:140px;object-fit:cover;display:block;margin:6px 0 4px}.k写 .lic{font-size:11.5px}
+.ao{display:inline-grid;place-items:center;width:40px;height:32px;margin:-6px 0 -6px 6px;vertical-align:middle}.ao svg{width:27px;height:23px;fill:none;stroke:var(--mark);stroke-width:1.5;stroke-linejoin:round}.ao:hover,.ao:focus-visible{background:#eaeff6;border-radius:6px}.src p{font-size:13px;color:var(--sub)}
+.wd{display:block;font:13px/20px "Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif}.wd>span{margin-right:14px;white-space:nowrap}.wd svg{margin-right:5px;vertical-align:middle}.wo{stroke:#1f4e79;stroke-width:3}.wn{stroke:#1f2328;stroke-width:2;stroke-dasharray:5 4}
+.wards{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.wards figure{margin:0}.wards figcaption{font-weight:700;margin-bottom:8px}.wards svg{width:100%;height:auto;display:block}.wards .o path{fill:#f4f5f6;stroke:#8b95a0;stroke-width:1.5}.wards .w path{fill:none;stroke:#1f2328;stroke-width:4;stroke-linejoin:round}.wards text{font-size:21px;font-weight:700;text-anchor:middle;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:4px}.wards .n{font-size:18px;font-weight:400;fill:#57606a}.cb{fill:none;stroke:#1f4e79;stroke-width:2.5;stroke-dasharray:8 6}
+.wk{display:flex;flex-wrap:wrap;gap:4px 24px;margin:6px 0 16px;font-size:14px}.wk svg{vertical-align:middle;margin-right:6px}.wk .o{stroke:#8b95a0;stroke-width:1.5}.wk .w{stroke:#1f2328;stroke-width:4}.wk .n{color:#57606a}
+@media(max-width:860px){.wards{grid-template-columns:1fr;gap:28px}.maps{padding-bottom:46px}}
+.pt.pv{z-index:590!important}.pt.pv::before{background:#b4cde2;border-color:#1f4e79}
+.wards .sm text{font-size:19px}.wards .sm .n{font-size:16px}
+.find label{display:inline-flex;gap:8px;align-items:center;font-size:14px}.find select{font:inherit;font-size:16px;padding:7px 8px;border:1px solid #8b95a0;border-radius:4px;background:#fff;color:var(--ink)}.sv:empty{display:none}.nm .sv{color:var(--mark);font-weight:700;font-size:13px}
+.find{flex-wrap:wrap}.find label{white-space:nowrap}.find>span:empty{display:none}
