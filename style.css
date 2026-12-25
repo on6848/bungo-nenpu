@@ -82,7 +82,6 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .person .face{view-transition-name:face}
 @keyframes grow{from{transform:scaleX(0)}}
 .trend .bar i{transform-origin:left;animation:grow .6s ease-out backwards}
-.life rect{transform-box:fill-box;transform-origin:left;animation:grow .6s ease-out backwards}
 @supports (animation-timeline:scroll()){body.person::after{content:"";position:fixed;left:0;top:0;width:100%;height:3px;z-index:1001;background:var(--mark);transform-origin:left;animation:grow linear;animation-timeline:scroll()}}
 }
 .home h1{font-size:clamp(34px,7.6vw,88px);word-break:keep-all}
@@ -114,3 +113,4 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .k店 .nd{border-color:var(--mark);border-width:2px}.k店 .nd .ic{stroke:var(--mark)}.it .ph{margin:10px 0 6px;max-width:300px}.it .ph img{max-height:260px}
 .it .plot{border:1.5px solid #8b95a0;border-radius:6px;padding:8px 14px;margin:6px 0;font-size:15px;line-height:1.7}.plot svg{width:18px;height:18px;margin-right:6px;vertical-align:-3px;fill:none;stroke:var(--mark);stroke-width:1.8;stroke-linejoin:round}
 .k小>div>p.plot:first-of-type{display:block;font-size:14px;color:inherit}
+.life rect.b0{fill:#fff;stroke:#4a5561}.life text.b0{fill:var(--ink)}

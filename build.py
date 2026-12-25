@@ -194,7 +194,7 @@ STAY = (('勾留|収監|検挙|警察署', '{}で勾留される'), ('勤労動�
 # 住まいのうち、自分の家を構えていない住み方。所在を述べる最初の文だけで判定する（後の文は次の住まいや前の住まいを述べることがある）
 LODGE = (('仮寓|仮住', '{}に仮住まい'), ('居候|同宿|寄寓|身を寄せ|下宿に落ち着|(?:家|宅|方)に[^。、]{0,4}同居', '{}に身を寄せる'), ('(?<!学)寮|寄宿舎(?!向き)', '{}の寮に入る'), ('寄宿', '{}に寄宿'), ('下宿', '{}に下宿'), ('療養|静養', '{}で療養'), ('旅館(?![^。、]{0,4}(?:わき|裏|主人))|ホテル|滞在', '{}に滞在'))
 def lodge(s):
-    t = clean(s.get('detail')).split('。')[0]; a = s.get('end') and s['end'] - s['start']
+    t = re.sub('（.*?）', '', clean(s.get('detail')).split('。')[0]) if '寄宿舎向き' in (s.get('detail') or '') else clean(s.get('detail')).split('。')[0]; a = s.get('end') and s['end'] - s['start']
     f = next((f for k, f in LODGE if re.search(k, t)), None)
     if not f and re.search(r'約\d+日', t + (s.get('start_note') or '') + (s.get('end_note') or '')): f = '{}に滞在'
     if not f and a and a < .17: f = '{}に住む'   # 2 か月以内で住み方が分からない住まいは、移住とも滞在とも決めない
@@ -231,6 +231,7 @@ def moved(n, s, h, t):
     v = re.search('(へ|に)(転居|移住|戻る)$', h) or re.search('()(転居)$', h); u = [u for u in P[n] if u['kind'] == '居住' and u['start'] < s['start']]
     if not v or not u or not t or h.endswith('住まいに戻る'): return t
     u = max(u, key=lambda u: u['start']); p = place(s)
+    if u['area'] == '東京（町名不明）': return t   # 前の住所が分からない
     if not (h.endswith('内で転居') or u.get('end') and s['start'] - u['end'] < .2): return t   # 前の住まいから続けて移ったときだけ「どこから」を書く
     fr = place(u) if place(u) != p else town_name(u) if not h.endswith('内で転居') and town_name(u) else addr(u)
     if not NOUN(fr) or f'{fr}から' in t: return t
@@ -259,18 +260,28 @@ def lifebar(n, ev):
         for t0, t1, lab, href in sorted(items):
             k = next((i for i, z in enumerate(L) if z <= t0 + .01), None)
             if k is None: L.append(0); k = len(L) - 1
-            L[k] = max(t1, t0 + .35); yield k, t0, t1, lab, href
+            L[k] = max(t1, t0 + .1); yield k, t0, t1, lab, href
         rows.append(len(L))
     mk = lambda t, h: f'#y{int(t)}'
     st = [(s['start'], s['end'] or s['start'] + .3, place(s), '') for s in P[n] if s['kind'] == '居住']
+    t = a; free = []   # 住まいの記録がない期間には、従軍・洋行・帰省などの滞在先を白い帯で入れる
+    for x0, x1, *_ in sorted(st):
+        if x0 - t > .05: free.append((t, x0))
+        t = max(t, x1)
+    if b - t > .05: free.append((t, b))
+    for f0, f1 in free:
+        c = f0
+        for s in sorted((s for s in P[n] if s['kind'] != '居住' and s['start'] < f1 and (s['end'] or s['start'] + .1) > f0), key=lambda s: s['start']):
+            x0, x1 = max(c, s['start']), min(f1, s['end'] or s['start'] + .1)
+            if x1 - x0 > .02: st.append((x0, x1, place(s), 'b0')); c = x1
     sc = [(fy(m['from']), fy(m['to']) if m.get('to') else fy(m['from']) + 1, x['org'], '') for x in DD['orgs'] for m in x['members'] if m['name'] == n and m.get('from') and not m.get('unverified')]
     gr = [(fy(m['from']), min(b, fy(m['to'])) if m.get('to') else fy(m['from']) + 1, x['group'], '') for x in A['groups'] for m in x['members'] if m['name'] == n and m.get('from') and not m.get('unverified')]
     for lab, it, cl in (('住まい', st, 'b1'), ('学校・仕事', sc, 'b2'), ('会・雑誌', gr, 'b3')):
         if not it: continue
         g = ''
-        for k, t0, t1, tx, _ in lanes(it):
+        for k, t0, t1, tx, c_ in lanes(it):
             w = max(3, X(t1) - X(t0) - 1.5); yy = y + k * 20; cut = int((w - 6) / 11.5); s = tx if len(tx) <= cut else (tx[:max(0, cut - 1)] + '…' if cut >= 3 else '')
-            g += f'<a href="{mk(t0, 0)}"><title>{e(tx)}（{span(t0, t1)}）</title><rect style="--d:{X(t0) / 1110:.2f}s" class="{cl}" x="{X(t0):.1f}" y="{yy}" width="{w:.1f}" height="17" rx="2"/>' + (f'<text x="{X(t0) + 4:.1f}" y="{yy + 13}" class="in {cl}">{e(s)}</text>' if s else '') + '</a>'
+            g += f'<a href="{mk(t0, 0)}"><title>{e(tx)}（{span(t0, t1)}）</title><rect class="{c_ or cl}" x="{X(t0):.1f}" y="{yy}" width="{w:.1f}" height="17" rx="2"/>' + (f'<text x="{X(t0) + 4:.1f}" y="{yy + 13}" class="in {c_ or cl}">{e(s)}</text>' if s else '') + '</a>'
         o += f'<text x="0" y="{y + 13}" class="rl">{lab}</text>{g}'; y += rows[-1] * 20 + 10
     for lab, k in (('作品', '作'), ('交流', '交')):
         it = [x for x in ev if x[1] == k]
