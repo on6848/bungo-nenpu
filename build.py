@@ -396,20 +396,28 @@ def inside(g, R):   # 点が多角形の中にあるか
         for (a, b), (y, z) in zip(q, q[1:]):
             if (b > g[1]) != (z > g[1]) and g[0] < (y - a) * (g[1] - b) / (z - b) + a: c = not c
     return c
-WARDS = json.load(open(f'{H}/wards.json', encoding='utf-8')) if os.path.exists(f'{H}/wards.json') else {}; USED = {}
+WARDS = json.load(open(f'{H}/wards.json', encoding='utf-8')) if os.path.exists(f'{H}/wards.json') else {}
+BD = json.load(open(f'{H}/bounds.json', encoding='utf-8')) if os.path.exists(f'{H}/bounds.json') else {'at': {}, 'g': []}; NOW = '20230101'
+LATE = '19701001 19751001 19801001 19851001 19951001 20001001 20050101 20100329 20150101 20200101 20230101'.split()
+def snap(t, code):
+    """時点 t（年の小数）に使う境界の日付。市町村の変更は 4 月 1 日が多いので、3 月までは前の年末、4 月からはその年末の境界にする。東京市が 35 区になったのは 1932 年 10 月 1 日"""
+    y = int(t)
+    if t < 1920.25: return '19200101'
+    if t < 1970.75: y -= t - y < (.75 if code == 13 and y == 1932 else .25); return f'{min(y, 1968)}1231'
+    return [d for d in LATE if int(d[:4]) + (int(d[4:6]) - 1) / 12 <= t][-1]
+TK = lambda s: bool(geo(s)) and inb(geo(s), TOKYO) and s.get('pref') not in ('千葉県', '埼玉県', '神奈川県')
+VAGUE = re.compile('・|航海|^(九州|南九州|信州|伊豆|北海道|関東|関西|飛騨|四国|京阪神|水郷|瀬戸内海|薩摩半島|小笠原|富士山|富士の裾野|赤城山|榛名山|駒ヶ岳|布良|由良|東山温泉|黒川発電所|黒髪村|川岸村|千倉|御坂峠|西灘|九十九里|助川|湊町|芦原温泉)')   # 広い範囲を指す地名と、代表点が当時の村の境界の外にある地名。境界を出さない
 def ward(s):
-    """東京の住まいが、当時どの区・町村にあり、今どの区市にあるか。境界は 1920 年と 2024 年。区ができる前（1878 年 11 月より前）の当時の名前は出さない"""
-    g = geo(s)
-    if not WARDS or not g or not inb(g, (35.4, 138.9, 35.95, 139.95)): return None
-    find = lambda k: next((n for n, v in WARDS[k].items() if inside(g, v['g'])), None); t = s['start']; now = find('now')
-    if not now: return None
-    k, old = ('w35', find('w35')) if 1932.75 <= t < 1947.2 else ('old', None)
-    if not old and 1878.84 <= t < 1947.2: k, old = 'old', find('old')
-    lab = old or ''
-    if old and k == 'old' and '郡' in old and not int(WARDS['old'][old]['a'][:4]) <= t < int((WARDS['old'][old]['z'] or '9999')[:4]): lab = old[:-1]   # 町村制の種別が変わる前後は「町」「村」を付けない
-    for q, m in ((k, old), ('now', now)):
-        if m: USED[f'{q}|{m}'] = WARDS[q][m]['g']
-    return [f'{k}|{old}' if old else '', lab, f'now|{now}', now]
+    """当時どの市区町村にあり、今どこにあるか。境界は bounds.py が作る。年ごとの境界がない時期は「当時」と書かず、使った境界の年を書く"""
+    g = geo(s); at = lambda d: BD['at'].get(f'{g[0]},{g[1]}|{d}'); now = g and at(NOW)
+    if not now or not TK(s) and VAGUE.search(place(s)) or re.search('・|ほか', s.get('pref') or ''): return None
+    t = s['start']; tk = TK(s); d = snap(t, 13 if tk else 0); old = at(d) if t >= 1889.25 or tk and t >= 1878.84 else None
+    if old and not tk:   # 市の代表点は、当時の市街の外にあることがある。地名が今の市の名と同じで、当時の町村名が本文にもないときは、当時の名前を出さない
+        c, m = (re.sub('[市町村区]$', '', x[0].split('郡')[-1]) for x in (old, now)); q = place(s)
+        if q == '花巻' and t < 1929.27 or c != m and q.startswith(m) and c not in f"{q}{s.get('detail')}{s.get('note')}": old = None   # 花巻町と花巻川口町の境は、データと生家の記録が合わない
+    if not old: return [None, '', now[1], now[0]]
+    same = 1920 <= t < 1969 or tk and re.fullmatch('..?.?区', old[0]) and t < 1920   # 東京の 15 区の境界は 1920 年まで大きく変わらない
+    return [old[1], f"{'当時' if same else d[:4] + '年'} {old[0]}", now[1], now[0]]
 def region(g): return '' if inb(g, JP) else 'アメリカ' if g[1] < -30 else 'ヨーロッパ' if g[0] > 34 and g[1] < 45 else '中東' if g[1] < 60 else 'アジア'   # 海外の地域。国内は空
 HEAD = '<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content="{d}"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:image" content="https://on6848.github.io/bungo-nenpu/og.png?v={v}"><meta name="twitter:card" content="summary_large_image">{x}<link rel="stylesheet" href="{r}style.css"></head>'.replace('{v}', __import__('hashlib').md5(open(f'{H}/og.png', 'rb').read()).hexdigest()[:6])   # カバー画像を変えたら URL も変え、共有先に残る古い画像を使わせない
 def extra_json(f):
@@ -549,17 +557,17 @@ def person(n):
         if t and not asia: maps.append((t, [g for g in G if region(g) == t], t))
     met = collections.Counter(m for c in C['events'] if n in c['people'] and not c.get('unverified') for m in c['people'] if m != n and m in SLUG)
     i = NAMES.index(n); nav = lambda j, c, t: f'<a class="{c}" href="{SLUG[NAMES[j]]}.html"><small>{t}</small>{e(NAMES[j])}</a>' if 0 <= j < len(NAMES) else '<span></span>'
-    data = json.dumps({'g': {k: [NOTE[k]['text'], NOTE[k]['src'], NOTE[k]['url']] for k in sorted(used)}, 'a': [[p["year"], p["age"], p["file"]] for p in AGES.get(n, [])], 'y': y0, 'e': int(b), 'n': n, 'f': SLUG[n] + '.jpg', 'p': pts, 'l': near, 'm': [[t, [min(g[0] for g in q), min(g[1] for g in q), max(g[0] for g in q), max(g[1] for g in q)], v] for t, q, v in maps]}, ensure_ascii=False)
+    data = json.dumps({'g': {k: [NOTE[k]['text'], NOTE[k]['src'], NOTE[k]['url']] for k in sorted(used)}, 'a': [[p["year"], p["age"], p["file"]] for p in AGES.get(n, [])], 'y': y0, 'e': int(b), 'n': n, 'f': SLUG[n] + '.jpg', 'p': pts, 'b': {i: BD['g'][i] for i in sorted({x for p in pts if p['w'] for x in (p['w'][0], p['w'][2]) if x is not None})}, 'l': near, 'm': [[t, [min(g[0] for g in q), min(g[1] for g in q), max(g[0] for g in q), max(g[1] for g in q)], v] for t, q, v in maps]}, ensure_ascii=False)
     return (HEAD.format(t=f'{n}の年譜', d=f'{n}（{span(a, b)}）が、いつ、どこに住み、何を書き、誰と会ったかを、地図と写真でたどる年譜', x='<link rel="stylesheet" href="../vendor/leaflet.css">', r='../')
         + f'<body class="person"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol><symbol id="ao" viewBox="0 0 28 24"><path d="M9 12a4.200 4.200 0 0 1-.5-8.300A5.800 5.800 0 0 1 19.500 3a4.600 4.600 0 0 1 .5 9z" fill="#cfe0ee"/><path d="M14 12.500C11.500 10.500 7.500 10 3 10.400V21c4.500-.4 8.500 0 11 2 2.500-2 6.500-2.400 11-2V10.400c-4.500-.4-8.500.1-11 2.100zM14 12.500V23" fill="#fff"/></symbol></svg><header class="top"><a href="../index.html">日本近現代文豪年譜</a><p class="here" hidden></p></header><main><div class="hero"><img class="face" src="../img/{SLUG[n]}.jpg" alt="{e(n)}の肖像" width="220" height="280"><div><p class="kana">{KANA[n]}</p><h1>{e(n)}</h1><p class="yrs">{span(a, b)}<span>{wareki(y0)}〜{wareki(int(b))}</span></p>'
         + (f'<p class="tags">{"".join(f"<span>{e(s)}</span>" for s in schools(n))}</p>' if schools(n) else '') + '</div></div>'
         + f'<div class="lifewrap">{lifebar(n, ev)}</div>' + net.net(n, met, PAIR, SLUG, thumb)
         + ('<label class="ctx"><input type="checkbox" checked>時代と土地の出来事も表示する</label>' if CTX else '')
         + f'<div class="cols"><div class="tl">{tl}</div><aside class="maps">' + ''.join(f'<div class="mp{" w" if v == "w" and sum(m[2] in "dl" for m in maps) > 1 else ""}"{" hidden" if v not in "wdl" else ""}><b>{t}</b><div class="map" data-m="{k}"></div></div>' for k, (t, _, v) in enumerate(maps)) + '<p class="now" aria-live="polite"></p></aside></div>'
-        + f'<nav class="pn">{nav(i - 1, "pv", "前の人")}{nav(i + 1, "nx", "次の人")}</nav></main>{FOOT}{tabs("../index.html")}<script id="d" type="application/json">{data}</script><script src="../vendor/leaflet.js" defer></script><script src="../wards.js" defer></script><script src="../app.js" defer></script></body></html>')
+        + f'<nav class="pn">{nav(i - 1, "pv", "前の人")}{nav(i + 1, "nx", "次の人")}</nav></main>{FOOT}{tabs("../index.html")}<script id="d" type="application/json">{data}</script><script src="../vendor/leaflet.js" defer></script><script src="../app.js" defer></script></body></html>')
 FACE = {'永井荷風': 'https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai_1927.jpg', '三島由紀夫': 'https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955.jpg'}   # 肖像の出所が国会図書館でない人物
 FACE.update({n: v['page'] for n, v in extra_json('faces.json').items() if 'ndl.go.jp' not in v['page']})
-FOOT = '<footer><p>データ：<a href="https://github.com/on6848/bungo-relations-data">文豪の居住地と関係のデータ</a>（CC BY 4.0）。本と雲のアイコン：<a href="https://www.aozora.gr.jp/">青空文庫</a>の本文へのリンク。区の境界：<a href="https://nlftp.mlit.go.jp/ksj/">国土交通省 国土数値情報（行政区域、1920年・2024年）</a>を加工。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院タイル</a>。年齢は満年齢（その年の誕生日を迎えた後）。</p><p>肖像：<a href="https://www.ndl.go.jp/portrait/">国立国会図書館「近代日本人の肖像」</a>。' + '、'.join(f'<a href="{u}">{n}</a>' for n, u in FACE.items()) + 'は Wikimedia Commons（パブリックドメイン）。肖像の写真がない人物は、名前の 1 字を示す。肖像は切り抜いて白黒に、年譜の写真は縮小して掲載。</p></footer>'
+FOOT = '<footer><p>データ：<a href="https://github.com/on6848/bungo-relations-data">文豪の居住地と関係のデータ</a>（CC BY 4.0）。本と雲のアイコン：<a href="https://www.aozora.gr.jp/">青空文庫</a>の本文へのリンク。市区町村の境界：<a href="https://geoshape.ex.nii.ac.jp/city/">『歴史的行政区域データセットβ版』（CODH作成）</a>（<a href="https://doi.org/10.20676/00000447">doi:10.20676/00000447</a>、CC BY 4.0）と<a href="https://nlftp.mlit.go.jp/ksj/">国土交通省 国土数値情報（行政区域）</a>を加工。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院タイル</a>。年齢は満年齢（その年の誕生日を迎えた後）。</p><p>肖像：<a href="https://www.ndl.go.jp/portrait/">国立国会図書館「近代日本人の肖像」</a>。' + '、'.join(f'<a href="{u}">{n}</a>' for n, u in FACE.items()) + 'は Wikimedia Commons（パブリックドメイン）。肖像の写真がない人物は、名前の 1 字を示す。肖像は切り抜いて白黒に、年譜の写真は縮小して掲載。</p></footer>'
 WP = 'https://ja.wikipedia.org/wiki/'; KB = 'https://kotobank.jp/word/'; WH = WP + '日本の近現代文学史'
 # (名前, 淡く始まる年, 濃く始まる年, 濃く終わる年, 淡く終わる年, 掲載している人のうち出典が名を挙げる人, 時期の根拠, URL)
 TREND = [
@@ -661,7 +669,6 @@ if __name__ == '__main__':
     if sys.argv[1:] == ['test']: test()
     else:
         for n in NAMES: open(f'{H}/p/{SLUG[n]}.html', 'w', encoding='utf-8').write(kuten(person(n)))
-        open(f'{H}/wards.js', 'w', encoding='utf-8').write('const WARDS = ' + json.dumps(USED, ensure_ascii=False, separators=(',', ':')) + ';')
         open(f'{H}/index.html', 'w', encoding='utf-8').write(kuten(index())); print(len(NAMES) + 1, 'ページ')
         r = open(f'{H}/README.md', encoding='utf-8').read()   # README の人数を今の値にする
         for k, v in (('n', len(NAMES)), ('p', len(NAMES) + 1)): r = re.sub(f'<!--{k}-->.*?<!--/{k}-->', f'<!--{k}-->{v}<!--/{k}-->', r)

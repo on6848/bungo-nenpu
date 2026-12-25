@@ -54,11 +54,11 @@ function before(i) {
 }
 // 当時の区（実線）と今の区（破線）を東京の地図に重ね、名前を下に書く
 function ward(w) {
-  for (const x of maps) { x.w.clearLayers(); if (!w || !x.tk) continue;
-    if (w[0]) L.polygon(WARDS[w[0]], {color: '#1f4e79', weight: 2.5, fillOpacity: .1, interactive: false}).addTo(x.w);
-    L.polygon(WARDS[w[2]], {color: '#1f2328', weight: 2, dashArray: '5 5', fill: false, interactive: false}).addTo(x.w); }
+  for (const x of maps) { x.w.clearLayers(); if (!w || !x.near && !x.tk) continue;
+    if (w[0] != null) L.polygon(D.b[w[0]], {color: '#1f4e79', weight: 2.5, fillOpacity: .1, interactive: false}).addTo(x.w);
+    L.polygon(D.b[w[2]], {color: '#1f2328', weight: 2, dashArray: '5 5', fill: false, interactive: false}).addTo(x.w); }
   if (!w) return; const s = document.createElement('span'), k = c => `<svg width="22" height="8" aria-hidden="true"><path d="M0 4H22" class="${c}"/></svg>`;
-  s.className = 'wd'; s.innerHTML = (w[1] ? `<span>${k('wo')}当時 ${w[1]}</span>` : '') + `<span>${k('wn')}今 ${w[3]}</span>`; now.append(s);
+  s.className = 'wd'; s.innerHTML = (w[1] ? `<span>${k('wo')}${w[1]}</span>` : '') + `<span>${k('wn')}今 ${w[3]}</span>`; now.append(s);
 }
 let cur = null; const items = [...document.querySelectorAll('.it[data-s]')];
 function show(el) {
