@@ -1,0 +1,10 @@
+// 全ページのはみ出し・画像の欠け・スクリプトの誤りを調べる。node check.js（playwright が必要）
+const {chromium} = require('playwright'), fs = require('fs');
+(async () => {
+  const b = await chromium.launch(), F = ['index.html', ...fs.readdirSync('p').map(f => 'p/' + f)], bad = [];
+  const run = async (width, list) => { const p = await b.newPage({viewport: {width, height: 900}, reducedMotion: 'reduce'}); let at = ''; p.on('pageerror', e => bad.push([at, width, e.message]));
+    for (const f of list) { at = f; await p.goto('file://' + __dirname + '/' + f); await p.evaluate(() => document.querySelectorAll('img').forEach(i => i.loading = 'eager')); await p.waitForLoadState('load'); await p.waitForTimeout(150);
+      const r = await p.evaluate(() => [document.documentElement.scrollWidth - innerWidth, [...document.querySelectorAll('img')].filter(i => /img\//.test(i.getAttribute('src')) && i.complete && !i.naturalWidth).length]); if (r[0] > 0 || r[1]) bad.push([f, width, r]); } };
+  await Promise.all([run(1280, F), run(390, F)]);
+  console.log('ページ', F.length, '不備', bad.length, bad.slice(0, 5)); await b.close(); process.exit(bad.length ? 1 : 0);
+})();

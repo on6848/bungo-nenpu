@@ -159,7 +159,7 @@ def events(n):
         t, no = w['title'], w.get('note') or ''; g = ''
         if t not in st:
             g = stage(n, t); st.add(t); y = WORKS.get(f'{n}|{t}')
-            if y: g = f'<p>{e(y["text"])}<small><a href="{e(y["url"])}" target="_blank" rel="noopener">{e(y["src"])}</a></small></p>' + g
+            if y and y['text'] not in st: st.add(y['text']); g = f'<p>{e(y["text"])}<small><a href="{e(y["url"])}" target="_blank" rel="noopener">{e(y["src"])}</a></small></p>' + g
         if '初出欄：' in no and '収録作' in no and (o := parts(no)):
             if t in done: continue
             done.add(t); first = True
