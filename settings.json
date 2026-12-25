@@ -1,0 +1,6164 @@
+[
+{
+"author": "坪内逍遥",
+"title": "当世書生気質",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/%E5%BD%93%E4%B8%96%E6%9B%B8%E7%94%9F%E6%B0%97%E8%B3%AA-103777",
+"source_title": "コトバンク：改訂新版 世界大百科事典「当世書生気質」"
+}
+]
+},
+{
+"author": "坪内逍遥",
+"title": "桐一葉",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "大阪府",
+"city": "大阪市",
+"town": "大坂城",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/%E6%A1%90%E4%B8%80%E8%91%89-53742",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「桐一葉」"
+}
+]
+},
+{
+"author": "坪内逍遥",
+"title": "沓手鳥孤城落月",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "大阪府",
+"city": "大阪市",
+"town": "大坂城",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/%E6%B2%93%E6%89%8B%E9%B3%A5%E5%AD%A4%E5%9F%8E%E8%90%BD%E6%9C%88-133744",
+"source_title": "コトバンク：精選版 日本国語大辞典「沓手鳥孤城落月」"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "舞姫",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "ベルリン",
+"city": "ベルリン",
+"town": "ウンテル・デン・リンデン、クロステル街",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E8%88%9E%E5%A7%AB-135460",
+"source_title": "コトバンク：ブリタニカ国際大百科事典 小項目事典「舞姫」"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "うたかたの記",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "バイエルン州",
+"city": "ミュンヘン",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E3%81%86%E3%81%9F%E3%81%8B%E3%81%9F%E3%81%AE%E8%A8%98-1508120",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「うたかたの記」"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "バイエルン州",
+"city": "シュタルンベルク",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "国",
+"url": "https://kotobank.jp/word/%E3%81%86%E3%81%9F%E3%81%8B%E3%81%9F%E3%81%AE%E8%A8%98-1508120",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「うたかたの記」"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "文づかひ",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "ザクセン州",
+"city": null,
+"town": "デウベン城（ムルデ河畔）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "国",
+"url": "https://www.aozora.gr.jp/cards/000129/files/45225_22340.html",
+"source_title": "青空文庫：森鷗外「文づかひ」本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "ザクセン州",
+"city": "ドレスデン",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/45225_22340.html",
+"source_title": "青空文庫：森鷗外「文づかひ」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "即興詩人（翻訳）",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "イタリア",
+"pref": null,
+"city": "ローマ",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kotobank.jp/word/%E5%8D%B3%E8%88%88%E8%A9%A9%E4%BA%BA-90168",
+"source_title": "コトバンク：改訂新版 世界大百科事典「即興詩人」"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "イタリア",
+"pref": null,
+"city": "ベネチア",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kotobank.jp/word/%E5%8D%B3%E8%88%88%E8%A9%A9%E4%BA%BA-90168",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「即興詩人」"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "半日",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "西片",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/53026_48141.html",
+"source_title": "青空文庫：森鷗外「半日」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "ヰタ・セクスアリス",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "島根県",
+"city": "津和野町",
+"town": null,
+"model": "津和野",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1781/files/137066",
+"source_title": "「鴎外の背景としての津和野の風景 ― 場所論的考察」（山口大学リポジトリ）、本文は青空文庫 695"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "墨田区",
+"town": "向島",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷壱岐坂",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田小川町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "葛飾区",
+"town": "小菅",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "ベルリン",
+"city": "ベルリン",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "ザクセン州",
+"city": "ライプツィヒ",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/695_22806.html",
+"source_title": "青空文庫：森鷗外「ヰタ・セクスアリス」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "青年",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "根津・千駄木",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/2522_5002.html",
+"source_title": "青空文庫：森鷗外「青年」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "谷中初音町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/2522_5002.html",
+"source_title": "青空文庫：森鷗外「青年」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "根岸",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/2522_5002.html",
+"source_title": "青空文庫：森鷗外「青年」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "箱根町",
+"town": "湯本",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/2522_5002.html",
+"source_title": "青空文庫：森鷗外「青年」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "普請中",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "木挽町（精養軒ホテル）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000129/files/45255_19786.html",
+"source_title": "青空文庫：森鷗外「普請中」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "カズイスチカ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "足立区",
+"town": "千住（大千住）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/680_23198.html",
+"source_title": "青空文庫：森鷗外「カズイスチカ」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "妄想",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "千葉県",
+"city": "いすみ市",
+"town": "日在（夷川の河口）",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/683_23194.html",
+"source_title": "青空文庫：森鷗外「妄想」本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "ドイツ",
+"pref": "ベルリン",
+"city": "ベルリン",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000129/files/683_23194.html",
+"source_title": "青空文庫：森鷗外「妄想」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "雁",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷・無縁坂",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E9%9B%81-48423",
+"source_title": "コトバンク：改訂新版 世界大百科事典「雁」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野・不忍池",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E9%9B%81-48423",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「雁」"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "興津弥五右衛門の遺書",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "船岡山",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/45209_30640.html",
+"source_title": "青空文庫：森鷗外「興津弥五右衛門の遺書」本文"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "熊本県",
+"city": "八代市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/45209_30640.html",
+"source_title": "青空文庫：森鷗外「興津弥五右衛門の遺書」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "阿部一族",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "熊本県",
+"city": "熊本市",
+"town": "山崎",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/%E9%98%BF%E9%83%A8%E4%B8%80%E6%97%8F-26935",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「阿部一族」、本文は青空文庫 673"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "山椒大夫",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "宮津市",
+"town": "由良（石浦）",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/689_23257.html",
+"source_title": "青空文庫：森鷗外「山椒大夫」本文"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "新潟県",
+"city": "上越市",
+"town": "直江の浦",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/689_23257.html",
+"source_title": "青空文庫：森鷗外「山椒大夫」本文"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "新潟県",
+"city": "佐渡市",
+"town": "雑太",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/689_23257.html",
+"source_title": "青空文庫：森鷗外「山椒大夫」本文"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "清水寺",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/689_23257.html",
+"source_title": "青空文庫：森鷗外「山椒大夫」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "最後の一句",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "大阪府",
+"city": "大阪市",
+"town": "堀江橋際・西町奉行所",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/45244_22341.html",
+"source_title": "青空文庫：森鷗外「最後の一句」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "寒山拾得",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "中国",
+"pref": "浙江省",
+"city": "台州市",
+"town": "天台県 国清寺",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/679_15361.html",
+"source_title": "青空文庫：森鷗外「寒山拾得」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "高瀬舟",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "高瀬川",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/45245_22007.html",
+"source_title": "青空文庫：森鷗外「高瀬舟」本文"
+}
+]
+},
+{
+"author": "森鷗外",
+"title": "渋江抽斎",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田弁慶橋・お玉が池",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/2058_19628.html",
+"source_title": "青空文庫：森鷗外「渋江抽斎」本文"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "墨田区",
+"town": "本所台所町・亀沢町",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/2058_19628.html",
+"source_title": "青空文庫：森鷗外「渋江抽斎」本文"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "青森県",
+"city": "弘前市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000129/files/2058_19628.html",
+"source_title": "青空文庫：森鷗外「渋江抽斎」本文"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "吾輩は猫である",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "千駄木（旧・本郷駒込千駄木町。現・向丘2丁目）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.city.bunkyo.lg.jp/b014/p003775.html",
+"source_title": "文京区公式サイト「夏目漱石旧居跡（猫の家）」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "倫敦塔",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "イギリス",
+"pref": "イングランド",
+"city": "ロンドン",
+"town": "ロンドン塔",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/1076_14974.html",
+"source_title": "青空文庫：夏目漱石「倫敦塔」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "坊っちゃん",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "愛媛県",
+"city": "松山市",
+"town": null,
+"model": "松山",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E5%9D%8A%E3%81%A4%E3%81%A1%E3%82%84%E3%82%93-133557",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「坊っちゃん」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+"source_title": "青空文庫：夏目漱石「坊っちゃん」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "草枕",
+"settings": [
+{
+"role": "主",
+"place_type": "架空",
+"country": "日本",
+"pref": "熊本県",
+"city": "玉名市",
+"town": "天水町小天（小天温泉）",
+"model": "小天温泉（作中の「那古井」）",
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.city.tamana.lg.jp/q/aview/177/12886.html",
+"source_title": "玉名市公式サイト「漱石と、玉名」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "二百十日",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "熊本県",
+"city": "阿蘇市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kumamoto.guide/soseki-kumamoto/related/",
+"source_title": "熊本県公式観光サイト「夏目漱石ゆかりの地」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "野分",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/791_14959.html",
+"source_title": "青空文庫：夏目漱石「野分」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "日比谷公園",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/791_14959.html",
+"source_title": "青空文庫：夏目漱石「野分」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "市谷薬王寺町付近（作中「薬王寺前」）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/791_14959.html",
+"source_title": "青空文庫：夏目漱石「野分」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "虞美人草",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/761_14485.html",
+"source_title": "青空文庫：夏目漱石「虞美人草」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E8%99%9E%E7%BE%8E%E4%BA%BA%E8%8D%89",
+"source_title": "コトバンク：世界大百科事典（旧版）「虞美人草」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "比叡山・三条・嵐山",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/761_14485.html",
+"source_title": "青空文庫：夏目漱石「虞美人草」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "坑夫",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "栃木県",
+"city": "日光市",
+"town": "足尾（足尾銅山）",
+"model": "足尾銅山",
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://chikumashobo.co.jp/product/9784480021649/",
+"source_title": "筑摩書房 ちくま文庫『夏目漱石全集 4』の紹介（出版社の公式ページ）"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "文鳥",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "早稲田南町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/753_42587.html",
+"source_title": "青空文庫：夏目漱石「文鳥」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "夢十夜",
+"settings": [
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "護国寺",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+"source_title": "青空文庫：夏目漱石「夢十夜」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "三四郎",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷（東京大学構内）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E4%B8%89%E5%9B%9B%E9%83%8E",
+"source_title": "コトバンク：世界大百科事典（旧版）「三四郎」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "大久保",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html",
+"source_title": "青空文庫：夏目漱石「三四郎」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "愛知県",
+"city": "名古屋市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html",
+"source_title": "青空文庫：夏目漱石「三四郎」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "それから",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "神楽坂付近（代助の家）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/1746_18325.html",
+"source_title": "青空文庫：夏目漱石「それから」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川・伝通院付近（平岡と三千代の家）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/1746_18325.html",
+"source_title": "青空文庫：夏目漱石「それから」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "青山（父と兄の家）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/1746_18325.html",
+"source_title": "青空文庫：夏目漱石「それから」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "門",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "山の手",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/785_14971.html",
+"source_title": "青空文庫：夏目漱石「門」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": "円覚寺（作中は寺の名を伏せる）",
+"model": "円覚寺",
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E9%96%80",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「門」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/785_14971.html",
+"source_title": "青空文庫：夏目漱石「門」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "広島県",
+"city": "広島市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000148/files/785_14971.html",
+"source_title": "青空文庫：夏目漱石「門」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "福岡県",
+"city": "福岡市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000148/files/785_14971.html",
+"source_title": "青空文庫：夏目漱石「門」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "思い出す事など",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "静岡県",
+"city": "伊豆市",
+"town": "修善寺（修善寺温泉）",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/792_14937.html",
+"source_title": "青空文庫：夏目漱石「思い出す事など」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "胃腸病院（区は本文に記載なし）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/792_14937.html",
+"source_title": "青空文庫：夏目漱石「思い出す事など」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "彼岸過迄",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷台町（敬太郎の下宿）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/765_14961.html",
+"source_title": "青空文庫：夏目漱石「彼岸過迄」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田小川町・須田町付近（須永の家と停留所）・内幸町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/765_14961.html",
+"source_title": "青空文庫：夏目漱石「彼岸過迄」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "矢来町（松本の家）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/765_14961.html",
+"source_title": "青空文庫：夏目漱石「彼岸過迄」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": "材木座",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/765_14961.html",
+"source_title": "青空文庫：夏目漱石「彼岸過迄」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "行人",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "番町（長野家）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+"source_title": "青空文庫：夏目漱石「行人」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "大阪府",
+"city": "大阪市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+"source_title": "青空文庫：夏目漱石「行人」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "和歌山県",
+"city": "和歌山市",
+"town": "和歌浦",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+"source_title": "青空文庫：夏目漱石「行人」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": "紅が谷（紅ヶ谷）",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+"source_title": "青空文庫：夏目漱石「行人」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "こころ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川（先生の下宿）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+"source_title": "青空文庫：夏目漱石「こころ」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+"source_title": "青空文庫：夏目漱石「こころ」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "豊島区",
+"town": "雑司ヶ谷",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+"source_title": "青空文庫：夏目漱石「こころ」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "千葉県",
+"city": null,
+"town": "房州（安房）",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+"source_title": "青空文庫：夏目漱石「こころ」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "硝子戸の中",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "早稲田南町・喜久井町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/760_14940.html",
+"source_title": "青空文庫：夏目漱石「硝子戸の中」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "道草",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "駒込千駄木",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/783_14967.html",
+"source_title": "青空文庫：夏目漱石「道草」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "四谷 津の守坂（姉の家）・市谷薬王寺前（兄の家）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000148/files/783_14967.html",
+"source_title": "青空文庫：夏目漱石「道草」"
+}
+]
+},
+{
+"author": "夏目漱石",
+"title": "明暗",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000148/files/782_14969.html",
+"source_title": "青空文庫：夏目漱石「明暗」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "湯河原町",
+"town": "湯河原温泉",
+"model": "湯河原",
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.town.yugawara.kanagawa.jp/soshiki/8/1281.html",
+"source_title": "湯河原町公式サイト「各所・旧跡」案内"
+}
+]
+},
+{
+"author": "正岡子規",
+"title": "かけはしの記",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": null,
+"town": "木曽路（福島・上松・寝覚・須原など）",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000305/files/4626_10323.html",
+"source_title": "青空文庫：正岡子規「かけはしの記」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "軽井沢町",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/4626_10323.html",
+"source_title": "青空文庫：正岡子規「かけはしの記」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "長野市",
+"town": "善光寺",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/4626_10323.html",
+"source_title": "青空文庫：正岡子規「かけはしの記」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "松本市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/4626_10323.html",
+"source_title": "青空文庫：正岡子規「かけはしの記」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "岐阜県",
+"city": "中津川市",
+"town": "馬籠",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/4626_10323.html",
+"source_title": "青空文庫：正岡子規「かけはしの記」"
+}
+]
+},
+{
+"author": "正岡子規",
+"title": "従軍紀事",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "中国",
+"pref": "遼寧省",
+"city": "大連市",
+"town": "金州",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/50392_40119.html",
+"source_title": "青空文庫：正岡子規「従軍紀事」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "広島県",
+"city": "広島市",
+"town": "宇品",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/50392_40119.html",
+"source_title": "青空文庫：正岡子規「従軍紀事」"
+}
+]
+},
+{
+"author": "正岡子規",
+"title": "飯待つ間",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "根岸（子規庵）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/50393_39293.html",
+"source_title": "青空文庫：正岡子規「飯待つ間」"
+}
+]
+},
+{
+"author": "正岡子規",
+"title": "くだもの",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "奈良県",
+"city": "奈良市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/50383_40116.html",
+"source_title": "青空文庫：正岡子規「くだもの」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": null,
+"town": "木曽路",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000305/files/50383_40116.html",
+"source_title": "青空文庫：正岡子規「くだもの」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "兵庫県",
+"city": "神戸市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/50383_40116.html",
+"source_title": "青空文庫：正岡子規「くだもの」"
+}
+]
+},
+{
+"author": "正岡子規",
+"title": "病牀六尺",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "根岸（子規庵）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000305/files/43537_41508.html",
+"source_title": "青空文庫：正岡子規「病牀六尺」"
+}
+]
+},
+{
+"author": "正岡子規",
+"title": "仰臥漫録",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "根岸（子規庵）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E4%BB%B0%E8%87%A5%E6%BC%AB%E9%8C%B2",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「仰臥漫録」"
+}
+]
+},
+{
+"author": "尾崎紅葉",
+"title": "三人妻",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "柳橋",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/70980/gb_106-107_003.pdf",
+"source_title": "坂井二三絵「尾崎紅葉『三人妻』論：金力とその転倒」『語文』106・107、2017"
+}
+]
+},
+{
+"author": "尾崎紅葉",
+"title": "金色夜叉",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "静岡県",
+"city": "熱海市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E7%86%B1%E6%B5%B7",
+"source_title": "コトバンク：精選版 日本国語大辞典「熱海」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "五番町",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+"source_title": "青空文庫：尾崎紅葉「金色夜叉」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "赤坂氷川",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+"source_title": "青空文庫：尾崎紅葉「金色夜叉」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "栃木県",
+"city": "那須塩原市",
+"town": "塩原（畑下）",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+"source_title": "青空文庫：尾崎紅葉「金色夜叉」本文"
+}
+]
+},
+{
+"author": "尾崎紅葉",
+"title": "硯友社の沿革",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "飯田町・一ツ橋",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000091/files/3830_17027.html",
+"source_title": "青空文庫：尾崎紅葉「硯友社の沿革」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "芝",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000091/files/3830_17027.html",
+"source_title": "青空文庫：尾崎紅葉「硯友社の沿革」本文"
+}
+]
+},
+{
+"author": "尾崎紅葉",
+"title": "新続金色夜叉",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "三番町",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+"source_title": "青空文庫：尾崎紅葉「金色夜叉」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "静岡県",
+"city": "熱海市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+"source_title": "青空文庫：尾崎紅葉「金色夜叉」本文"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "愛弟通信",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "中国",
+"pref": "遼寧省",
+"city": "大連市",
+"town": "大連湾・旅順",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://uuair.repo.nii.ac.jp/record/6661/files/02883309-61-1_29.pdf",
+"source_title": "丁貴連「もう一つの「小民史」―国木田独歩と日清戦争（下）」『外国文学』61、2012年"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "中国",
+"pref": "山東省",
+"city": "威海市",
+"town": "威海衛",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://uuair.repo.nii.ac.jp/record/6661/files/02883309-61-1_29.pdf",
+"source_title": "丁貴連「もう一つの「小民史」―国木田独歩と日清戦争（下）」『外国文学』61、2012年"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "源叔父",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "大分県",
+"city": "佐伯市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E6%BA%90%E5%8F%94%E7%88%B6",
+"source_title": "コトバンク：デジタル大辞泉「源叔父」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "忘れえぬ人々",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "川崎市",
+"town": "高津区溝口（亀屋）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/%E5%BF%98%E3%82%8C%E3%81%88%E3%81%AC%E4%BA%BA%E3%80%85",
+"source_title": "コトバンク：改訂新版 世界大百科事典「忘れえぬ人々」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "熊本県",
+"city": "阿蘇市",
+"town": "阿蘇山・宮地",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E5%BF%98%E3%82%8C%E3%81%88%E3%81%AC%E4%BA%BA%E3%80%85",
+"source_title": "コトバンク：改訂新版 世界大百科事典「忘れえぬ人々」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "愛媛県",
+"city": "松山市",
+"town": "三津浜",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kotobank.jp/word/%E5%BF%98%E3%82%8C%E3%81%88%E3%81%AC%E4%BA%BA%E3%80%85",
+"source_title": "コトバンク：改訂新版 世界大百科事典「忘れえぬ人々」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "欺かざるの記（一部を「独語」として）",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "大分県",
+"city": "佐伯市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/%E6%AC%BA%E3%81%8B%E3%81%96%E3%82%8B%E3%81%AE%E8%A8%98",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「欺かざるの記」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/%E6%AC%BA%E3%81%8B%E3%81%96%E3%82%8B%E3%81%AE%E8%A8%98",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「欺かざるの記」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "牛肉と馬鈴薯",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "旧・芝区桜田本郷町（明治倶楽部）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/%E7%89%9B%E8%82%89%E3%81%A8%E9%A6%AC%E9%88%B4%E8%96%AF",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「牛肉と馬鈴薯」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": null,
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000038/files/323_43411.html",
+"source_title": "青空文庫：国木田独歩「牛肉と馬鈴薯」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "画の悲み",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "山口県",
+"city": "岩国市",
+"town": null,
+"model": "岩国",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://honan.repo.nii.ac.jp/record/345/files/32-1-yasukunikitahara.pdf",
+"source_title": "北原泰邦「独歩と児童文学との関わり 国木田独歩の少年小説（一）―伝記文学を中心に―」『信州豊南短期大学紀要』32、2015年"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "運命論者",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": "滑川の河口付近の砂浜",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000038/files/336_15957.html",
+"source_title": "青空文庫：国木田独歩「運命論者」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "岡山県",
+"city": "岡山市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000038/files/336_15957.html",
+"source_title": "青空文庫：国木田独歩「運命論者」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "山口県",
+"city": "山口市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000038/files/336_15957.html",
+"source_title": "青空文庫：国木田独歩「運命論者」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "横浜市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000038/files/336_15957.html",
+"source_title": "青空文庫：国木田独歩「運命論者」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "正直者",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "旧・麹町区（下宿屋）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000038/files/56506_77901.html",
+"source_title": "青空文庫：国木田独歩「正直者」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "窮死",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "九段・飯田町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000038/files/328_15937.html",
+"source_title": "青空文庫：国木田独歩「窮死」"
+}
+]
+},
+{
+"author": "国木田独歩",
+"title": "二老人",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "日比谷公園",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000038/files/321_15946.html",
+"source_title": "青空文庫：国木田独歩「二老人」"
+}
+]
+},
+{
+"author": "田山花袋",
+"title": "蒲団",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "牛込矢来町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000214/files/1669_8259.html",
+"source_title": "青空文庫：蒲団"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "麹町土手三番町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000214/files/1669_8259.html",
+"source_title": "青空文庫：蒲団"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000214/files/1669_8259.html",
+"source_title": "青空文庫：蒲団"
+}
+]
+},
+{
+"author": "田山花袋",
+"title": "田舎教師",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "埼玉県",
+"city": "羽生市",
+"town": "弥勒",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/田舎教師",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「田舎教師」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "埼玉県",
+"city": "行田市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html",
+"source_title": "青空文庫：田舎教師"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "埼玉県",
+"city": "熊谷市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/田舎教師",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「田舎教師」"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "若菜集",
+"settings": [
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "宮城県",
+"city": "仙台市",
+"town": "宮城野",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1508_18509.html",
+"source_title": "青空文庫：若菜集"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "落梅集",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "小諸市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/18352_15628.html",
+"source_title": "青空文庫：藤村詩抄（自序と各詩集の扉）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "江東区",
+"town": "深川",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/18352_15628.html",
+"source_title": "青空文庫：藤村詩抄（自序と各詩集の扉）"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "旧主人",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "小諸市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/838_49050.html",
+"source_title": "青空文庫：旧主人"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "藁草履",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "南牧村",
+"town": "海の口・野辺山",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/845.html",
+"source_title": "青空文庫：藁草履"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "破戒",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "飯山市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html",
+"source_title": "青空文庫：破戒"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "東御市",
+"town": "根津村姫子沢",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html",
+"source_title": "青空文庫：破戒"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "春",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://waseda.repo.nii.ac.jp/record/66823/files/KindaiBungakuKenkyuToShiryoDai2ji_10_1.pdf",
+"source_title": "鈴木里奈「島崎藤村『春』論 -繰り返される岸本の「旅」-」『近代文学研究と資料 第二次』10、2016"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "静岡県",
+"city": "富士市",
+"town": "吉原",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kwansei.repo.nii.ac.jp/record/16032/files/20090121-3-4.pdf",
+"source_title": "細川正義「島崎藤村『春』論」『人文論究』57(1)、2007"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "小田原市",
+"town": "国府津",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kwansei.repo.nii.ac.jp/record/16032/files/20090121-3-4.pdf",
+"source_title": "細川正義「島崎藤村『春』論」『人文論究』57(1)、2007"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://waseda.repo.nii.ac.jp/record/66823/files/KindaiBungakuKenkyuToShiryoDai2ji_10_1.pdf",
+"source_title": "鈴木里奈「島崎藤村『春』論 -繰り返される岸本の「旅」-」『近代文学研究と資料 第二次』10、2016"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "家（前半）",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "木曽町",
+"town": "福島",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kwansei.repo.nii.ac.jp/record/16114/files/59-1-2.pdf",
+"source_title": "細川正義「島崎藤村『家』論」『人文論究』59(1)、2009"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": null,
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1509_40739.html",
+"source_title": "青空文庫：家（上）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1509_40739.html",
+"source_title": "青空文庫：家（上）"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "家（後半「犠牲」）",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "駒形",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1510_40740.html",
+"source_title": "青空文庫：家（下）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "木曽町",
+"town": "福島",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1510_40740.html",
+"source_title": "青空文庫：家（下）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "愛知県",
+"city": "名古屋市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000158/files/1510_40740.html",
+"source_title": "青空文庫：家（下）"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "桜の実の熟する時",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "高輪",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/50306_75181.html",
+"source_title": "青空文庫：桜の実の熟する時"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "日本橋",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/50306_75181.html",
+"source_title": "青空文庫：桜の実の熟する時"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "新生",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "隅田川の近く",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/843_14595.html",
+"source_title": "青空文庫：新生"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "高輪",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/843_14595.html",
+"source_title": "青空文庫：新生"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "フランス",
+"pref": "イル＝ド＝フランス地域圏",
+"city": "パリ",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/843_14595.html",
+"source_title": "青空文庫：新生"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "フランス",
+"pref": "ヌーヴェル＝アキテーヌ地域圏",
+"city": "リモージュ",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000158/files/843_14595.html",
+"source_title": "青空文庫：新生"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "夜明け前",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "岐阜県",
+"city": "中津川市",
+"town": "馬籠",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/夜明け前",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「夜明け前」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "江戸",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000158/files/1504_14585.html",
+"source_title": "青空文庫：夜明け前 第一部上"
+}
+]
+},
+{
+"author": "島崎藤村",
+"title": "東方の門",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "長崎県",
+"city": "長崎市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kwansei.repo.nii.ac.jp/record/14637/files/563-02.pdf",
+"source_title": "細川正義「島崎藤村『東方の門』論 : 藤村における東と西」『日本文藝研究』56(3)、2004"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://kwansei.repo.nii.ac.jp/record/14637/files/563-02.pdf",
+"source_title": "細川正義「島崎藤村『東方の門』論 : 藤村における東と西」『日本文藝研究』56(3)、2004"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "別れ霜",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田連雀町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55665_54779.html",
+"source_title": "青空文庫：樋口一葉「別れ霜」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "池之端",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55665_54779.html",
+"source_title": "青空文庫：樋口一葉「別れ霜」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "たま襻",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "谷中",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55662_67354.html",
+"source_title": "青空文庫：樋口一葉「たま襻」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田駿河台",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55662_67354.html",
+"source_title": "青空文庫：樋口一葉「たま襻」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "五月雨",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55664_70961.html",
+"source_title": "青空文庫：樋口一葉「五月雨」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "経つくゑ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷森川町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55661_51591.html",
+"source_title": "青空文庫：樋口一葉「経つくゑ」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "暁月夜",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55659_51158.html",
+"source_title": "青空文庫：樋口一葉「暁月夜」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000064/files/55659_51158.html",
+"source_title": "青空文庫：樋口一葉「暁月夜」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "琴の音",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "根岸",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/4529_27841.html",
+"source_title": "青空文庫：樋口一葉「琴の音」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "花ごもり",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55663_60138.html",
+"source_title": "青空文庫：樋口一葉「花ごもり」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "谷中",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55663_60138.html",
+"source_title": "青空文庫：樋口一葉「花ごもり」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "暗夜",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55673_67997.html",
+"source_title": "青空文庫：樋口一葉「暗夜」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "番町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55673_67997.html",
+"source_title": "青空文庫：樋口一葉「暗夜」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "大つごもり",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "白金台町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55668_72130.html",
+"source_title": "青空文庫：樋口一葉「大つごもり」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川初音町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55668_72130.html",
+"source_title": "青空文庫：樋口一葉「大つごもり」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "たけくらべ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "竜泉（大音寺前）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/たけくらべ-93026",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「たけくらべ」"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "軒もる月",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000064/files/4094_9537.html",
+"source_title": "青空文庫：樋口一葉「軒もる月」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "ゆく雲",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "山梨県",
+"city": "甲州市",
+"town": "塩山（大藤村中萩原）",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.pref.yamanashi.jp/koucho/53579711698.html",
+"source_title": "山梨県公式ページ「樋口一葉「ゆく雲」未定稿を購入-山梨県立文学館」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000064/files/56043_54788.html",
+"source_title": "青空文庫：樋口一葉「ゆく雲」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "うつせみ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/390_15299.html",
+"source_title": "青空文庫：樋口一葉「うつせみ」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "にごりえ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "西片（本郷丸山福山町）",
+"model": "本郷丸山福山町（現・西片）の銘酒屋",
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.city.bunkyo.lg.jp/b014/p003779.html",
+"source_title": "文京区公式ページ（樋口一葉終焉の地）"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "十三夜",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野新坂下",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/56040_57512.html",
+"source_title": "青空文庫：樋口一葉「十三夜」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田駿河台",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/56040_57512.html",
+"source_title": "青空文庫：樋口一葉「十三夜」本文"
+}
+]
+},
+{
+"author": "樋口一葉",
+"title": "われから",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55675_69583.html",
+"source_title": "青空文庫：樋口一葉「われから」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷附木店",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55675_69583.html",
+"source_title": "青空文庫：樋口一葉「われから」本文"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "谷中",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000064/files/55675_69583.html",
+"source_title": "青空文庫：樋口一葉「われから」本文"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "あめりか物語",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "ニューヨーク州",
+"city": "ニューヨーク",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.gutenberg.org/ebooks/35327",
+"source_title": "Project Gutenberg：永井荷風『あめりか物語』本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "ワシントン州",
+"city": "シアトル",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.gutenberg.org/ebooks/35327",
+"source_title": "Project Gutenberg：永井荷風『あめりか物語』本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "ワシントン州",
+"city": "タコマ",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.gutenberg.org/ebooks/35327",
+"source_title": "Project Gutenberg：永井荷風『あめりか物語』本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "イリノイ州",
+"city": "シカゴ",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.gutenberg.org/ebooks/35327",
+"source_title": "Project Gutenberg：永井荷風『あめりか物語』本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "ミズーリ州",
+"city": "セントルイス",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.gutenberg.org/ebooks/35327",
+"source_title": "Project Gutenberg：永井荷風『あめりか物語』本文"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "ワシントンD.C.",
+"city": "ワシントンD.C.",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.gutenberg.org/ebooks/35327",
+"source_title": "Project Gutenberg：永井荷風『あめりか物語』本文"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "ふらんす物語",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "フランス",
+"pref": "オーヴェルニュ＝ローヌ＝アルプ地域圏",
+"city": "リヨン",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://hosei.ecats-library.jp/da/repository/00003155/20kabuto.pdf",
+"source_title": "加太宏邦「注釈『ふらんす物語』:遊歩者荷風のリヨン」『法政大学多摩論集』20、2004"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "フランス",
+"pref": "イル＝ド＝フランス地域圏",
+"city": "パリ",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://kyotogakuen.repo.nii.ac.jp/record/144/files/KJ00009489859.pdf",
+"source_title": "福永勝也「アメリカにおける永井荷風と仏蘭西への憧憬」（京都学園大学リポジトリ、2013）"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "狐",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "金富町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/54892_47772.html",
+"source_title": "青空文庫：狐"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "監獄署の裏",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "市ヶ谷監獄署の裏手",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/58073_64927.html",
+"source_title": "青空文庫：監獄署の裏"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "歓楽",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野・根岸",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/60405_76750.html",
+"source_title": "青空文庫：歡樂"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "墨田区",
+"town": "向島",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/001341/files/60405_76750.html",
+"source_title": "青空文庫：歡樂"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "埼玉県",
+"city": "さいたま市",
+"town": "大宮公園",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/001341/files/60405_76750.html",
+"source_title": "青空文庫：歡樂"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "新帰朝者日記",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "一番町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/59298_73052.html",
+"source_title": "青空文庫：新歸朝者日記"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "築地",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/001341/files/59298_73052.html",
+"source_title": "青空文庫：新歸朝者日記"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "すみだ川",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "今戸",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/50448_54190.html",
+"source_title": "青空文庫：すみだ川"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "墨田区",
+"town": "小梅瓦町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/001341/files/50448_54190.html",
+"source_title": "青空文庫：すみだ川"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "冷笑",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/92621/hkbk_02_001.pdf",
+"source_title": "溝端善子「永井荷風『冷笑』論:思想としての＜冷笑＞」『阪大近代文学研究』2、2004"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "墨田区",
+"town": "柳島",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://doshisha.repo.nii.ac.jp/record/11491/files/j17204.pdf",
+"source_title": "真銅正宏「料理屋の名という固有名詞／永井荷風「冷笑」・谷崎潤一郎「羹」他七篇」『人文學』172、2002"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "散柳窓夕栄",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "浅草堀田原",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/001341/files/58074_64928.html",
+"source_title": "青空文庫：散柳窓夕栄"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "汐留",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/001341/files/58074_64928.html",
+"source_title": "青空文庫：散柳窓夕栄"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "腕くらべ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "新橋",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/腕くらべ",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「腕くらべ」"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "花火",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "路地裏の家",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/001341/files/59939_71267.html",
+"source_title": "青空文庫：花火"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/59939_71267.html",
+"source_title": "青空文庫：花火"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "日比谷",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/59939_71267.html",
+"source_title": "青空文庫：花火"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "雨瀟瀟",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "赤坂",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/58169_63328.html",
+"source_title": "青空文庫：雨瀟瀟"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "銀座",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/58169_63328.html",
+"source_title": "青空文庫：雨瀟瀟"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "ひかげの花",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "芝桜川町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/58076_63548.html",
+"source_title": "青空文庫：ひかげの花"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "八丁堀・銀座",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/58076_63548.html",
+"source_title": "青空文庫：ひかげの花"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "濹東綺譚",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "墨田区",
+"town": "玉の井（寺島町）",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html",
+"source_title": "青空文庫：濹東綺譚"
+}
+]
+},
+{
+"author": "永井荷風",
+"title": "勲章",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "浅草公園六区",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001341/files/56410_72325.html",
+"source_title": "青空文庫：勲章"
+}
+]
+},
+{
+"author": "金田一京助",
+"title": "アイヌ叙事詩ユーカラの研究",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": null,
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/金田一京助-16131",
+"source_title": "コトバンク：改訂新版 世界大百科事典「金田一京助」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "ロシア",
+"pref": "サハリン州",
+"city": null,
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "国",
+"url": "https://kotobank.jp/word/金田一京助-16131",
+"source_title": "コトバンク：改訂新版 世界大百科事典「金田一京助」"
+}
+]
+},
+{
+"author": "金田一京助",
+"title": "心の小径",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "ロシア",
+"pref": "サハリン州",
+"city": null,
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "国",
+"url": "https://www.library.pref.iwate.jp/kids/kids_kyoudo/kyoudo_01.pdf",
+"source_title": "岩手県立図書館 子ども向け郷土資料「金田一京助」"
+}
+]
+},
+{
+"author": "金田一京助",
+"title": "アイヌ叙事詩ユーカラ集",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "登別市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/金成まつ-3148250",
+"source_title": "コトバンク：改訂新版 世界大百科事典「金成マツ」"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "網走まで",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野駅",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://meiji.repo.nii.ac.jp/record/8879/files/kyouyoronshu_557_23.pdf",
+"source_title": "冨澤成實「志賀直哉『網走まで』を読む―「網走」という場所をめぐって」『明治大学教養論集』557号（2021）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "栃木県",
+"city": "宇都宮市",
+"town": "宇都宮駅",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://meiji.repo.nii.ac.jp/record/8879/files/kyouyoronshu_557_23.pdf",
+"source_title": "冨澤成實「志賀直哉『網走まで』を読む―「網走」という場所をめぐって」『明治大学教養論集』557号（2021）"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "剃刀",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "麻布六本木",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://meiji.repo.nii.ac.jp/record/10260/files/bungakuronshu_15_%28161%29.pdf",
+"source_title": "田中絵美利「志賀直哉「剃刀」における＜性＞と＜罪＞の相関性」『文学研究論集』第15号（明治大学大学院）"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "大津順吉",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "麻布三河台町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://konan-wu.repo.nii.ac.jp/record/1179/files/54hosoe.pdf",
+"source_title": "細江光「名作鑑賞『大津順吉』―再評価のために―」『甲南国文』第54号"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "清兵衛と瓢箪",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "広島県",
+"city": "尾道市",
+"town": null,
+"model": "尾道",
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://onomichi-u.repo.nii.ac.jp/record/78/files/bun3-5.pdf",
+"source_title": "寺杣雅人「「清兵衛と瓢簞」の舞台はどこか―本文からの検証」（尾道大学）"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "児を盗む話",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "広島県",
+"city": "尾道市",
+"town": null,
+"model": "尾道",
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/92630/hkbk_03_028.pdf",
+"source_title": "黄如萍「志賀直哉「児を盗む話」論」『阪大近代文学研究』3（2005）"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "城の崎にて",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "兵庫県",
+"city": "豊岡市",
+"town": "城崎温泉",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/城の崎にて-51348",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「城の崎にて」"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "赤西蠣太",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "仙台坂（伊達兵部の屋敷）",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://ehime-u.repo.nii.ac.jp/record/1526/files/AN00024786_1991_23-27.pdf",
+"source_title": "「「赤西蠣太」の可能性」（愛媛大学国文学研究室、1991。著者名は PDF の文字認識が乱れ未確定）"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "宮城県",
+"city": "仙台市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/赤西蠣太-677487",
+"source_title": "コトバンク：デジタル大辞泉「赤西蠣太」"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "和解",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "千葉県",
+"city": "我孫子市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/92665/hkbk_08_013.pdf",
+"source_title": "モハッマド・モインウッディン「志賀直哉『和解』における＜自己＞」『阪大近代文学研究』8（2010）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "麻布（父の家）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.city.minato.tokyo.jp/kouhou/kuse/koho/bungou/",
+"source_title": "港区公式ページ（志賀直哉）"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "小僧の神様",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://meiji.repo.nii.ac.jp/record/5266/files/bungeikenkyu_112_39.pdf",
+"source_title": "宮越勉「「小僧の神様」を精読する」『文芸研究』112（明治大学文芸研究会）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "京橋",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://meiji.repo.nii.ac.jp/record/5266/files/bungeikenkyu_112_39.pdf",
+"source_title": "宮越勉「「小僧の神様」を精読する」『文芸研究』112（明治大学文芸研究会）"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "暗夜行路",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "広島県",
+"city": "尾道市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/暗夜行路-29696",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「暗夜行路」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "鳥取県",
+"city": "大山町",
+"town": "大山",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/暗夜行路-29696",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「暗夜行路」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/暗夜行路-29696",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「暗夜行路」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/暗夜行路-29696",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「暗夜行路」"
+}
+]
+},
+{
+"author": "志賀直哉",
+"title": "灰色の月",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "山手線の車内",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/灰色の月-1721412",
+"source_title": "コトバンク：デジタル大辞泉「灰色の月」"
+}
+]
+},
+{
+"author": "北原白秋",
+"title": "邪宗門",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "熊本県",
+"city": "天草市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/邪宗門-525183",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「邪宗門」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長崎県",
+"city": "長崎市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/邪宗門-525183",
+"source_title": "コトバンク：改訂新版 世界大百科事典「邪宗門」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "和歌山県",
+"city": null,
+"town": "南紀",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/邪宗門-525183",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「邪宗門」"
+}
+]
+},
+{
+"author": "北原白秋",
+"title": "思ひ出",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "福岡県",
+"city": "柳川市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000106/files/2415_45802.html",
+"source_title": "青空文庫：思ひ出"
+}
+]
+},
+{
+"author": "北原白秋",
+"title": "とんぼの眼玉",
+"settings": [
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "福岡県",
+"city": "柳川市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000106/files/55787_74814.html",
+"source_title": "青空文庫：とんぼの眼玉"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "福岡県",
+"city": null,
+"town": "筑後の清水寺",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000106/files/55787_74814.html",
+"source_title": "青空文庫：とんぼの眼玉"
+}
+]
+},
+{
+"author": "北原白秋",
+"title": "東京景物詩及其他",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/北原白秋-16169",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「北原白秋」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "銀座",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000106/files/49617_34958.html",
+"source_title": "青空文庫：東京景物詩及其他"
+}
+]
+},
+{
+"author": "北原白秋",
+"title": "桐の花",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000106/files/56857_54427.html",
+"source_title": "青空文庫：桐の花"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川の植物園",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000106/files/56857_54427.html",
+"source_title": "青空文庫：桐の花"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "市ヶ谷の監獄",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000106/files/56857_54427.html",
+"source_title": "青空文庫：桐の花"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "福岡県",
+"city": "柳川市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000106/files/56857_54427.html",
+"source_title": "青空文庫：桐の花"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "三浦市",
+"town": "三崎",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000106/files/56857_54427.html",
+"source_title": "青空文庫：桐の花"
+}
+]
+},
+{
+"author": "石川啄木",
+"title": "一握の砂",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/一握の砂",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「一握の砂」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "岩手県",
+"city": "盛岡市",
+"town": "渋民・盛岡",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000153/files/816_15786.html",
+"source_title": "青空文庫：一握の砂"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "函館市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000153/files/816_15786.html",
+"source_title": "青空文庫：一握の砂"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "札幌市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000153/files/816_15786.html",
+"source_title": "青空文庫：一握の砂"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000153/files/816_15786.html",
+"source_title": "青空文庫：一握の砂"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "釧路市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000153/files/816_15786.html",
+"source_title": "青空文庫：一握の砂"
+}
+]
+},
+{
+"author": "石川啄木",
+"title": "悲しき玩具",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://kotobank.jp/word/悲しき玩具",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「悲しき玩具」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "岩手県",
+"city": "盛岡市",
+"town": "渋民",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000153/files/815_20544.html",
+"source_title": "青空文庫：悲しき玩具"
+}
+]
+},
+{
+"author": "萩原朔太郎",
+"title": "純情小曲集（02 純情小曲集）",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "群馬県",
+"city": "前橋市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000067/files/1788_18740.html",
+"source_title": "青空文庫：純情小曲集"
+}
+]
+},
+{
+"author": "萩原朔太郎",
+"title": "月に吠える",
+"settings": [
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "新潟県",
+"city": null,
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000067/files/859_21656.html",
+"source_title": "青空文庫：月に吠える"
+}
+]
+},
+{
+"author": "萩原朔太郎",
+"title": "青猫",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000067/files/1768_18738.html",
+"source_title": "青空文庫：青猫"
+}
+]
+},
+{
+"author": "萩原朔太郎",
+"title": "氷島",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "群馬県",
+"city": "前橋市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000067/files/4869_14066.html",
+"source_title": "青空文庫：氷島"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "赤坂",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000067/files/4869_14066.html",
+"source_title": "青空文庫：氷島"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000067/files/4869_14066.html",
+"source_title": "青空文庫：氷島"
+}
+]
+},
+{
+"author": "萩原朔太郎",
+"title": "猫町（散文詩風な小説）",
+"settings": [
+{
+"role": "主",
+"place_type": "架空",
+"country": "日本",
+"pref": null,
+"city": null,
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000067/files/641_21647.html",
+"source_title": "青空文庫：猫町"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000067/files/641_21647.html",
+"source_title": "青空文庫：猫町"
+}
+]
+},
+{
+"author": "菊池寛",
+"title": "屋上の狂人",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "香川県",
+"city": null,
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000083/files/494_19912.html",
+"source_title": "青空文庫：屋上の狂人"
+}
+]
+},
+{
+"author": "菊池寛",
+"title": "父帰る",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "香川県",
+"city": "高松市",
+"town": null,
+"model": "高松市",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/tsushin/index.files/2025fuyu70.pdf",
+"source_title": "菊池寛記念館通信「冬の菊池さん」第70号（高松市、2025年）"
+}
+]
+},
+{
+"author": "菊池寛",
+"title": "恩讐の彼方に",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "大分県",
+"city": "中津市",
+"town": "本耶馬渓町",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/恩讐の彼方に",
+"source_title": "コトバンク：改訂新版 世界大百科事典「恩讐の彼方に」"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "浅草",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/496_19866.html",
+"source_title": "青空文庫：恩讐の彼方に"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "長野県",
+"city": null,
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/496_19866.html",
+"source_title": "青空文庫：恩讐の彼方に"
+}
+]
+},
+{
+"author": "菊池寛",
+"title": "藤十郎の恋",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "四条",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/藤十郎の恋",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「藤十郎の恋」"
+}
+]
+},
+{
+"author": "菊池寛",
+"title": "真珠夫人",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "麹町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000083/files/13217_18030.html",
+"source_title": "青空文庫：真珠夫人"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "箱根町",
+"town": "強羅",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/13217_18030.html",
+"source_title": "青空文庫：真珠夫人"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "葉山町",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/13217_18030.html",
+"source_title": "青空文庫：真珠夫人"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "小田原市",
+"town": "国府津",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/13217_18030.html",
+"source_title": "青空文庫：真珠夫人"
+}
+]
+},
+{
+"author": "菊池寛",
+"title": "第二の接吻",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "小石川",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000083/files/47565_72808.html",
+"source_title": "青空文庫：第二の接吻"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "葉山町",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/47565_72808.html",
+"source_title": "青空文庫：第二の接吻"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "箱根町",
+"town": "芦ノ湖",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000083/files/47565_72808.html",
+"source_title": "青空文庫：第二の接吻"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "小景異情",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "石川県",
+"city": "金沢市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/抒情小曲集",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「抒情小曲集」"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "愛の詩集",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "石川県",
+"city": "金沢市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53947_53569.html",
+"source_title": "青空文庫：愛の詩集"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53947_53569.html",
+"source_title": "青空文庫：愛の詩集"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "抒情小曲集",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "石川県",
+"city": "金沢市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/抒情小曲集",
+"source_title": "コトバンク：日本大百科全書(ニッポニカ)「抒情小曲集」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "根津",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53241_49665.html",
+"source_title": "青空文庫：抒情小曲集"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "群馬県",
+"city": "前橋市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53241_49665.html",
+"source_title": "青空文庫：抒情小曲集"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "福井県",
+"city": "福井市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53241_49665.html",
+"source_title": "青空文庫：抒情小曲集"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "性に眼覚める頃",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "石川県",
+"city": "金沢市",
+"town": "千日町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53012_49683.html",
+"source_title": "青空文庫：性に眼覚める頃"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "或る少女の死まで",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "千駄木・根津",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53011_49718.html",
+"source_title": "青空文庫：或る少女の死まで"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "谷中",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/001579/files/53011_49718.html",
+"source_title": "青空文庫：或る少女の死まで"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "あにいもうと",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": null,
+"city": null,
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/あにいもうと",
+"source_title": "コトバンク：ブリタニカ国際大百科事典 小項目事典「あにいもうと」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "下谷",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/あにいもうと",
+"source_title": "コトバンク：改訂新版 世界大百科事典「あにいもうと」"
+}
+]
+},
+{
+"author": "室生犀星",
+"title": "かげろふの日記遺文",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.ritsumei.ac.jp/acd/cg/lt/rb/630/630PDF/tonomura.pdf",
+"source_title": "外村彰「室生犀星「かげろふの日記遺文」の人間像」（立命館大学の紀要 PDF。URL の番号は 630、2013年作成のファイル）"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "羅生門",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "南区唐橋羅城門町",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/羅生門",
+"source_title": "コトバンク：精選版 日本国語大辞典「羅生門」"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "鼻",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "宇治市",
+"town": "池尾",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/42_15228.html",
+"source_title": "青空文庫：鼻"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "芋粥",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/55_14824.html",
+"source_title": "青空文庫：芋粥"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "福井県",
+"city": "敦賀市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/55_14824.html",
+"source_title": "青空文庫：芋粥"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "戯作三昧",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "神田",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/37_14479.html",
+"source_title": "青空文庫：戯作三昧"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "地獄変",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/61_15130.html",
+"source_title": "青空文庫：地獄変"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "奉教人の死",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "長崎県",
+"city": "長崎市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/奉教人の死",
+"source_title": "コトバンク：デジタル大辞泉「奉教人の死」"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "枯野抄",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "大阪府",
+"city": "大阪市",
+"town": "南久太郎町",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/72_14932.html",
+"source_title": "青空文庫：枯野抄"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "蜜柑",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "横須賀市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/蜜柑",
+"source_title": "コトバンク：デジタル大辞泉「蜜柑」"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "舞踏会",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "内幸町",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/28_15270.html",
+"source_title": "青空文庫：舞踏会"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000879/files/28_15270.html",
+"source_title": "青空文庫：舞踏会"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "秋",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000879/files/16_14570.html",
+"source_title": "青空文庫：秋"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "大阪府",
+"city": null,
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/16_14570.html",
+"source_title": "青空文庫：秋"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "杜子春",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "中国",
+"pref": "河南省",
+"city": "洛陽市",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/170_15144.html",
+"source_title": "青空文庫：杜子春"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "中国",
+"pref": "四川省",
+"city": null,
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/170_15144.html",
+"source_title": "青空文庫：杜子春"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "神神の微笑",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "中京区",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/68_15177.html",
+"source_title": "青空文庫：神神の微笑"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "藪の中",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "山科区",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/24454_47036.html",
+"source_title": "青空文庫：藪の中"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "玄鶴山房",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000879/files/36_14975.html",
+"source_title": "青空文庫：玄鶴山房"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "千葉県",
+"city": null,
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/36_14975.html",
+"source_title": "青空文庫：玄鶴山房"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "河童",
+"settings": [
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "長野県",
+"city": "松本市",
+"town": "上高地",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/45761_39095.html",
+"source_title": "青空文庫：河童"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000879/files/45761_39095.html",
+"source_title": "青空文庫：河童"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "或阿呆の一生",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000879/files/19_14618.html",
+"source_title": "青空文庫：或阿呆の一生"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": null,
+"city": null,
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000879/files/19_14618.html",
+"source_title": "青空文庫：或阿呆の一生"
+}
+]
+},
+{
+"author": "芥川龍之介",
+"title": "歯車",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000879/files/40_15151.html",
+"source_title": "青空文庫：歯車"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "港区",
+"town": "青山",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000879/files/40_15151.html",
+"source_title": "青空文庫：歯車"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "藤沢市",
+"town": "鵠沼",
+"model": "鵠沼",
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://hirogaku-u.repo.nii.ac.jp/record/230/files/HiroGakuShakaiFukushi_13_15.pdf",
+"source_title": "齋藤繁「芥川龍之介「歯車」の暗号」（『弘前学院大学社会福祉学部研究紀要』13号、2013年）"
+}
+]
+},
+{
+"author": "宮沢賢治",
+"title": "春と修羅",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "岩手県",
+"city": "雫石町",
+"town": "小岩井農場",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000081/files/1058_15403.html",
+"source_title": "青空文庫：宮沢賢治『春と修羅』"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "岩手県",
+"city": "花巻市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000081/files/1058_15403.html",
+"source_title": "青空文庫：宮沢賢治『春と修羅』"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "ロシア（当時は日本領樺太）",
+"pref": "サハリン州",
+"city": "樺太",
+"town": "栄浜・鈴谷平原",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000081/files/1058_15403.html",
+"source_title": "青空文庫：宮沢賢治『春と修羅』"
+}
+]
+},
+{
+"author": "宮沢賢治",
+"title": "注文の多い料理店",
+"settings": [
+{
+"role": "主",
+"place_type": "架空",
+"country": "日本",
+"pref": "岩手県",
+"city": null,
+"town": null,
+"model": "岩手県",
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000081/files/43734_17913.html",
+"source_title": "青空文庫：宮沢賢治「『注文の多い料理店』新刊案内」"
+}
+]
+},
+{
+"author": "宮沢賢治",
+"title": "グスコーブドリの伝記",
+"settings": [
+{
+"role": "主",
+"place_type": "架空",
+"country": "日本",
+"pref": "岩手県",
+"city": null,
+"town": null,
+"model": "岩手県",
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000081/files/1924_14254.html",
+"source_title": "青空文庫：宮沢賢治「グスコーブドリの伝記」"
+}
+]
+},
+{
+"author": "宮沢賢治",
+"title": "風の又三郎",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "岩手県",
+"city": null,
+"town": "種山ヶ原",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://online.bunka.go.jp/heritages/detail/140427",
+"source_title": "文化庁 文化遺産オンライン「イーハトーブの風景地」"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "一九二八年三月十五日",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000156/files/49394_33663.html",
+"source_title": "青空文庫：小林多喜二「一九二八年三月十五日」"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "蟹工船",
+"settings": [
+{
+"role": "主",
+"place_type": "外国",
+"country": "ソ連（現ロシア）",
+"pref": "カムチャツカ地方",
+"city": null,
+"town": "カムチャツカ沖のオホーツク海",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kotobank.jp/word/蟹工船",
+"source_title": "コトバンク：旺文社日本史事典 三訂版「蟹工船」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "函館市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000156/files/1465_16805.html",
+"source_title": "青空文庫：小林多喜二「蟹工船」"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "不在地主",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": null,
+"town": "石狩平野の S 村",
+"model": "下富良野の磯野農場（現・富良野市）の小作争議",
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000156/files/49181_34750.html",
+"source_title": "青空文庫：小林多喜二「不在地主」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000156/files/49181_34750.html",
+"source_title": "青空文庫：小林多喜二「不在地主」"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "工場細胞",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": "運河沿いの製缶工場",
+"model": "小樽の北海製缶の工場",
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/09.htm",
+"source_title": "手塚英孝『小林多喜二伝』中国語訳 第9章（中文马克思主义文库）"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "オルグ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": "製缶工場",
+"model": "小樽の北海製缶の工場",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+"source_title": "手塚英孝『小林多喜二伝』中国語訳 第11章（中文马克思主义文库）"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "独房",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中野区",
+"town": "豊多摩刑務所",
+"model": "豊多摩刑務所",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000156/files/43684_25187.html",
+"source_title": "青空文庫：小林多喜二「独房」"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "安子",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+"source_title": "手塚英孝『小林多喜二伝』中国語訳 第11章（中文马克思主义文库）"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "転形期の人々",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.marxists.org/chinese/reference-books/xiaolin1931/01.htm",
+"source_title": "小林多喜二「転形期の人々」中国語訳 第1章（中文马克思主义文库）"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "地区の人々",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "北海道",
+"city": "小樽市",
+"town": "労働者街",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/12.htm",
+"source_title": "手塚英孝『小林多喜二伝』中国語訳 第12章（中文马克思主义文库）"
+}
+]
+},
+{
+"author": "小林多喜二",
+"title": "党生活者",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "品川区",
+"town": "西五反田の軍需工場（作中は倉田工業）とその周辺",
+"model": "藤倉工業（品川区西五反田）",
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.jcp.or.jp/akahata/aik07/2008-08-16/2008081614_02_0.html",
+"source_title": "「しんぶん赤旗」2008年8月16日（品川区の戦争展の記事）"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "魚服記",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": null,
+"town": "梵珠山脈（馬禿山のふもとの村）",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1563_9723.html",
+"source_title": "青空文庫：太宰治「魚服記」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "思ひ出",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "五所川原市",
+"town": "金木",
+"model": "金木",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1574_15508.html",
+"source_title": "青空文庫：太宰治「思ひ出」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "青森市",
+"town": null,
+"model": "青森市",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "青森市",
+"town": "浅虫",
+"model": "浅虫温泉",
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "道化の華",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": "袂ヶ浦と海浜の療養院",
+"model": "鎌倉",
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/255_15100.html",
+"source_title": "青空文庫：太宰治「道化の華」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "藤沢市",
+"town": "江の島",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/255_15100.html",
+"source_title": "青空文庫：太宰治「道化の華」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "ダス・ゲマイネ",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野公園",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1575_25536.html",
+"source_title": "青空文庫：太宰治「ダス・ゲマイネ」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1575_25536.html",
+"source_title": "青空文庫：太宰治「ダス・ゲマイネ」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "富嶽百景",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "山梨県",
+"city": "富士河口湖町",
+"town": "御坂峠",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/270_14914.html",
+"source_title": "青空文庫：太宰治「富嶽百景」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "山梨県",
+"city": "甲府市",
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/270_14914.html",
+"source_title": "青空文庫：太宰治「富嶽百景」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "女生徒",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": "お茶の水（学校の最寄り駅）と郊外の家",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/275_13903.html",
+"source_title": "青空文庫：太宰治「女生徒」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "駈込み訴え",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "古代のユダヤ（現イスラエル・パレスチナ）",
+"pref": null,
+"city": "エルサレム",
+"town": null,
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000035/files/277_33098.html",
+"source_title": "青空文庫：太宰治「駈込み訴え」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "津軽",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "五所川原市",
+"town": "金木",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "青森市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "弘前市",
+"town": null,
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "外ヶ浜町",
+"town": "蟹田・竜飛",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "中泊町",
+"town": "小泊",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html",
+"source_title": "青空文庫：太宰治「津軽」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "お伽草紙",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "徳島県",
+"city": null,
+"town": "剣山のふもと",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000035/files/307_14909.html",
+"source_title": "青空文庫：太宰治「お伽草紙」"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "京都府",
+"city": null,
+"town": "丹後の水江",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000035/files/307_14909.html",
+"source_title": "青空文庫：太宰治「お伽草紙」"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "山梨県",
+"city": "富士河口湖町",
+"town": "河口湖畔・船津の裏山",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000035/files/307_14909.html",
+"source_title": "青空文庫：太宰治「お伽草紙」"
+},
+{
+"role": "副",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "宮城県",
+"city": "仙台市",
+"town": "愛宕山の麓",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://www.aozora.gr.jp/cards/000035/files/307_14909.html",
+"source_title": "青空文庫：太宰治「お伽草紙」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "トカトントン",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": null,
+"town": "青森市から二里ほど離れた海岸の部落 A",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2285_15077.html",
+"source_title": "青空文庫：太宰治「トカトントン」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "青森県",
+"city": "青森市",
+"town": "寺町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/2285_15077.html",
+"source_title": "青空文庫：太宰治「トカトントン」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "斜陽",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "静岡県",
+"city": null,
+"town": "伊豆の山荘",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html",
+"source_title": "青空文庫：太宰治「斜陽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "西片町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html",
+"source_title": "青空文庫：太宰治「斜陽」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "杉並区",
+"town": "荻窪",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html",
+"source_title": "青空文庫：太宰治「斜陽」"
+}
+]
+},
+{
+"author": "太宰治",
+"title": "人間失格",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+"source_title": "青空文庫：太宰治「人間失格」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "台東区",
+"town": "上野桜木町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+"source_title": "青空文庫：太宰治「人間失格」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "文京区",
+"town": "本郷森川町",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+"source_title": "青空文庫：太宰治「人間失格」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "杉並区",
+"town": "高円寺",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+"source_title": "青空文庫：太宰治「人間失格」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "京橋",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+"source_title": "青空文庫：太宰治「人間失格」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+"source_title": "青空文庫：太宰治「人間失格」"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "仮面の告白",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.nucba.ac.jp/themes/s_cic@cic@nucba/pdf/njlcc072/07Watt.pdf",
+"source_title": "George Watt, “The Post-War in Mishima's Early Fiction”, NUCB Journal of Language Culture and Communication 7(2)"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "潮騒",
+"settings": [
+{
+"role": "主",
+"place_type": "架空",
+"country": "日本",
+"pref": "三重県",
+"city": "鳥羽市",
+"town": "神島",
+"model": "神島",
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/神島",
+"source_title": "コトバンク：精選版 日本国語大辞典「神島」"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "金閣寺",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "京都府",
+"city": "京都市",
+"town": "北区 金閣寺（鹿苑寺）",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://kotobank.jp/word/金閣寺-54000",
+"source_title": "コトバンク：ブリタニカ国際大百科事典 小項目事典「金閣寺」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "京都府",
+"city": "舞鶴市",
+"town": "成生岬・東舞鶴",
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://ritsumei.repo.nii.ac.jp/record/3019/files/lcs_28_3_nam.pdf",
+"source_title": "南相旭「三島由紀夫における「京都」と「戦後」―『金閣寺』を中心として―」『立命館言語文化研究』28巻3号"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "鹿鳴館",
+"settings": [
+{
+"role": "主",
+"place_type": "歴史上",
+"country": "日本",
+"pref": "東京都",
+"city": "千代田区",
+"town": "内幸町 鹿鳴館",
+"model": null,
+"relation": "判定の対象外",
+"relation_level": null,
+"url": "https://kotobank.jp/word/鹿鳴館-152691",
+"source_title": "コトバンク：ブリタニカ国際大百科事典 小項目事典「鹿鳴館」"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "鏡子の家",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "新宿区",
+"town": "四谷東信濃町",
+"model": null,
+"relation": "過去の居住地",
+"relation_level": "市区町村",
+"url": "https://tufs.repo.nii.ac.jp/record/1150/files/dt-ko-0310.pdf",
+"source_title": "高好眞「三島由紀夫における「日本回帰」：「日本」と「天皇」に着目して」（東京外国語大学 博士論文、2021年）"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": "中央区",
+"town": "勝鬨橋",
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://tufs.repo.nii.ac.jp/record/1150/files/dt-ko-0310.pdf",
+"source_title": "高好眞「三島由紀夫における「日本回帰」：「日本」と「天皇」に着目して」（東京外国語大学 博士論文、2021年）"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "アメリカ",
+"pref": "ニューヨーク州",
+"city": "ニューヨーク",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://tufs.repo.nii.ac.jp/record/1150/files/dt-ko-0310.pdf",
+"source_title": "高好眞「三島由紀夫における「日本回帰」：「日本」と「天皇」に着目して」（東京外国語大学 博士論文、2021年）"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "午後の曳航",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "横浜市",
+"town": null,
+"model": null,
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.ebsco.com/research-starters/literature-and-writing/sailor-who-fell-grace-sea-yukio-mishima",
+"source_title": "EBSCO Research Starters「The Sailor Who Fell from Grace with the Sea by Yukio Mishima」"
+}
+]
+},
+{
+"author": "三島由紀夫",
+"title": "豊饒の海",
+"settings": [
+{
+"role": "主",
+"place_type": "実在",
+"country": "日本",
+"pref": "東京都",
+"city": null,
+"town": null,
+"model": null,
+"relation": "当時の居住地",
+"relation_level": "都道府県",
+"url": "https://www.penguin.co.uk/books/103/1033267/spring-snow/9780099282990.html",
+"source_title": "Penguin Books「Spring Snow」"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "神奈川県",
+"city": "鎌倉市",
+"town": "長谷 松枝侯爵家の別荘「終南別業」",
+"model": "旧前田侯爵家別邸（鎌倉文学館）",
+"relation": "滞在・旅行の記録あり",
+"relation_level": "市区町村",
+"url": "https://www.museum.or.jp/report/1198",
+"source_title": "インターネットミュージアム「三島由紀夫「豊饒の海」のススメ」（鎌倉文学館の展覧会の報告、2019年）"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "タイ",
+"pref": null,
+"city": "バンコク",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kwansei.repo.nii.ac.jp/record/29526/files/7.pdf",
+"source_title": "奈良﨑英穂「三島由紀夫『暁の寺』における聖と穢れの構造」（関西学院大学リポジトリ）"
+},
+{
+"role": "副",
+"place_type": "外国",
+"country": "インド",
+"pref": null,
+"city": "ベナレス",
+"town": null,
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://www.shinchosha.co.jp/book/105023/",
+"source_title": "新潮社 書籍詳細『暁の寺―豊饒の海・第三巻―』"
+},
+{
+"role": "副",
+"place_type": "実在",
+"country": "日本",
+"pref": "静岡県",
+"city": "静岡市",
+"town": "清水区 三保の松原",
+"model": null,
+"relation": "居住・訪問の記録なし",
+"relation_level": null,
+"url": "https://kwansei.repo.nii.ac.jp/record/29526/files/7.pdf",
+"source_title": "奈良﨑英穂「三島由紀夫『暁の寺』における聖と穢れの構造」（関西学院大学リポジトリ）"
+}
+]
+}
+]

@@ -1,0 +1,39 @@
+// 潮流を押すと、その期間を縦の帯で示し、出典が名を挙げる文豪を残す
+const PP = document.querySelector('.ppl'), S = document.querySelector('.shade'), B = [...document.querySelectorAll('.trend button')];
+for (const b of B) b.addEventListener('click', () => {
+  const on = b.getAttribute('aria-pressed') !== 'true', w = b.dataset.w.split(' ').filter(Boolean), [x, d] = b.dataset.x.split(',');
+  for (const c of B) { c.setAttribute('aria-pressed', c === b && on); c.nextElementSibling.hidden = !(c === b && on); }
+  S.hidden = !on; Object.assign(S.firstChild.style, {left: x + '%', width: d + '%'});
+  PP.classList.toggle('sel', on && w.length > 0); for (const l of PP.children) l.classList.toggle('hit', w.includes(l.dataset.n));
+});
+// 町の地図：左右（スマートフォンでは下）の一覧と、地図の位置を結ぶ
+for (const T of document.querySelectorAll('.town')) {
+  const li = [...T.querySelectorAll('li')], G = li.map(l => l.dataset.g.split(',').map(Number)), svg = T.querySelector('svg'), sp = matchMedia('(max-width:860px)');
+  if (sp.matches) T.prepend(T.querySelector('.tmap'));
+  const m = mk(T.querySelector('.map')), pin = [], line = []; let cur = -1;
+  function mk(el) { const m = L.map(el, {zoomSnap: .1, zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, touchZoom: false, boxZoom: false, keyboard: false}); L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {maxZoom: 18}).addTo(m); return m; }
+  function on(i) { if (i === cur) return; for (const [k, v] of [[cur, false], [i, true]]) if (k >= 0) { li[k].classList.toggle('on', v); line[k]?.classList.toggle('on', v); pin[k].getElement()?.classList.toggle('on', v); if (v) pin[k].bindTooltip(li[k].querySelector('h3').firstChild.data, {permanent: true, direction: 'top', offset: [0, -10], className: 'cur'}); else pin[k].unbindTooltip(); } cur = i; }
+  function draw() {
+    m.invalidateSize({animate: false}); m.fitBounds(L.latLngBounds(G), {padding: sp.matches ? [22, 30] : [46, 40], animate: false});
+    if (sp.matches) return; untangle(); const o = T.getBoundingClientRect(), q = T.querySelector('.tmap').getBoundingClientRect(); svg.replaceChildren(); line.length = 0;
+    const el = (t, a) => { const x = document.createElementNS('http://www.w3.org/2000/svg', t); for (const k in a) x.setAttribute(k, a[k]); return x; }, id = 'm' + svg.parentNode.previousElementSibling.textContent;
+    const mask = el('mask', {id, maskUnits: 'userSpaceOnUse', x: 0, y: 0, width: o.width, height: o.height}), g = el('g', {mask: `url(#${id})`}); mask.append(el('rect', {width: o.width, height: o.height, fill: '#fff'}));
+    G.forEach((v, i) => { const p = m.latLngToContainerPoint(v); mask.append(el('circle', {cx: p.x + q.left - o.left, cy: p.y + q.top - o.top, r: Math.sqrt(li[i].dataset.c) * 5 + 6, fill: '#000'})); }); svg.append(mask, g);
+    li.forEach((l, i) => { const r = l.getBoundingClientRect(), p = m.latLngToContainerPoint(G[i]), left = r.left < q.left, x = (left ? r.right : r.left) - o.left, y = r.top - o.top + 17, e = document.createElementNS('http://www.w3.org/2000/svg', 'path'), k = Math.sqrt(l.dataset.c) * 5 + 4, X = p.x + q.left - o.left, Y = p.y + q.top - o.top, z = (left ? q.left : q.right) - o.left, a = Math.atan2(Y - y, X - z);
+      e.setAttribute('d', `M${x} ${y}H${z}L${X - Math.cos(a) * k} ${Y - Math.sin(a) * k}`); g.append(e); line[i] = e; if (i === cur) e.classList.add('on'); });
+  }
+  // 線の交差が最も少なくなるように、町の一覧の場所を 2 つずつ入れ替える
+  function untangle() {
+    const cost = () => { const q = T.querySelector('.tmap').getBoundingClientRect(), S = li.map((l, i) => { const r = l.getBoundingClientRect(), p = m.latLngToContainerPoint(G[i]); return [r.left < q.left ? 0 : q.width, r.top - q.top + 17, p.x, p.y]; });
+      const side = (a, b, x, y) => Math.sign((b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0])); let c = 0, d = 0;
+      S.forEach((u, i) => { d += Math.hypot(u[2] - u[0], u[3] - u[1]); for (const v of S.slice(i + 1)) if (side(u, u.slice(2), v[0], v[1]) !== side(u, u.slice(2), v[2], v[3]) && side(v, v.slice(2), u[0], u[1]) !== side(v, v.slice(2), u[2], u[3])) c++; });
+      return c * 1e6 + d; };
+    const swap = (a, b) => { const x = document.createComment(''); a.replaceWith(x); b.replaceWith(a); x.replaceWith(b); };
+    let best = cost(), more = true;
+    for (let n = 0; more && n < 8; n++) { more = false; for (let i = 0; i < li.length; i++) for (let j = i + 1; j < li.length; j++) { swap(li[i], li[j]); const c = cost(); if (c < best) { best = c; more = true; } else swap(li[i], li[j]); } }
+    T.dataset.cross = Math.floor(best / 1e6);
+  }
+  G.forEach((g, i) => { const s = Math.sqrt(li[i].dataset.c) * 10 + 8; m.setView(g, 10); pin[i] = L.marker(g, {icon: L.divIcon({className: 'pt', html: li[i].dataset.c, iconSize: [s, s]}), alt: li[i].querySelector('h3').textContent}).addTo(m).on('mouseover', () => on(i)).on('click', () => { on(i); if (sp.matches) li[i].scrollIntoView({block: 'center'}); }); li[i].addEventListener('mouseenter', () => on(i)); li[i].addEventListener('focusin', () => on(i)); });
+  new ResizeObserver(draw).observe(T); draw();
+  if (sp.matches) addEventListener('scroll', () => { const y = innerHeight * .62; let k = -1; li.forEach((l, i) => { if (l.getBoundingClientRect().top <= y) k = i; }); if (k >= 0) on(k); }, {passive: true});
+}

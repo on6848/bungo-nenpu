@@ -11,7 +11,7 @@ const {chromium} = require('playwright'), http = require('http'), fs = require('
       console.log(nm, g, '横のはみ出し', ov, '高さ', await p.evaluate(() => document.body.scrollHeight), [...new Set(err)].slice(0, 3)); err.length = 0;
       await p.screenshot({path: `${out}/${nm}-${g}-0.png`});
       if (g !== 'index') { await p.evaluate(() => { const i = document.querySelectorAll('.yr'); i[Math.floor(i.length * .45)].scrollIntoView(); }); await p.waitForTimeout(1500); }
-      else { await p.evaluate(() => document.querySelector('.town').scrollIntoView()); await p.waitForTimeout(500); }
+      else { await p.evaluate(() => document.querySelectorAll('.town')[0].scrollIntoView()); await p.waitForTimeout(500); }
       await p.screenshot({path: `${out}/${nm}-${g}-1.png`});
     } }
   await b.close(); s.close();
