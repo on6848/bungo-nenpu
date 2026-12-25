@@ -99,9 +99,12 @@ body.person::after{content:"";position:fixed;left:0;top:0;width:100%;height:3px;
 .axis div.sp{display:block}.axis div{height:84px}.axis .wars,.axis .marks{position:absolute;left:0;right:0;margin:0;height:18px}.axis .wars{top:45px}.axis .marks{top:65px}
 .axis .wars span,.axis .marks span{position:absolute;top:0;height:18px;transform:none;min-width:2px;font-size:11px;line-height:18px;white-space:nowrap}.axis .wars span{background:#8a4b3c}.axis .marks span{background:#c9cfd6}
 .axis :is(.wars,.marks) b{position:absolute;left:50%;translate:-50%;font-weight:700;color:var(--ink);background:#fffffff0;padding:0 3px;line-height:16px;top:1px}.axis .wars b{color:#6e3527}
-.chart .warbg{position:absolute;inset:86px 0 0 290px;pointer-events:none}.warbg i{position:absolute;top:0;bottom:0;background:#8a4b3c17;border-inline:1px solid #8a4b3c40}
+.trw{position:relative}.warbg{position:absolute;inset:0 0 0 290px;pointer-events:none}.warbg i{position:absolute;top:0;bottom:0;background:#8a4b3c17;border-inline:1px solid #8a4b3c40}
 .shade{top:86px}.life rect.war{fill:#8a4b3c1c;animation:none}.life text.wt{text-anchor:middle;font-size:10px;fill:#6e3527}
-@media(max-width:860px){.chart .warbg{left:160px}.axis .wars span,.axis .marks span{font-size:9px}.axis :is(.wars,.marks) span:not(:hover) b{font-size:8.5px;padding:0}}
+@media(max-width:860px){.warbg{left:160px}.axis .era span:last-child{font-size:0}.axis .wars span,.axis .marks span{font-size:9px}.axis :is(.wars,.marks) span:not(:hover) b{font-size:8.5px;padding:0}}
 .wl{font-size:13px;color:var(--sub);margin:-2px 0 10px}.wl i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:8px;background:#8a4b3c17;border-inline:1px solid #8a4b3c80}@media(max-width:860px){.axis :is(.wars,.marks) b{display:none}}
 .more{display:block;margin:4px 0}.more summary{cursor:pointer;color:#57606a;font-size:14px;margin-left:148px}.more ol{list-style:none;padding:0}@media(max-width:700px){.more summary{margin-left:90px}}
 .eg summary{cursor:pointer;color:#57606a;font-size:13px;margin-top:4px}
+.tn{word-break:keep-all}.wl span{display:inline-block;margin-right:12px}
+@media(max-width:860px){.ppl .bar i{height:12px;padding:15px 0 0;overflow:visible;justify-content:flex-start;align-items:flex-start;color:var(--ink);font-size:11px;line-height:1.2;white-space:nowrap;background-clip:border-box;box-sizing:border-box}.ppl .bar em+em::before{content:"〜"}}
+.nm small{word-break:keep-all;line-height:1.5}
