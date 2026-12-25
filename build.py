@@ -173,6 +173,10 @@ def heading(n, s):
     return f'{p}へ移住' if area(prev) != area(s) else f'{p}へ転居'
 def life(n): S = P[n]; return min(s['start'] for s in S), max(s['end'] or s['start'] for s in S)
 def schools(n): return list(dict.fromkeys(l['school'] for l in E_['labels'] if l['name'] == n and not l.get('unverified')))
+# 潮流の名前を読むための戦争の期間と出来事。(短い名前, 開始, 終了, 説明)
+WARS = (('日清戦争', 1894.58, 1895.3, '1894年8月〜1895年4月'), ('日露戦争', 1904.1, 1905.68, '1904年2月〜1905年9月'), ('第一次大戦', 1914.57, 1918.87, '1914年7月〜1918年11月。日本は1914年8月に参戦'),
+        ('日中・太平洋戦争', 1937.52, 1945.62, '日中戦争は1937年7月から、太平洋戦争は1941年12月から。1945年8月に終戦'))
+MARKS = (('明治維新', 1868.0, 1868.0, '1868年'), ('関東大震災', 1923.67, 1923.67, '1923年9月1日'), ('占領期', 1945.67, 1952.32, '連合国軍の占領。1945年9月〜1952年4月'))
 def lifebar(n, ev):
     T = lambda d: frac(d[0], d[1] or 7, min(d[2] or 1, 28)); a, b = life(n); y0, y1 = int(a), int(b) + 1; X = lambda t: 92 + (t - y0) / (y1 - y0) * 1000; rows = []; o = ''; y = 34
     def lanes(items):
@@ -197,7 +201,8 @@ def lifebar(n, ev):
         it = [x for x in ev if x[1] == k]
         if not it: continue
         o += f'<text x="0" y="{y + 13}" class="rl">{lab}</text>' + ''.join(f'<a href="{mk(x[0][0], 0)}"><title>{e(x[2])}（{x[0][0]}年{x[0][3] if x[0][1] else ""}）</title><circle style="--d:{X(T(x[0])) / 1110:.2f}s" cx="{X(T(x[0])):.1f}" cy="{y + 9}" r="5" class="d{k}"/></a>' for x in it); y += 26
-    ax = ''.join(f'<path d="M{X(t):.1f} 26V{y}" class="gr"/><text x="{X(t):.1f}" y="10" class="ax">{t}</text><text x="{X(t):.1f}" y="22" class="ag">{t - y0}歳</text>' for t in range((y0 + 9) // 10 * 10, y1 + 1, 10))
+    war = ''.join(f'<g><title>{w}（{d}）</title><rect class="war" x="{X(max(a_, y0)):.1f}" y="26" width="{X(min(b_, y1)) - X(max(a_, y0)):.1f}" height="{y - 26}"/><text x="{(X(max(a_, y0)) + X(min(b_, y1))) / 2:.1f}" y="{y + 12}" class="wt">{w}</text></g>' for w, a_, b_, d in WARS if b_ > y0 and a_ < y1); y += 16
+    ax = war + ''.join(f'<path d="M{X(t):.1f} 26V{y - 16}" class="gr"/><text x="{X(t):.1f}" y="10" class="ax">{t}</text><text x="{X(t):.1f}" y="22" class="ag">{t - y0}歳</text>' for t in range((y0 + 9) // 10 * 10, y1 + 1, 10))
     return f'<svg class="life" viewBox="0 0 1110 {y + 4}" role="img" aria-label="{e(n)}の一生の一覧">{ax}{o}</svg>'
 TOKYO = (35.52, 139.52, 35.84, 139.93); JP = (24, 128, 46, 146)
 inb = lambda g, b: b[0] <= g[0] <= b[2] and b[1] <= g[1] <= b[3]
@@ -281,7 +286,7 @@ def person(n):
         + f'<div class="lifewrap">{lifebar(n, ev)}</div><div class="cols"><div class="tl">{tl}</div><aside class="maps n{len(maps)}">' + ''.join(f'<div class="mp"><b>{t}</b><div class="map" data-m="{k}"></div></div>' for k, (t, _) in enumerate(maps)) + '<p class="now" aria-live="polite"></p></aside></div>'
         + f'<nav class="pn">{nav(i - 1, "pv", "前の人")}{nav(i + 1, "nx", "次の人")}</nav></main>{FOOT}<script id="d" type="application/json">{data}</script><script src="../vendor/leaflet.js"></script><script src="../app.js"></script></body></html>')
 FACE = {'永井荷風': 'https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai_1927.jpg', '三島由紀夫': 'https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955.jpg'}   # 肖像の出所が国会図書館でない人物
-FOOT = '<footer><p>データ：<a href="https://github.com/on6848/bungo-relations-data">文豪22人の居住地と関係のデータ</a>（CC BY 4.0）。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院タイル</a>。年齢は満年齢（その年の誕生日を迎えた後）。</p><p>肖像：<a href="https://www.ndl.go.jp/portrait/">国立国会図書館「近代日本人の肖像」</a>。' + '、'.join(f'<a href="{u}">{n}</a>' for n, u in FACE.items()) + 'は Wikimedia Commons（パブリックドメイン）。肖像は切り抜いて白黒に、年譜の写真は縮小して掲載。</p></footer>'
+FOOT = '<footer><p>データ：<a href="https://github.com/on6848/bungo-relations-data">文豪の居住地と関係のデータ</a>（CC BY 4.0）。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院タイル</a>。年齢は満年齢（その年の誕生日を迎えた後）。</p><p>肖像：<a href="https://www.ndl.go.jp/portrait/">国立国会図書館「近代日本人の肖像」</a>。' + '、'.join(f'<a href="{u}">{n}</a>' for n, u in FACE.items()) + 'は Wikimedia Commons（パブリックドメイン）。肖像は切り抜いて白黒に、年譜の写真は縮小して掲載。</p></footer>'
 WP = 'https://ja.wikipedia.org/wiki/'; KB = 'https://kotobank.jp/word/'; WH = WP + '日本の近現代文学史'
 # (名前, 淡く始まる年, 濃く始まる年, 濃く終わる年, 淡く終わる年, 22 人のうち出典が名を挙げる人, 時期の根拠, URL)
 TREND = [
@@ -301,8 +306,8 @@ TREND = [
  ('新感覚派', 1924.75, 1924.75, 1927.4, 1927.4, '', '雑誌『文芸時代』の創刊（1924年10月）から終刊（1927年5月）まで。横光利一・川端康成ら', KB + '文芸時代'),
  ('新興芸術派', 1929, 1929, 1931, 1931, '', '十三人倶楽部（1929年）と新興芸術派倶楽部（1930年）', KB + '新興芸術派'),
  ('日本浪曼派', 1935.17, 1935.17, 1938.67, 1938.67, '太宰治', '雑誌『日本浪曼派』の創刊（1935年3月）から廃刊（1938年8月）まで', KB + '日本浪曼派'),
- ('無頼派', 1946, 1946, 1950, 1951, '太宰治', '1946年から1949〜50年にかけて', KB + '無頼派'),
- ('戦後派', 1946, 1946, 1951, 1951, '三島由紀夫', '1946年から1950年頃までに登場した新人', KB + '戦後派文学'),
+ ('無頼派', 1946, 1946, 1950, 1951, '太宰治', '太平洋戦争の終結（1945年8月）後、1946年から1949〜50年にかけて', KB + '無頼派'),
+ ('戦後派', 1946, 1946, 1951, 1951, '三島由紀夫', '太平洋戦争の終結（1945年8月）後、1946年から1950年頃までに登場した新人', KB + '戦後派文学'),
  ('第三の新人', 1950, 1953, 1956, 1956, '', '昭和20年代後半に登場。安岡章太郎・吉行淳之介ら。名は1953年1月の評論から', KB + '第三の新人')]
 GROUPS = [('写実主義', '坪内逍遥 尾崎紅葉'), ('浪漫主義', '森鷗外 樋口一葉 石川啄木'), ('写生（俳句・短歌の革新）', '正岡子規'), ('余裕派・高踏派', '夏目漱石'), ('自然主義', '国木田独歩 田山花袋 島崎藤村'), ('耽美派', '永井荷風 北原白秋'),
           ('白樺派', '志賀直哉'), ('新現実主義・新思潮派', '菊池寛 芥川龍之介'), ('口語自由詩', '室生犀星 萩原朔太郎'), ('プロレタリア文学', '小林多喜二'), ('無頼派', '太宰治'), ('戦後派', '三島由紀夫'), ('上の潮流に含まれない人', '金田一京助 宮沢賢治')]
@@ -321,6 +326,8 @@ def index():
     for n in order:
         a, b = life(n); row += head.get(n, ''); tg = '・'.join(t[0].split('（')[0] for t in TREND if n in t[5].split()); row += f'<li data-n="{SLUG[n]}"><a href="p/{SLUG[n]}.html"><img src="img/{SLUG[n]}.jpg" alt="" width="72" height="92" loading="lazy"><span class="nm"><b>{e(n)}</b><small>{KANA[n]}</small><small class="tg">{tg}</small></span><span class="bar"><i style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%"><em>{int(a)}</em><em>{int(b)}</em></i></span></a></li>'
     ax = ''.join(f'<span style="left:{X(t):.2f}%">{t}</span>' for t in range(1860, 1971, 10))
+    band = lambda q, c: f'<p class="{c}">' + ''.join(f'<span style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%" title="{w}（{d}）"><b>{w}</b></span>' for w, a, b, d in q) + '</p>'
+    wars = band(WARS, 'wars'); marks = band(MARKS, 'marks'); bg = ''.join(f'<i style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%"></i>' for _, a, b, _ in WARS)
     def town(title, T, pos, ward):
         """中央の地図と、左右の町の一覧。一覧は経度で左右に分け、緯度の順に並べる"""
         it = sorted(T, key=lambda t: pos[t][1]); size = lambda t: 1.4 + math.ceil(len(T[t]) / 2); L = []; tot = sum(map(size, it)); acc = 0
@@ -340,7 +347,7 @@ def index():
             elif v.get('place_name') and geo(v) and inb(geo(v), JP): U[v['place_name']].setdefault(n, v); g[v['place_name']].append((geo(v), v.get('pref') or ''))
     A_ = R['areas']; T = {t: m for t, m in T.items() if len(m) >= 3}; U = {t: m for t, m in U.items() if len(m) >= 2}
     maps = town('東京', T, {t: (A_[t]['lat'], A_[t]['lon']) for t in T}, lambda t: '現・' + A_[t]['ward_now']) + town('全国', U, {t: sorted(q[0] for q in g[t])[len(g[t]) // 2] for t in U}, lambda t: g[t][0][1])
-    return HEAD.format(t='日本近現代文豪年譜', d='坪内逍遥から三島由紀夫まで22人が、いつ、どこに住み、何を書き、誰と会ったかを、地図と写真でたどる年譜', x='<link rel="stylesheet" href="vendor/leaflet.css">', r='') + f'<body class="home"><main><h1>日本近現代<wbr>文豪年譜</h1><p class="lead">坪内逍遥から三島由紀夫まで、{len(NAMES)}人の一生を地図と写真でたどる。</p><nav class="jump"><a href="#trend">文学の潮流</a><a href="#people">文豪の一覧</a><a href="#places">同じ場所で過ごした文豪</a></nav><div class="chart"><div class="axis"><span class="sp"></span><div>{ax}<p class="era">{era}</p></div></div><h2 class="s" id="trend">文学の潮流</h2><ul class="trend">{tr}</ul><h2 class="s" id="people">文豪</h2><p class="find"><input type="search" placeholder="名前で探す（例：なつめ）" aria-label="名前で探す"><span aria-live="polite"></span></p><ol class="ppl">{row}</ol><div class="shade" hidden><i></i></div></div><h2 id="places">同じ場所で過ごした文豪</h2>{maps}</main>{FOOT.replace("../", "")}<script src="vendor/leaflet.js"></script><script src="index.js"></script></body></html>'
+    return HEAD.format(t='日本近現代文豪年譜', d=f'坪内逍遥から三島由紀夫まで{len(NAMES)}人が、いつ、どこに住み、何を書き、誰と会ったかを、地図と写真でたどる年譜', x='<link rel="stylesheet" href="vendor/leaflet.css">', r='') + f'<body class="home"><main><h1>日本近現代<wbr>文豪年譜</h1><p class="lead">坪内逍遥から三島由紀夫まで、{len(NAMES)}人の一生を地図と写真でたどる。</p><nav class="jump"><a href="#trend">文学の潮流</a><a href="#people">文豪の一覧</a><a href="#places">同じ場所で過ごした文豪</a></nav><div class="chart"><div class="axis"><span class="sp"></span><div>{ax}<p class="era">{era}</p>{wars}{marks}</div></div><div class="warbg" aria-hidden="true">{bg}</div><h2 class="s" id="trend">文学の潮流</h2><p class="wl"><i></i>赤茶の帯は戦争の期間：{"、".join(f"{w}（{int(a)}〜{int(b)}年）" for w, a, b, _ in WARS)}</p><ul class="trend">{tr}</ul><h2 class="s" id="people">文豪</h2><p class="find"><input type="search" placeholder="名前で探す（例：なつめ）" aria-label="名前で探す"><span aria-live="polite"></span></p><ol class="ppl">{row}</ol><div class="shade" hidden><i></i></div></div><h2 id="places">同じ場所で過ごした文豪</h2>{maps}</main>{FOOT.replace("../", "")}<script src="vendor/leaflet.js"></script><script src="index.js"></script></body></html>'
 def test():
     assert wareki(1868) == '明治元年' and wareki(1905) == '明治38年' and wareki(1867) == '慶応3年' and wareki(1926) == '昭和元年'
     assert ym('1905-01-15') == (1905, '1月15日') and set(NAMES) == set(SLUG)
@@ -360,3 +367,6 @@ if __name__ == '__main__':
     else:
         for n in NAMES: open(f'{H}/p/{SLUG[n]}.html', 'w', encoding='utf-8').write(person(n))
         open(f'{H}/index.html', 'w', encoding='utf-8').write(index()); print(len(NAMES) + 1, 'ページ')
+        r = open(f'{H}/README.md', encoding='utf-8').read()   # README の人数を今の値にする
+        for k, v in (('n', len(NAMES)), ('p', len(NAMES) + 1)): r = re.sub(f'<!--{k}-->.*?<!--/{k}-->', f'<!--{k}-->{v}<!--/{k}-->', r)
+        open(f'{H}/README.md', 'w', encoding='utf-8').write(r)
