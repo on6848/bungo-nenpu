@@ -26,14 +26,13 @@ for (const T of document.querySelectorAll('.town')) {
   }
   // 線の交差が最も少なくなるように、町の一覧の場所を 2 つずつ入れ替える
   function untangle() {
-    const cost = () => { const q = T.querySelector('.tmap').getBoundingClientRect(), S = li.map((l, i) => { const r = l.getBoundingClientRect(), p = head(i); return [r.left < q.left ? 0 : q.width, r.top - q.top + 17, p.x, p.y]; });
-      const side = (a, b, x, y) => Math.sign((b[0] - a[0]) * (y - a[1]) - (b[1] - a[1]) * (x - a[0])); let c = 0, d = 0;
-      S.forEach((u, i) => { d += Math.hypot(u[2] - u[0], u[3] - u[1]); for (const v of S.slice(i + 1)) if (side(u, u.slice(2), v[0], v[1]) !== side(u, u.slice(2), v[2], v[3]) && side(v, v.slice(2), u[0], u[1]) !== side(v, v.slice(2), u[2], u[3])) c++; });
-      return c * 1e6 + d; };
-    const swap = (a, b) => { const x = document.createComment(''); a.replaceWith(x); b.replaceWith(a); x.replaceWith(b); };
-    let best = cost(), more = true;
-    for (let n = 0; more && n < 8; n++) { more = false; for (let i = 0; i < li.length; i++) for (let j = i + 1; j < li.length; j++) { swap(li[i], li[j]); const c = cost(); if (c < best) { best = c; more = true; } else swap(li[i], li[j]); } }
-    T.dataset.cross = Math.floor(best / 1e6);
+    // 一覧の枠の位置を先に測り、並びは計算だけで決めて、最後に 1 回だけ画面へ反映する（入れ替えるたびに測ると、画面の準備に 20 秒以上かかる）
+    const q = T.querySelector('.tmap').getBoundingClientRect(), S = li.map((l, i) => { const r = l.getBoundingClientRect(), p = head(i); return {x: r.left < q.left ? 0 : q.width, y: r.top - q.top + 17, px: p.x, py: p.y}; });
+    const side = (ax, ay, bx, by, x, y) => Math.sign((bx - ax) * (y - ay) - (by - ay) * (x - ax)), at = li.map((_, i) => i), n = li.length;   // at[i] = 町 i を置く枠
+    const cross = (i, j) => { const a = S[at[i]], b = S[at[j]], u = S[i], v = S[j]; return side(a.x, a.y, u.px, u.py, b.x, b.y) !== side(a.x, a.y, u.px, u.py, v.px, v.py) && side(b.x, b.y, v.px, v.py, a.x, a.y) !== side(b.x, b.y, v.px, v.py, u.px, u.py); };
+    const part = (i, j) => { let c = cross(i, j) ? 1e6 : 0; for (const k of [i, j]) { c += Math.hypot(S[k].px - S[at[k]].x, S[k].py - S[at[k]].y); for (let m = 0; m < n; m++) if (m !== i && m !== j && cross(k, m)) c += 1e6; } return c; };
+    for (let t = 0, more = true; more && t < 8; t++) { more = false; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const a = part(i, j); [at[i], at[j]] = [at[j], at[i]]; if (part(i, j) < a - 1e-6) more = true; else [at[i], at[j]] = [at[j], at[i]]; } }
+    const hole = li.map(l => { const x = document.createComment(''); l.replaceWith(x); return x; }); at.forEach((s, i) => hole[s].replaceWith(li[i]));
   }
   G.forEach((g, i) => { const s = Math.sqrt(li[i].dataset.c) * 10 + 8; m.setView(g, 10); pin[i] = L.marker(g, {icon: L.divIcon({className: 'pt', html: li[i].dataset.c, iconSize: [s, s], iconAnchor: [s / 2, s * 1.2], tooltipAnchor: [0, -s * 1.2]}), alt: li[i].querySelector('h3').textContent}).addTo(m).on('mouseover', () => on(i)).on('click', () => { on(i); if (sp.matches) li[i].scrollIntoView({block: 'center'}); }); li[i].addEventListener('mouseenter', () => on(i)); li[i].addEventListener('focusin', () => on(i)); });
   new ResizeObserver(draw).observe(T); draw();
