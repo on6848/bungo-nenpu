@@ -147,6 +147,7 @@ def events(n):
         q = re.search(r'掲載号：([^\s（:：]+)', no); v += f' {e(q[1])}' if q else ''; z = w.get('to')
         ev.append((iso_dt(w['from']), '作' if w.get('major') else '小', '『' + t.replace('『', '「').replace('』', '」') + '』', (f'<p>{v}</p>' if v else '') + (f'<p class="to"><b>{until(z)}まで</b>連載・発表</p>' if z and z != w['from'] else '') + g, src(w), None))
     return sorted(ev, key=lambda x: key(x[0]))
+BORN = {'北原白秋': '生地は熊本県玉名郡関外目村（現・南関町）とする出典もある'}   # 出典で生地が食い違う人
 def life(n): S = P[n]; return min(s['start'] for s in S), max(s['end'] or s['start'] for s in S)
 def schools(n): return list(dict.fromkeys(l['school'] for l in E_['labels'] if l['name'] == n and not l.get('unverified')))
 def lifebar(n, ev):
@@ -184,7 +185,7 @@ def figure(p):
 def person(n):
     ev = events(n); a, b = life(n); S = P[n]; y0 = int(a); ys = collections.defaultdict(list); ph = collections.defaultdict(list)
     f = min(S, key=lambda s: s['start']); l = max((s for s in S if s['end']), key=lambda s: s['end']); q = extra(l.get('end_note'))
-    dd = stay_dt(l, 'end'); born = ((*stay_dt(f, 'start')[:3], stay_dt(f, 'start')[3]), '生', '誕生', '', '', None); died = (dd, '没', '死去', f'<p>{e(q)}</p>' if q and q not in ('没', '死去', '自宅で没') else '', '', None)
+    dd = stay_dt(l, 'end'); bi = S.index(f); home = next(x for x in ev if x[5] == bi); born = (home[0], '生', f'{place(f)}に生まれる', (f'<p class="to">{BORN[n]}</p>' if n in BORN else '') + home[3], home[4], bi); ev = [x for x in ev if x is not home]; died = (dd, '没', '死去', f'<p>{e(q)}</p>' if q and q not in ('没', '死去', '自宅で没') else '', '', None)
     ev = [born] + [x for x in ev if key(x[0]) <= key(dd) or x[0][0] == dd[0] and not x[0][1]] + [died] + [x for x in ev if key(x[0]) > key(dd) and not (x[0][0] == dd[0] and not x[0][1])]
     for x in ev: ys[x[0][0]].append(x)
     for p in PHOTO.get(n, []): ph[p['year']].append(p)
@@ -238,6 +239,8 @@ TREND = [
  ('無頼派', 1946, 1946, 1950, 1951, '太宰治', '1946年から1949〜50年にかけて', KB + '無頼派'),
  ('戦後派', 1946, 1946, 1951, 1951, '三島由紀夫', '1946年から1950年頃までに登場した新人', KB + '戦後派文学'),
  ('第三の新人', 1950, 1953, 1956, 1956, '', '昭和20年代後半に登場。安岡章太郎・吉行淳之介ら。名は1953年1月の評論から', KB + '第三の新人')]
+GROUPS = [('写実主義', '坪内逍遥 尾崎紅葉'), ('浪漫主義', '森鷗外 樋口一葉 石川啄木'), ('写生（俳句・短歌の革新）', '正岡子規'), ('余裕派・高踏派', '夏目漱石'), ('自然主義', '国木田独歩 田山花袋 島崎藤村'), ('耽美派', '永井荷風 北原白秋'),
+          ('白樺派', '志賀直哉'), ('新現実主義・新思潮派', '菊池寛 芥川龍之介'), ('口語自由詩', '室生犀星 萩原朔太郎'), ('プロレタリア文学', '小林多喜二'), ('無頼派', '太宰治'), ('戦後派', '三島由紀夫'), ('上の潮流に含まれない人', '金田一京助 宮沢賢治')]
 def index():
     lo, hi = 1855, 1975; X = lambda t: (t - lo) / (hi - lo) * 100; row = ''; tr = ''
     for k, (t, a, a1, b1, b, who, why, u) in enumerate(TREND):
@@ -245,8 +248,13 @@ def index():
         g = g.replace('#4a556126,#4a5561 0%', '#4a5561').replace('#4a5561 100%,#4a556126', '#4a5561')
         tr += f'<li><button type="button" aria-pressed="false" data-w="{" ".join(SLUG[n] for n in who.split())}" data-x="{X(a):.2f},{X(b) - X(a):.2f}"><span class="tn">{e(t)}</span><span class="tf">{"".join(f"""<img src="img/{SLUG[n]}.jpg" alt="{n}" title="{n}" width="26" height="26">""" for n in who.split())}</span><span class="bar"><i style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%;background:{g}"></i></span></button><p hidden>{e(why)}　<a href="{u}" target="_blank" rel="noopener">{"Wikipedia" if "wikipedia" in u else "コトバンク"}</a></p></li>'
     era = ''.join(f'<span style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%">{t}</span>' for t, a, b in (('明治', 1868.07, 1912.58), ('大正', 1912.58, 1926.98), ('昭和', 1926.98, hi)))
-    for n in NAMES:
-        a, b = life(n); tg = '・'.join(t[0].split('（')[0] for t in TREND if n in t[5].split()); row += f'<li data-n="{SLUG[n]}"><a href="p/{SLUG[n]}.html"><img src="img/{SLUG[n]}.jpg" alt="" width="72" height="92" loading="lazy"><span class="nm"><b>{e(n)}</b><small>{KANA[n]}</small><small class="tg">{tg}</small></span><span class="bar"><i style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%"><em>{int(a)}</em><em>{int(b)}</em></i></span></a></li>'
+    head = {}
+    for g, who in GROUPS:
+        T_ = next((t for t in TREND if t[0] == g), None); m = [n for n in NAMES if n in who.split()]
+        head[m[0]] = f'<li class="gh"><h3>{e(g)}' + (f'<small>{int(T_[2])}〜{int(T_[3])}年</small>' if T_ else '') + '</h3></li>'
+    order = [n for g, who in GROUPS for n in NAMES if n in who.split()]
+    for n in order:
+        a, b = life(n); row += head.get(n, ''); tg = '・'.join(t[0].split('（')[0] for t in TREND if n in t[5].split()); row += f'<li data-n="{SLUG[n]}"><a href="p/{SLUG[n]}.html"><img src="img/{SLUG[n]}.jpg" alt="" width="72" height="92" loading="lazy"><span class="nm"><b>{e(n)}</b><small>{KANA[n]}</small><small class="tg">{tg}</small></span><span class="bar"><i style="left:{X(a):.2f}%;width:{X(b) - X(a):.2f}%"><em>{int(a)}</em><em>{int(b)}</em></i></span></a></li>'
     ax = ''.join(f'<span style="left:{X(t):.2f}%">{t}</span>' for t in range(1860, 1971, 10))
     def town(title, T, pos, ward):
         """中央の地図と、左右の町の一覧。一覧は経度で左右に分け、緯度の順に並べる"""
@@ -280,6 +288,7 @@ def test():
         h = person(n); q = [re.sub('<[^>]+>', '', x) for x in re.findall(r'<li class="it.*?</li>', h, re.S)]; assert all(re.match(r'(\d+月|この|[春夏秋冬])', x) for x in q), (n, [x[:40] for x in q if not re.match(r'(\d+月|この|[春夏秋冬])', x)])
     k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
     assert years([{'start': 1890.5, 'end': 1891.2}, {'start': 1892, 'end': None}, {'start': 1900, 'end': 1901}]) == '1890〜1892年、1900〜1901年'
+    q = ' '.join(w for _, w in GROUPS).split(); assert sorted(q) == sorted(NAMES), set(NAMES) ^ set(q)
     print('合格', {n: len(events(n)) for n in NAMES})
 if __name__ == '__main__':
     if sys.argv[1:] == ['test']: test()
