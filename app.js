@@ -10,14 +10,25 @@ const maps = [...document.querySelectorAll('.map')].map(el => {
   const mk = {};
   for (const p of D.p) { const s = p.n ? 20 : 13;
     mk[p.i] = L.marker(p.g, {icon: L.divIcon({className: 'pt' + (p.n ? '' : ' t'), html: p.n || '', iconSize: [s, s], iconAnchor: [s / 2, s * 1.2], tooltipAnchor: [0, -s * 1.2]}), title: p.t + '（' + p.y + '）', alt: p.t}).addTo(m).on('click', () => document.querySelector(`[data-s="${p.i}"]`)?.scrollIntoView({block: 'center'})); }
-  return {m, mk, w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), tk: D.m[+el.dataset.m][0] === '東京'};
+  return {m, mk, fit, w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), tk: D.m[+el.dataset.m][0] === '東京'};
 });
+// 移動の矢印。その項目を初めて表示したときだけ、前の住まいから今の場所まで伸びる。最後まで見せた項目では、次から止まった矢印を出す
+const seen = new Set(), calm = matchMedia('(prefers-reduced-motion:reduce)');
+function arrow(m, v, a, b, i) {
+  const l = L.polyline([a, b], {color: '#1f4e79', weight: 3, interactive: false}).addTo(v), p = m.latLngToLayerPoint(a), q = m.latLngToLayerPoint(b), x = p.x - q.x, y = p.y - q.y;
+  if (!m.getContainer().offsetWidth || Math.hypot(x, y) < 14) return;
+  const h = L.marker(b, {interactive: false, keyboard: false, zIndexOffset: 5000, icon: L.divIcon({className: 'ah', iconSize: [0, 0], html: `<i><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="rotate:${Math.atan2(-y, -x)}rad"><path d="M1 2 17 9 1 16 5 9z"/></svg></i>`})}).addTo(v);
+  if (seen.has(i) || calm.matches) return;
+  const o = {duration: 1100, easing: 'ease-in-out'}, e = l.getElement(), n = e.getTotalLength(); if (!n) return;
+  e.animate([{strokeDasharray: `${n} ${n}`, strokeDashoffset: n}, {strokeDasharray: `${n} ${n}`, strokeDashoffset: 0}], o);
+  h.getElement().firstChild.animate([{translate: `${x}px ${y}px`}, {translate: '0 0'}], o).onfinish = () => seen.add(i);
+}
 // 1 つ前の住まいのピンを薄く塗り、そこから今の場所までを濃い線で結ぶ
 let pv = null;
 function before(i) {
   const k = D.p.findIndex(p => p.i === i), b = D.p.slice(0, k).filter(p => p.n).pop();
-  for (const {mk, v} of maps) { if (pv) mk[pv.i].getElement()?.classList.remove('pv'); v.clearLayers(); if (!b) continue;
-    mk[b.i].getElement()?.classList.add('pv'); L.polyline([b.g, D.p[k].g], {color: '#1f4e79', weight: 3, interactive: false}).addTo(v); }
+  for (const {m, mk, v} of maps) { if (pv) mk[pv.i].getElement()?.classList.remove('pv'); v.clearLayers(); if (!b) continue;
+    mk[b.i].getElement()?.classList.add('pv'); arrow(m, v, b.g, D.p[k].g, i); }
   pv = b;
 }
 // 当時の区（実線）と今の区（破線）を東京の地図に重ね、名前を下に書く
@@ -33,11 +44,12 @@ function show(el) {
   if (el === cur) return; cur?.classList.remove('on'); el.classList.add('on');
   for (const {mk} of maps) { if (cur) { const o = mk[cur.dataset.s]; o.getElement()?.classList.remove('on'); o.unbindTooltip(); }
     const k = mk[el.dataset.s], p = D.p.find(p => p.i == el.dataset.s); k.getElement()?.classList.add('on'); k.bindTooltip(p.t, {permanent: true, direction: 'top', offset: [0, -2], className: 'cur'}); now.textContent = p.t + '　' + p.y; }
-  before(+el.dataset.s); ward(D.p.find(p => p.i == el.dataset.s).w);
+  ward(D.p.find(p => p.i == el.dataset.s).w);
   // 海外の項目では、日本と東京の地図を、世界とその地域の地図に替える
   const r = D.p.find(p => p.i == el.dataset.s).r, W = D.m.some(m => m[2] === 'w'), box = document.querySelectorAll('.mp');
   box[0].parentNode.classList.toggle('ab', !!r); D.m.forEach((m, i) => { box[i].hidden = m[2] === 'w' ? false : r && W ? m[2] !== r : m[2] !== 'd'; });
-  cur = el;
+  for (const x of maps) if (x.m.getContainer().offsetWidth && x.m.getSize().x !== x.m.getContainer().offsetWidth) { x.m.invalidateSize({animate: false}); x.fit(); }   // 隠れていた地図は、表示した時点で大きさを合わせてから矢印を引く
+  before(+el.dataset.s); cur = el;
 }
 // 読んでいる年と年齢、その年までに撮られた写真を見出しの帯に出す
 const hero = document.querySelector('.hero'), here = document.querySelector('.here'), yrs = [...document.querySelectorAll('.yr')];
@@ -50,3 +62,12 @@ let q = false; function tick() { q = false; head(); const y = innerHeight * (inn
 addEventListener('scroll', () => { if (!q) { q = true; requestAnimationFrame(tick); } }, {passive: true}); addEventListener('resize', tick); tick();
 // 畳んだ作品は、初めて開いたときに組み立てる（数百件ある人のページを速く開くため）
 for (const d of document.querySelectorAll('.more details')) d.addEventListener('toggle', () => { const s = d.querySelector('script'); if (s) { const o = document.createElement('ol'); o.innerHTML = s.textContent; s.replaceWith(o); } });
+// 一覧にいない人物の名前を押すと、説明を出す
+const gp = document.createElement('div'); gp.className = 'gp'; gp.popover = 'auto'; document.body.append(gp);
+addEventListener('click', e => { const b = e.target.closest('.gl'); if (!b || !gp.showPopover) return; const [t, s, u] = D.g[b.textContent];
+  gp.innerHTML = '<b></b><p></p><a target="_blank" rel="noopener"></a>'; gp.children[0].textContent = b.textContent; gp.children[1].textContent = t; gp.children[2].textContent = s; gp.children[2].href = u;
+  gp.showPopover(); const r = b.getBoundingClientRect(), h = gp.offsetHeight; gp.style.left = Math.max(8, Math.min(r.left, innerWidth - gp.offsetWidth - 8)) + 'px'; gp.style.top = (r.bottom + h + 8 < innerHeight - 62 ? r.bottom + 6 : r.top - h - 6) + 'px'; });
+addEventListener('scroll', () => gp.matches(':popover-open') && gp.hidePopover(), {passive: true});
+// 交流のネットワーク図：ポインターを置いた人の線だけを濃く残す
+for (const a of document.querySelectorAll('.net a')) { const g = a.closest('svg'), s = a.dataset.n, on = f => () => { g.classList.toggle('dim', f); const near = new Set([s]); for (const l of g.querySelectorAll('line')) { const q = l.dataset.a.split(' '), h = f && q.includes(s); l.classList.toggle('h', h); if (h) q.forEach(x => near.add(x)); } for (const x of g.querySelectorAll('a')) x.classList.toggle('h', f && near.has(x.dataset.n)); };
+  a.addEventListener('pointerenter', on(true)); a.addEventListener('focus', on(true)); a.addEventListener('pointerleave', on(false)); a.addEventListener('blur', on(false)); }

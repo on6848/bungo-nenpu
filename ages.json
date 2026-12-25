@@ -2295,5 +2295,46 @@
    "h": 560,
    "crop_note": "机に向かう写真の周囲を切り抜いた。"
   }
+ ],
+ "小泉八雲": [
+  {
+   "file": "yakumo-age-1888.jpg",
+   "year": 1888,
+   "age": 38,
+   "cap": "1888年8月24日にマルティニーク島で撮った八雲",
+   "page": "https://commons.wikimedia.org/wiki/File:Picture_of_Lafcadio_Hearn.jpg",
+   "by": "作者不詳、George M. Gould『Concerning Lafcadio Hearn』（1908年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "胸から上の写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "yakumo-age-1889.jpg",
+   "year": 1889,
+   "age": 39,
+   "cap": "1889年にフィラデルフィアで撮った八雲",
+   "page": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn_in_1889.jpg",
+   "by": "F. グーテクンスト、George M. Gould『Concerning Lafcadio Hearn』（1908年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 360,
+   "h": 458,
+   "crop_note": "胸から上の写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "yakumo-age-1894.jpg",
+   "year": 1894,
+   "age": 44,
+   "cap": "1894年7月、熊本の第五高等中学校の卒業写真に写る八雲",
+   "page": "https://commons.wikimedia.org/wiki/File:5th_Higher_School_Graduate_July_1894.jpg",
+   "by": "撮影者不詳、田部隆次訳註『Diaries & Letters』（北星堂書店、1920年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 200,
+   "h": 255,
+   "crop_note": "集合写真から、最前列の右から2人目を切り抜いた。位置は本の説明文による。"
+  }
  ]
 }

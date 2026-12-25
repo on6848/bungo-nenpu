@@ -2799,5 +2799,84 @@
    "lic": "CC BY-SA 4.0",
    "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
+ ],
+ "小泉八雲": [
+  {
+   "file": "yakumo-dublin.jpg",
+   "cap": "1852年8月に着いた、ダブリンのロウアー・ガーディナー街48番地（2016年撮影）。父の実家があった",
+   "year": 1852,
+   "w": 560,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Commemorative_plaque_to_Lafcadio_Hearn_(1850-1904),_48_Gardiner_Street_Lower,_Dublin,_Ireland._In_context.jpg",
+   "by": "Miles-e-piles",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "yakumo-giglampz.jpg",
+   "cap": "画家のファーニーとシンシナティで創刊した週刊誌『イ・ジグランプス』の創刊号の表紙。1874年6月21日付",
+   "year": 1874,
+   "w": 562,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Ye_Giglampz.jpg",
+   "by": "George M. Gould『Concerning Lafcadio Hearn』（1908年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "yakumo-neworleans.jpg",
+   "cap": "1881年末から1887年まで部屋を借りた、ニューオーリンズのクリーヴランド街の家（2010年撮影）",
+   "year": 1881,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Hearn_House_NOLA_Cleveland_Front.jpg",
+   "by": "Infrogmation of New Orleans",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "yakumo-saintpierre.jpg",
+   "cap": "1887年10月から住んだマルティニーク島サン＝ピエールの大通り。『仏領西インド諸島の二年間』（1890年）の挿絵",
+   "year": 1887,
+   "w": 510,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Two_years_in_the_French_West_Indies.djvu",
+   "by": "ハーパー社刊の原著の挿絵",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "yakumo-matsue.jpg",
+   "cap": "1891年6月から11月まで住んだ松江・北堀町の旧居の庭（2006年撮影）",
+   "year": 1891,
+   "w": 840,
+   "h": 558,
+   "page": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn%27s_old_house_in_Matsue_01.JPG",
+   "by": "Reggaeman",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "yakumo-yaizu.jpg",
+   "cap": "1897年の夏から2階を借りた、焼津の魚屋・山口乙吉の家（2014年撮影）。愛知県の明治村に移築された",
+   "year": 1897,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn%27s_Summering_House_front_2014_Museum_Meiji_Mura.jpg",
+   "by": "Morio",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "yakumo-kwaidan.jpg",
+   "cap": "『怪談』の原著の扉。初版は1904年4月2日、写真は1911年の版",
+   "year": 1904,
+   "w": 555,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Kwaidan;_Stories_and_Studies_of_Strange_Things_-_Hearn_-_1904.djvu",
+   "by": "Houghton Mifflin 社",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  }
  ]
 }

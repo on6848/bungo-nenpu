@@ -2762,5 +2762,35 @@
    "url": "https://www.hibinoshinbun.com/2022/11/29/474/",
    "basis": "本人の「わが青春の記」を紹介した新聞記事。座標は前橋の中心部に置いた概略の位置"
   }
+ ],
+ "小泉八雲": [
+  {
+   "year_to": null,
+   "date": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "",
+   "photo": [],
+   "year": 1891,
+   "year_basis": "松江市の資料に、1890年から1891年頃とある",
+   "shop": "山口薬局（橘泉堂山口卯兵衛商店）",
+   "kind": "その他",
+   "place": "松江市末次本町34",
+   "g": [
+    35.4685,
+    133.054
+   ],
+   "text": "松江大橋の北詰にある薬局。八雲は女中に頼み、この店でビールを買わせていた。",
+   "src": "松江市 調査コラム第54回「山口薬局文書」",
+   "url": "https://www.city.matsue.lg.jp/material/files/group/33/chosa_colmn54a.pdf",
+   "basis": "松江市の資料と、店の当主の話を載せた記事",
+   "title": "「山口薬局」でビールを買う"
+  }
  ]
 }
