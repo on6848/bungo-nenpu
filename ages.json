@@ -1784,5 +1784,61 @@
    "h": 318,
    "crop_note": ""
   }
+ ],
+ "石川達三": [
+  {
+   "file": "tatsuzo-age-1953.jpg",
+   "year": 1953,
+   "age": 47,
+   "cap": "街頭で",
+   "page": "https://commons.wikimedia.org/wiki/File:Tatsuzo_Ishikawa_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "tatsuzo-age-1954.jpg",
+   "year": 1954,
+   "age": 48,
+   "cap": "ゴルフクラブを持って",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Tatsuzo.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 293,
+   "h": 373,
+   "crop_note": ""
+  }
+ ],
+ "梶井基次郎": [
+  {
+   "file": "kajii-age-1925.jpg",
+   "year": 1925,
+   "age": 24,
+   "cap": "『青空』を創刊した年",
+   "page": "https://commons.wikimedia.org/wiki/File:Motojir%C5%8D_Kajii,_1925.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kajii-age-1931.jpg",
+   "year": 1931,
+   "age": 29,
+   "cap": "兵庫県稲野村の兄の家で",
+   "page": "https://commons.wikimedia.org/wiki/File:Motojir%C5%8D_Kajii,_January_1931.jpg",
+   "by": "梶井謙一",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
  ]
 }

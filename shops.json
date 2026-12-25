@@ -1888,5 +1888,34 @@
    "url": "https://www.aozora.gr.jp/cards/001749/card56788.html",
    "basis": "本人の随筆"
   }
+ ],
+ "石川達三": [
+  {
+   "year": 1939,
+   "year_to": null,
+   "date": "1939-03-28",
+   "year_basis": "年譜の日付",
+   "shop": "レインボウ・グリル",
+   "kind": "洋食",
+   "place": "内幸町の大阪ビル（現・千代田区内幸町）",
+   "g": [
+    35.6706,
+    139.7553
+   ],
+   "text": "井上友一郎の小説『波の上』の出版記念会に出席した。徳田秋声、広津和郎、坂口安吾ら数十人が集まった。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ（年譜）」",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "basis": "参会者を挙げる坂口安吾の年譜"
+  }
  ]
 }
