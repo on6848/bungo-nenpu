@@ -1,0 +1,666 @@
+{
+ "夏目漱石": [
+  {
+   "kind": "食べ物",
+   "title": "濃い味の中国料理と西洋料理",
+   "text": "「私は濃厚な物がいい」と書き、中国料理と西洋料理を好んだ。自分の舌を「幼穉な味覚」と評している。",
+   "when": "1914年ごろ",
+   "year": 1914,
+   "src": "夏目漱石「文士の生活」（1914年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2679.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "草色の羊羹",
+   "text": "甘いものが好きで、来客には上等の生菓子を出した。弟子の寺田寅彦は、草色の羊羹が好きだったと回想している。",
+   "src": "寺田寅彦「夏目漱石先生の追憶」",
+   "url": "https://www.aozora.gr.jp/cards/000042/card2472.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "青豆のスープ",
+   "text": "寺田寅彦とレストランに入ると、青豆のスープがあるかと店の人に尋ねるのが常だった。",
+   "src": "寺田寅彦「夏目漱石先生の追憶」",
+   "url": "https://www.aozora.gr.jp/cards/000042/card2472.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "ハム",
+   "text": "高浜虚子への手紙に「ハムは大好物だから大に喜んで食います」と書いた。",
+   "when": "1906年11月",
+   "year": 1906,
+   "src": "高浜虚子「漱石氏と私」所収の書簡",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html"
+  },
+  {
+   "kind": "飲み物",
+   "title": "お酒は苦手",
+   "text": "日本酒は一杯ならおいしいが、二、三杯でもう飲めなくなった。その代わりに菓子を食べた。",
+   "when": "1914年ごろ",
+   "year": 1914,
+   "src": "夏目漱石「文士の生活」（1914年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2679.html"
+  },
+  {
+   "kind": "趣味",
+   "title": "謡曲",
+   "text": "宝生新に習い、6〜7年続けた。本人は「半分運動のつもりで唸る」と書いている。",
+   "when": "1914年ごろ",
+   "year": 1914,
+   "src": "夏目漱石「文士の生活」（1914年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2679.html"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "明るくて暖かい場所",
+   "text": "日の当たる縁側に机を持ち出し、麦わら帽子をかぶって原稿を書くこともあった。",
+   "when": "1914年ごろ",
+   "year": 1914,
+   "src": "夏目漱石「文士の生活」（1914年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2679.html"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "ターナーの絵",
+   "text": "イギリスの画家ターナーの絵が好きで、弟子の寺田寅彦にたびたび話をした。",
+   "src": "寺田寅彦「夏目漱石先生の追憶」",
+   "url": "https://www.aozora.gr.jp/cards/000042/card2472.html"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "セピア色のインク",
+   "text": "ブルーブラックのインクが嫌いで、セピア色のインクを買って万年筆に入れていた。",
+   "src": "夏目漱石「余と万年筆」",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2675.html"
+  },
+  {
+   "kind": "動物",
+   "title": "猫の墓",
+   "text": "飼い猫が死ぬと、墓標の表に「猫の墓」と書き、裏に「この下に稲妻起る宵あらん」という句を添えた。",
+   "when": "1909年発表の随筆",
+   "year": 1909,
+   "src": "夏目漱石「永日小品」（1909年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card758.html"
+  }
+ ],
+ "芥川龍之介": [
+  {
+   "kind": "食べ物",
+   "title": "いちじく",
+   "text": "果物が好きで、一番の好物はいちじくだった。柿、干しぶどう、バナナなど、酸味のないものを選んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "しるこ",
+   "text": "お酒を飲まない仲間のために、東京からしるこ屋が減ったことを惜しむ随筆を書いた。",
+   "when": "1927年",
+   "year": 1927,
+   "src": "芥川龍之介「しるこ」（1927年）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card24452.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "食後のトマト",
+   "text": "夏の好物に鯛のうしお、枝豆の塩ゆで、鮑の塩蒸しなどを挙げ、食後に大きなトマトを5〜6個食べると答えた。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "煎茶",
+   "text": "机のそばの火鉢に鉄瓶をかけ、湯を1日に3回空にするほど煎茶を飲んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "苦手",
+   "title": "そら豆とみかん",
+   "text": "たいていのものは食べたが、そら豆だけは嫌いだった。酸っぱい果物も苦手で、みかんを筆頭に挙げた。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "冬",
+   "text": "「僕は一体冬はすきだから十一月十二月皆好きだ」と書いた。東京の12月の自然と町の様子を好んだ。",
+   "src": "芥川龍之介「一番気乗のする時」",
+   "url": "https://www.aozora.gr.jp/cards/000879/card3748.html"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "『西遊記』と『水滸伝』",
+   "text": "子供のころから愛読し、『水滸伝』の108人の豪傑の名前をすべて暗記していた時期がある。",
+   "src": "芥川龍之介「愛読書の印象」（1920年）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card4872.html"
+  },
+  {
+   "kind": "趣味",
+   "title": "骨董、芝居、俳句",
+   "text": "骨董や絵を眺め、芝居を観て、俳句を作った。田端の文士や芸術家とは趣味を通じて交流した。",
+   "src": "田端文士村記念館 企画展「芥川龍之介 余暇のたのしみ」（artscape）",
+   "url": "https://artscape.jp/exhibitions/53589/"
+  },
+  {
+   "kind": "習慣",
+   "title": "茶箕のペン皿",
+   "text": "師の漱石が茶箕をペン皿に使うのをまねて、家に伝わる紫檀の茶箕を自分のペン皿にした。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "芥川龍之介「身のまはり」（1925年）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card3782.html"
+  },
+  {
+   "kind": "人柄",
+   "title": "友人を料理にたとえる",
+   "text": "友人たちを食べ物に見立てた随筆を書き、室生犀星は「干物にして食ふより仕方がない」と記した。",
+   "when": "1927年4月",
+   "year": 1927,
+   "src": "芥川龍之介「食物として」（1927年）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card3795.html"
+  }
+ ],
+ "太宰治": [
+  {
+   "kind": "食べ物",
+   "title": "おでん",
+   "text": "若いころは大食いで、豆腐、がんもどき、大根、また豆腐という順におでんを食べ続け、檀一雄を驚かせた。",
+   "src": "太宰治「食通」（1942年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1597.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "安くておいしいもの",
+   "text": "「安くておいしいものを、たくさん食べられたら、これに越した事はない」と書き、これを食通の奥義とした。",
+   "when": "1942年",
+   "year": 1942,
+   "src": "太宰治「食通」（1942年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1597.html"
+  },
+  {
+   "kind": "飲み物",
+   "title": "湯豆腐で飲むお酒",
+   "text": "甲府の小さな借家に住んだころは、午後4時ごろから湯豆腐をさかなにお酒を飲んだ。",
+   "when": "1939年ごろ",
+   "year": 1939,
+   "src": "太宰治「十五年間」（1946年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1570.html"
+  },
+  {
+   "kind": "趣味",
+   "title": "映画",
+   "text": "たいていの映画で泣いた。船橋で観た時代劇では、翌朝に思い出してまた泣いた。",
+   "src": "太宰治「弱者の糧」",
+   "url": "https://www.aozora.gr.jp/cards/000035/card42367.html"
+  },
+  {
+   "kind": "身なり",
+   "title": "ゴム長靴",
+   "text": "履くのも脱ぐのも簡単だと気に入り、大学のころは晴れの日も履いて歩いて友人に止められた。",
+   "when": "大学生のころ",
+   "src": "太宰治「服装に就いて」（1941年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card256.html"
+  },
+  {
+   "kind": "身なり",
+   "title": "五尺六寸五分の長身",
+   "text": "身長は五尺六寸五分（約171cm）だった。目立つことを気にし、帽子をかぶるだけで友人に止められたと書いた。",
+   "src": "太宰治「服装に就いて」（1941年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card256.html"
+  },
+  {
+   "kind": "身なり",
+   "title": "角帯と義太夫",
+   "text": "弘前高等学校の1年生のとき、縞の着物に角帯を締め、師匠のもとで義太夫を習った。",
+   "when": "1927年ごろ",
+   "year": 1927,
+   "src": "太宰治「服装に就いて」（1941年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card256.html"
+  },
+  {
+   "kind": "苦手",
+   "title": "犬",
+   "text": "散歩中に犬にほえられて悲鳴を上げた。連れの友人がステッキで犬を追い払った。",
+   "when": "1940年ごろ",
+   "year": 1940,
+   "src": "太宰治「このごろ」（1940年）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card52373.html"
+  },
+  {
+   "kind": "人柄",
+   "title": "照れ隠しのお酒",
+   "text": "豊島与志雄は、太宰は率直に話すと気恥ずかしくなり、照れ隠しにお酒を飲んだと回想している。",
+   "when": "1948年",
+   "year": 1948,
+   "src": "豊島与志雄「太宰治との一日」",
+   "url": "https://www.aozora.gr.jp/cards/000906/card42582.html"
+  }
+ ],
+ "森鷗外": [
+  {
+   "kind": "食べ物",
+   "title": "焼き芋",
+   "text": "学生のころからの好物である。祖母は、上等の羊羹と区別して焼き芋を「書生の羊羹」と呼んだ。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "饅頭茶漬け",
+   "text": "ご飯に饅頭をのせてお茶をかける食べ方を好んだ。文京区には、この好物を再現した菓子を売る店がある。",
+   "src": "文京区「文京ソコヂカラ×鴎外」",
+   "url": "https://www.city.bunkyo.lg.jp/b012/p005219.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "焼きなす",
+   "text": "なすは料理法を問わず好きだった。炭火で焼いて味をつけたなすを、皮からはがしながら食べた。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "えんどう",
+   "text": "さや付きのまま薄味で煮たえんどうを、前歯でしごいて食べた。残った筋は器の端に並べた。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "卵入りの握り飯",
+   "text": "仕事に持っていく弁当は、かつお節を入れた炒り卵の握り飯2個だった。毎朝母が作り、飽きたとは言わなかった。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  },
+  {
+   "kind": "苦手",
+   "title": "牛乳",
+   "text": "母がブランデーや砂糖を入れて工夫しても、出勤前の牛乳にはほとんど手をつけなかった。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  },
+  {
+   "kind": "趣味",
+   "title": "レクラム料理",
+   "text": "ドイツのレクラム文庫の料理書から献立を選び、客をもてなした。家族はこれを「レクラム料理」と呼んだ。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "サフランの鉢",
+   "text": "白山下の花屋で球根を2個買い、書斎に置いた。鉢にほこりが積もっても、ときどき水をやった。",
+   "when": "1913年12月",
+   "year": 1913,
+   "src": "森鷗外「サフラン」（1914年）",
+   "url": "https://www.aozora.gr.jp/cards/000129/card685.html"
+  },
+  {
+   "kind": "習慣",
+   "title": "短い睡眠",
+   "text": "親友の賀古鶴所によると、4時間以上寝たことがなかった。明け方4時まで書斎の明かりがついていた日もある。",
+   "src": "内田魯庵「鴎外博士の追憶」",
+   "url": "https://www.aozora.gr.jp/cards/000165/card49566.html"
+  },
+  {
+   "kind": "苦手",
+   "title": "万年筆",
+   "text": "新しいものをあまり好まず、万年筆を嫌った。",
+   "src": "小金井喜美子「鴎外の思い出」",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html"
+  }
+ ],
+ "正岡子規": [
+  {
+   "kind": "食べ物",
+   "title": "柿",
+   "text": "「さすが柿好きの余も驚いた」と書くほど山盛りの御所柿を奈良の宿で出され、東大寺の鐘を聞きながら食べた。",
+   "when": "1895年10月",
+   "year": 1895,
+   "src": "正岡子規「くだもの」（1901年）",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50383.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "果物",
+   "text": "学生のころは、一度に大きな梨なら6〜7個、樽柿なら7〜8個、みかんなら15〜20個を食べた。",
+   "when": "学生のころ",
+   "src": "正岡子規「くだもの」（1901年）",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50383.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "いちご",
+   "text": "神戸で入院中、高浜虚子と河東碧梧桐が毎朝いちごを摘んで届けた。帰京後は庭の垣根に西洋いちごを植えた。",
+   "when": "1895年",
+   "year": 1895,
+   "src": "正岡子規「くだもの」（1901年）",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50383.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "桑の実",
+   "text": "木曽の旅では桑の実を食べ続け、その日は6里（約24km）しか歩けなかった。味を「他に較べる者もない」と褒めた。",
+   "src": "正岡子規「くだもの」（1901年）",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50383.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "うなぎの蒲焼",
+   "text": "松山で漱石の家に住んだとき、昼に蒲焼を取り寄せた。代金は漱石に払ってもらい、東京へ帰った。",
+   "when": "1895年",
+   "year": 1895,
+   "src": "夏目漱石「正岡子規」（1908年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card1751.html"
+  },
+  {
+   "kind": "食べ物",
+   "title": "菓子パンとココア",
+   "text": "病床の記録に、菓子パンを5〜6個食べた日や、牛乳を加えたココアを味わった日のことを書いた。",
+   "when": "1901年",
+   "year": 1901,
+   "src": "正岡子規「墨汁一滴」（1901年）",
+   "url": "https://www.aozora.gr.jp/cards/000305/card1897.html"
+  },
+  {
+   "kind": "趣味",
+   "title": "草花の写生",
+   "text": "1899年の秋、もらった絵の具で机の上の秋海棠を描いた。画家たちに褒められ「嬉しくてたまらん」と書いた。",
+   "when": "1899年秋",
+   "year": 1899,
+   "src": "正岡子規「画」（1900年）",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50380.html"
+  },
+  {
+   "kind": "人柄",
+   "title": "火鉢で牛肉",
+   "text": "学生のころ、寒いので火鉢を便所に持ち込んだ。漱石によると、子規はその同じ火鉢で牛肉を煮て食べた。",
+   "when": "学生のころ",
+   "src": "夏目漱石「正岡子規」（1908年）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card1751.html"
+  }
+ ],
+ "田山花袋": [
+  {
+   "kind": "食べ物",
+   "title": "手打ちそば",
+   "text": "信濃からそば粉を取り寄せて自分でそばを打ち、「僕の隠し芸だ」と語った。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "お酒",
+   "text": "以前は朝も昼も晩も飲んだ。肺炎にかかって晩酌をやめ、その後は外で出されたときに飲んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "菊池寛": [
+  {
+   "kind": "食べ物",
+   "title": "まぐろの鮨",
+   "text": "「特に好きなものと聞かれれば、鮨である」と答え、中でもまぐろの鮨を好んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "チキン・サンドイッチ",
+   "text": "文藝春秋社と同じビルの「レインボー・グリル」のチキン・サンドイッチを、好物の一つに挙げた。",
+   "when": "1935年ごろ",
+   "year": 1935,
+   "src": "菊池寛「話の塵」（1935年、菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "冷肉とトマト",
+   "text": "夏の料理では、冷肉にトマトを添えた西洋料理が好きだと答えた。食後のデザートもたくさん食べたがった。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "コーヒーの味の違い",
+   "text": "なじみの店で、昨日のコーヒーと違うと言い当てた。鍋を洗わずにいれたコックが謝ったという。",
+   "src": "荒井とみ三『高松今昔記』（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "人柄",
+   "title": "おでんと鮨の食べ比べ",
+   "text": "高松中学のころ、同級生とおでんや鮨の食べ比べをして、負けたことがなかったと伝えられる。",
+   "when": "中学生のころ",
+   "src": "荒井とみ三『高松今昔記』（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "習慣",
+   "title": "同じ店に通い詰める",
+   "text": "気に入ると同じ店に何度も通い、行かなくなるとまったく行かなくなる癖があると書いた。",
+   "when": "1935年ごろ",
+   "year": 1935,
+   "src": "菊池寛「話の塵」（1935年、菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "永井荷風": [
+  {
+   "kind": "食べ物",
+   "title": "夏の洋食",
+   "text": "夏の料理に、そうめん入りのコンソメ、鮎、青菜のサンドイッチ、トマトを挙げた。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "甘めの白ワイン",
+   "text": "夏には少し甘い白ワインがよいと答え、和食にも白ワインが必要だと書いた。食後はコーヒーを選んだ。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "冷ややっことなすの鴫焼き",
+   "text": "和食では、小鮒の雀焼、冷ややっこ、なすの鴫焼き、水貝を挙げ、ほかに欲しいものはないと答えた。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "島崎藤村": [
+  {
+   "kind": "食べ物",
+   "title": "冷ややっこ",
+   "text": "好きな夏の料理を尋ねる雑誌のアンケートに、「冷豆腐」と一言で答えた。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "武者小路実篤": [
+  {
+   "kind": "食べ物",
+   "title": "うなぎと刺身",
+   "text": "好物にうなぎと刺身を挙げ、刺身はまぐろを好んだ。「新しき村」では、うなぎは取れたが刺身は食べられなかった。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "みかんと餅菓子",
+   "text": "果物ではみかんが一番好きで、餅菓子もたくさん食べた。友人の中で自分が一番の間食家だと語った。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "苦手",
+   "title": "きゅうりとトマト",
+   "text": "きゅうり、煮た大根、じゃがいも、トマトを嫌いなものに挙げた。大根は漬物なら食べた。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "甘酒",
+   "text": "お酒は飲めず、白酒と甘酒なら飲めた。里見弴には「武者はサイダアで酔うからいい」とからかわれた。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "佐藤春夫": [
+  {
+   "kind": "食べ物",
+   "title": "果物",
+   "text": "果物を最も好んだ。「仙人の木の実を以て常食する事宜なる哉」と書いている。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "羊羹",
+   "text": "間食には甘いものを好み、羊羹を一さお食べるほどだった。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "お酒は弱い",
+   "text": "顔を見た人には酒飲みだと思われたが、一杯で顔が、二杯で全身が赤くなった。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "習慣",
+   "title": "台所での料理",
+   "text": "台所をのぞき、ときどき自分で料理をした。本人は「君子らしからざる趣味ならんか」と書いている。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "涼しい部屋と友達",
+   "text": "好きな夏の料理を尋ねられ、食べ物よりも涼しい部屋と2〜3人の友達がいるとよいと答えた。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "正宗白鳥": [
+  {
+   "kind": "食べ物",
+   "title": "うなぎと天ぷら",
+   "text": "好きな食べ物を問われ、うなぎと天ぷらを挙げた。年を取ってからは西洋料理より日本料理を好んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "夏の牛乳とパン",
+   "text": "胃腸が弱く、暑い時期はほとんど食欲がなかった。夏は牛乳とパンが一番胃に合うと答えた。",
+   "when": "1918年ごろ",
+   "year": 1918,
+   "src": "「私の好きな夏の料理」『中央公論』1918年8月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "白湯と水",
+   "text": "お茶をほとんど飲まず、代わりに白湯を飲んだ。東京では毎朝起きるとすぐに水道の水を一杯飲んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "苦手",
+   "title": "ビール",
+   "text": "ビールは飲めなかった。日本酒は二、三杯で酔うが、いつもおいしいと感じていた。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ],
+ "久米正雄": [
+  {
+   "kind": "食べ物",
+   "title": "なす",
+   "text": "「殊に好物は茄子で、煮ても焼いても漬けても」よいと語った。なすの時期が終わると寂しがった。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "食べ物",
+   "title": "柿とバナナ",
+   "text": "果物では柿を一番好み、次にバナナを好んだ。西洋料理の食後の果物でも、この二つを選んだ。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "飲み物",
+   "title": "濃いコーヒー",
+   "text": "カフェによく出入りした。安い店の薄いコーヒーは飲めず、資生堂の濃いコーヒーをおいしいと語った。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  },
+  {
+   "kind": "習慣",
+   "title": "執筆中はお酒を飲まない",
+   "text": "ふだんは毎晩のようにお酒を飲んだが、創作中は決して飲まなかった。",
+   "when": "1925年ごろ",
+   "year": 1925,
+   "src": "「現代十作家の生活振り」『文章倶楽部』1925年1月号（菊池寛記念館「寛のグルメ」所収）",
+   "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/kikuchikan/collection.files/kansgourmetdata.pdf"
+  }
+ ]
+}

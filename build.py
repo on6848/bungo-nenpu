@@ -125,7 +125,7 @@ def events(n):
                     x = P_('。'.join(filter(None, [re.search('（(.*?)）', role)[1] if '（' in role else '', clean(m.get('note'))]))) + (f'<p class="to"><b>{until(z)}まで</b></p>' if z and not same and not dead else '') + (f'<p class="same"><b>{verb}</b>' + ''.join(f'<span>{link(q)}<small>{span(ym(r["from"])[0], ym(r["to"])[0]) if r.get("to") else str(ym(r["from"])[0]) + "年〜"}</small></span>' for q, r in mates) + '</p>' if mates else '')
                     r_ = re.sub('（.*?）', '', role); ev.append((d, k, o[gk] + ('に入学' if r_ in ('学生', '生徒') else f'の{r_}になる' if r_ else 'に加わる' if k == '会' else 'に入る'), x, src(m), None))
                     if close and z and not same and not dead and not m.get('period_assumed'): ev.append((iso_dt(z), k, o[gk] + ('の在学が終わる' if '学生' in role or '生徒' in role else f'の{role}を辞める' if role else 'を離れる'), '', src(m), None))
-    mem(DD['orgs'], 'org', '学', '同じところにいた文豪', True); mem(A['groups'], 'group', '会', '同じ会・雑誌の文豪', False); mem(HH['orgs'], 'org', '会', '同じ団体の文豪', False)
+    mem(DD['orgs'], 'org', '学', '同じ場所で過ごした文豪', True); mem(A['groups'], 'group', '会', '同じ会・雑誌の文豪', False); mem(HH['orgs'], 'org', '会', '同じ団体の文豪', False)
     for b in B['edges']:
         if n in (b['master'], b['disciple']) and not b.get('unverified') and b.get('from'):
             o = b['disciple'] if b['master'] == n else b['master']; ev.append((iso_dt(b['from']), '師', f'{o}{"を指導" if b["master"] == n else "に師事"}', P_(clean(b.get('what'))) + (f'<p class="same">{link(o)}</p>' if o in SLUG else ''), src(b), None))
@@ -263,8 +263,8 @@ def person(n):
         if prev and y - prev > 1: tl += f'<div class="gap" style="height:{min(12, y - prev - 1) * 24}px"></div>'
         prev = y; li = ''
         for d, k, h, body, s, i in ys[y]:
-            nd = f'<i class="nd">{num[i] if i in num else {"生": "生", "没": "没", "小": ""}.get(k) if k in "生没小" else ico(k)}</i>'
-            if k == '好': nd = f'<i class="nd">{ico(i[1])}</i>'; i = None
+            nd = f'<i class="nd">{num[i] if i in num else {"生": "生", "没": "没", "小": ""}.get(k) if k in "生没小" else ico(i[1] if k == '好' else k)}</i>'
+            if k == '好': i = None
             li += f'<li class="it k{k}"' + (f' data-s="{i}"' if i is not None and geo(S[i]) else '') + f'><time>{e(d[3])}</time>{nd}<div><h3>{e(h)}</h3>{body}{s}</div></li>'
         fg = ''.join(map(figure, ph.get(y, [])))
         tl += f'<section class="yr{" after" if y > int(b) else ""}" id="y{y}"><h2><b>{y}</b><span>{wareki(y)}</span>' + (f'<span>{y - y0}歳</span>' if y <= int(b) else '') + f'</h2><div>{era(n, y, y in has)}<ol>{li}</ol></div>{fg}</section>'
