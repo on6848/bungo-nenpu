@@ -196,5 +196,17 @@
   "by": "朝日新聞社",
   "lic": "パブリックドメイン",
   "licurl": ""
+ },
+ "若山牧水": {
+  "page": "https://www.ndl.go.jp/portrait/datas/6060",
+  "by": "『牧水全集』第3巻（改造社、1929年）所収、国立国会図書館「近代日本人の肖像」",
+  "lic": "パブリックドメイン",
+  "licurl": "https://www.ndl.go.jp/portrait/about"
+ },
+ "与謝野鉄幹": {
+  "page": "https://www.ndl.go.jp/portrait/datas/6247",
+  "by": "『幕末・明治・大正回顧八十年史』第11輯（東洋文化協会、1936年）所収、国立国会図書館「近代日本人の肖像」",
+  "lic": "パブリックドメイン",
+  "licurl": "https://www.ndl.go.jp/portrait/about"
  }
 }

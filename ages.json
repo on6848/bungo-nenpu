@@ -2172,5 +2172,87 @@
    "h": 560,
    "crop_note": "上半身を切り抜いた。"
   }
+ ],
+ "若山牧水": [
+  {
+   "file": "bokusui-age-1907.jpg",
+   "year": 1907,
+   "age": 21,
+   "cap": "1907年7月、和服の写真",
+   "page": "https://dl.ndl.go.jp/pid/1259745/1/4",
+   "by": "作者不詳（『牧水全集』第11巻、改造社に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "2人が写る写真から、左の人物を切り抜いた。"
+  },
+  {
+   "file": "bokusui-age-1909.jpg",
+   "year": 1909,
+   "age": 24,
+   "cap": "1909年12月、福永挽歌、佐藤緑葉との写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Wakayama_Bokusui_and_Fukunaga_Banka_Satou_Ryokuyo.jpg",
+   "by": "作者不詳（『牧水全集』第1巻、改造社に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "3人が写る写真から、左端の人物を切り抜いた。"
+  },
+  {
+   "file": "bokusui-age-1910.jpg",
+   "year": 1910,
+   "age": 24,
+   "cap": "1910年7月、麦わら帽子をかぶった牧水",
+   "page": "https://dl.ndl.go.jp/pid/1883090/1/4",
+   "by": "作者不詳（『牧水全集』第1巻、改造社に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "立ち姿の写真の上半身を切り抜いた。"
+  },
+  {
+   "file": "bokusui-age-1913.jpg",
+   "year": 1913,
+   "age": 27,
+   "cap": "1913年1月の牧水",
+   "page": "https://dl.ndl.go.jp/pid/1259745/1/5",
+   "by": "作者不詳（『牧水全集』第11巻、改造社に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身の写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "bokusui-age-1928.jpg",
+   "year": 1928,
+   "age": 42,
+   "cap": "1928年1月の牧水",
+   "page": "https://dl.ndl.go.jp/pid/1883120/1/4",
+   "by": "作者不詳（『牧水全集』第4巻、改造社に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身の写真の周囲を切り抜いた。"
+  }
+ ],
+ "与謝野鉄幹": [
+  {
+   "file": "tekkan-age-1931.jpg",
+   "year": 1931,
+   "age": 58,
+   "cap": "1931年5月22日、函館での記念写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki_Ikuu1931.jpg",
+   "by": "作者不詳（宮崎郁雨『函館の砂』、1960年に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 250,
+   "h": 318,
+   "crop_note": "集合写真から、前列左の人物を切り抜いた。"
+  }
  ]
 }

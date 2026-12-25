@@ -2443,5 +2443,172 @@
    "url": "https://cm-tvedras.pt/artigos/detalhes/kazuo-dan-1",
    "basis": "市の公式サイトの記事。座標は概略の位置"
   }
+ ],
+ "若山牧水": [
+  {
+   "year_to": 1922,
+   "date": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "http://www.yumotokan-izu.jp/",
+   "photo": [],
+   "year": 1921,
+   "year_basis": "改造社版『牧水全集』第12巻の年譜に、1921年3月の滞在とある。宿の公式サイトは1922年3月から4月の滞在を伝える",
+   "shop": "湯本館",
+   "kind": "その他",
+   "place": "静岡県伊豆市湯ケ島1656-1",
+   "g": [
+    34.8913,
+    138.9237
+   ],
+   "text": "湯ヶ島温泉の宿に1921年3月と翌年の春に滞在し、山桜の歌を詠んだ。夜明けの湯船から、渓流の霧を眺めた。",
+   "src": "若山牧水「湯槽の朝」、湯本館 公式サイト",
+   "url": "http://www.yumotokan-izu.jp/",
+   "basis": "本人の随筆と宿の公式サイト",
+   "title": "温泉宿「湯本館」に滞在する"
+  },
+  {
+   "year_to": null,
+   "date": "1924-01-01",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.toikan.com/",
+   "photo": [
+    {
+     "file": "shop-toikan.jpg",
+     "cap": "現在の牧水荘 土肥館（2009年撮影）",
+     "w": 840,
+     "h": 631,
+     "page": "https://commons.wikimedia.org/wiki/File:Bokusuis%C5%8D_-Toi_Onsen.jpg",
+     "by": "hiroshi ataka",
+     "lic": "CC BY 2.0",
+     "licurl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ],
+   "year": 1924,
+   "year_basis": "改造社版『牧水全集』第12巻の年譜に、1924年1月1日から2月2日までとある",
+   "shop": "土肥館（現・牧水荘 土肥館）",
+   "kind": "その他",
+   "place": "静岡県伊豆市土肥289-2",
+   "g": [
+    34.9142,
+    138.7939
+   ],
+   "text": "元日に沼津から船で渡り、2月2日まで滞在した。毎年の正月に土肥温泉へ通い、滞在は延べ100泊を超えた。",
+   "src": "牧水荘 土肥館「歴史」、若山牧水「伊豆西海岸の湯」",
+   "url": "https://www.toikan.com/history/",
+   "basis": "宿の公式サイトと本人の随筆",
+   "title": "温泉宿「土肥館」に滞在する"
+  }
+ ],
+ "与謝野鉄幹": [
+  {
+   "year_to": null,
+   "date": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.closeriedeslilas.fr/",
+   "photo": [],
+   "year": 1912,
+   "year_basis": "1912年1月23日付の文章にある",
+   "shop": "ラ・クローズリー・デ・リラ",
+   "kind": "喫茶",
+   "place": "パリ・モンパルナス大通り171番地",
+   "g": [
+    48.8402,
+    2.336
+   ],
+   "text": "夕食の後によく通った。先にパリへ来ていた画家の九里四郎が、初めに連れて行った。",
+   "src": "与謝野寛・晶子「巴里より」",
+   "url": "https://www.aozora.gr.jp/cards/000320/card2168.html",
+   "basis": "本人の紀行。「リラの庭」と書いている。座標は概略の位置"
+  },
+  {
+   "year_to": null,
+   "date": "1912-02-26",
+   "ate": [
+    "アシエット・アングレーズ",
+    "サラダ・リュス",
+    "タルト"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": false,
+   "site": "",
+   "photo": [],
+   "year": 1912,
+   "year_basis": "本文に、ユゴーの誕生日の2月26日の晩とある",
+   "shop": "カフェ・ド・ラ・レジャンス",
+   "kind": "喫茶",
+   "place": "パリ・サントノレ通り161番地",
+   "g": [
+    48.8636,
+    2.3362
+   ],
+   "text": "ユゴーの誕生日を祝う芝居の後に、梅原龍三郎と俳優ムネ・シュリーらと夜食をとった。鉄幹の39歳の誕生日でもあった。",
+   "src": "与謝野寛・晶子「巴里より」",
+   "url": "https://www.aozora.gr.jp/cards/000320/card2168.html",
+   "basis": "本人の紀行。住所と座標は概略の位置"
+  },
+  {
+   "year_to": null,
+   "date": "1912-06-15",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://au-lapin-agile.com/",
+   "photo": [
+    {
+     "file": "shop-lapin-agile.jpg",
+     "cap": "1909年のラパン・アジル",
+     "w": 840,
+     "h": 611,
+     "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_du_%22Lapin_agile%22_-_btv1b53109469m.jpg",
+     "by": "Agence Rol（フランス国立図書館蔵）",
+     "lic": "パブリックドメイン",
+     "licurl": ""
+    }
+   ],
+   "year": 1912,
+   "year_basis": "6月17日付の文章に「一昨日の晩」「土曜の夜」とある。1912年6月15日は土曜日",
+   "shop": "ラパン・アジル",
+   "kind": "酒場",
+   "place": "パリ・ソール通り22番地",
+   "g": [
+    48.8887,
+    2.34
+   ],
+   "text": "晶子を連れて夜に訪れた。主人のフレデリックがギターを弾いてヴェルレーヌの詩を歌い、晶子の手帳に自画像を描いた。",
+   "src": "与謝野寛・晶子「巴里より」",
+   "url": "https://www.aozora.gr.jp/cards/000320/card2168.html",
+   "basis": "本人の紀行。「暗殺の酒場」「兎の酒場」と書いている。座標は概略の位置"
+  }
  ]
 }
