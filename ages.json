@@ -1840,5 +1840,102 @@
    "h": 560,
    "crop_note": ""
   }
+ ],
+ "堀辰雄": [
+  {
+   "file": "hori-age-1932.jpg",
+   "year": 1932,
+   "age": 27,
+   "cap": "銀座のカフェー「キュペル」の前",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo-Hori_Tatsuo_in_1932.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "hori-age-1935.jpg",
+   "year": 1935,
+   "age": 30,
+   "cap": "机に向かう堀辰雄",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo-1935-HoriTatsuo.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "hori-age-1936.jpg",
+   "year": 1936,
+   "age": 31,
+   "cap": "「風立ちぬ」を書いたころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo-Hori_Tatuo-1936-1.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "hori-age-1942.jpg",
+   "year": 1942,
+   "age": 37,
+   "cap": "軽井沢の家で",
+   "page": "https://commons.wikimedia.org/wiki/File:HoriTatsuo-At_Karuizawa-1-1942.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "hori-age-1943.jpg",
+   "year": 1943,
+   "age": 38,
+   "cap": "椅子で本を読む堀辰雄",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo-Hori_Tatsuo-1943.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "中原中也": [
+  {
+   "file": "chuya-age-1925.jpg",
+   "year": 1925,
+   "age": 18,
+   "cap": "銀座の有賀写真館で撮影",
+   "page": "https://www.ndl.go.jp/portrait/datas/6455",
+   "by": "有賀写真館",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "泉鏡花": [
+  {
+   "file": "kyoka-age-1938.jpg",
+   "year": 1938,
+   "age": 64,
+   "cap": "1938年の鏡花。木村伊兵衛の撮影",
+   "page": "https://commons.wikimedia.org/wiki/File:Mr.Izumi_Ky%C5%8Dka_and_Satomi-san_-_1938_-_Kimura_Ihei.png",
+   "by": "木村伊兵衛",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "里見弴と並んだ写真から、右の人物を切り抜いた。"
+  }
  ]
 }

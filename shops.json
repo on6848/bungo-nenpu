@@ -1917,5 +1917,64 @@
    "url": "https://ango-museum.jp/history/chronology/",
    "basis": "参会者を挙げる坂口安吾の年譜"
   }
+ ],
+ "泉鏡花": [
+  {
+   "year": 1928,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「九九九会小記」が発表された年。",
+   "shop": "藤村",
+   "kind": "料亭",
+   "place": "東京・日本橋檜物町（現・中央区八重洲、日本橋付近）",
+   "g": [
+    35.681,
+    139.772
+   ],
+   "text": "友人たちとの月例の会「九九九会」を開いた。会費は9円99銭だった。",
+   "ate": [
+    "もづく",
+    "冷豆腐"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "泉鏡花「九九九会小記」（1928年）",
+   "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+   "basis": "本人の随筆"
+  },
+  {
+   "year": 1933,
+   "year_to": null,
+   "date": null,
+   "year_basis": "宿の名を記した「若菜のうち」が発表された年。",
+   "shop": "新井旅館",
+   "kind": "その他",
+   "place": "静岡県伊豆市修善寺",
+   "g": [
+    34.971,
+    138.927
+   ],
+   "text": "夫婦で滞在した。「若菜のうち」に修善寺の温泉宿として名を記した。1927年に建った離れの客室を気に入っていた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://arairyokan.net/",
+   "photo": [],
+   "src": "泉鏡花「若菜のうち」（1933年）、新井旅館 公式サイト",
+   "url": "https://arairyokan.net/bunka.htm",
+   "basis": "本人の随筆と店の公式サイト"
+  }
  ]
 }

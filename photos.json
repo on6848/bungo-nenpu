@@ -1568,5 +1568,253 @@
    "lic": "パブリックドメイン",
    "licurl": ""
   }
+ ],
+ "堀辰雄": [
+  {
+   "file": "hori-aburaya.jpg",
+   "cap": "定宿にした追分の旅館・油屋（1937年11月の火災で焼失する前の撮影）",
+   "year": 1937,
+   "w": 840,
+   "h": 510,
+   "page": "https://commons.wikimedia.org/wiki/File:Photo_of_Abura-ya.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hori-suisha.jpg",
+   "cap": "追分の水車の前に立つ堀辰雄（1937年秋撮影）",
+   "year": 1937,
+   "w": 610,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Photo-HoriTatsuo_in_1937.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hori-nahoko.jpg",
+   "cap": "『菜穂子』の表紙（1941年、創元社）",
+   "year": 1941,
+   "w": 406,
+   "h": 634,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1133559_菜穂子_part1.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hori-kogen.jpg",
+   "cap": "1941年から1944年まで夏を過ごした山荘を移築した軽井沢高原文庫（2007年撮影）",
+   "year": 1941,
+   "w": 840,
+   "h": 563,
+   "page": "https://commons.wikimedia.org/wiki/File:Kkb01s3872.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "hori-arano.jpg",
+   "cap": "『曠野』の表紙（1944年）",
+   "year": 1944,
+   "w": 400,
+   "h": 615,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1129906_曠野_part1.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hori-ashibi.jpg",
+   "cap": "『花あしび』の表紙（1946年）",
+   "year": 1946,
+   "w": 403,
+   "h": 622,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1130788_花あしび_part1.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hori-kyukyo.jpg",
+   "cap": "晩年を過ごした追分の家。堀辰雄文学記念館で保存（2016年撮影）",
+   "year": 1953,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:160730_Tatsuo_Hori_literature_Memorial_Karuizawa_Nagano_pref_Japan04s3.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "hori-shoko.jpg",
+   "cap": "亡くなる直前に完成した書庫。堀辰雄文学記念館で保存（2016年撮影）",
+   "year": 1953,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:160730_Tatsuo_Hori_literature_Memorial_Karuizawa_Nagano_pref_Japan08s3.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  }
+ ],
+ "中原中也": [
+  {
+   "file": "chuya-seitan.jpg",
+   "cap": "湯田温泉の生家跡に建つ「中原中也誕生之地」の碑（2006年撮影）",
+   "year": 1907,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Nakahara-chuya-memorial-hall03r.jpg",
+   "by": "Oilstreet",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "chuya-yuda.jpg",
+   "cap": "故郷の湯田温泉（2016年撮影）",
+   "year": 1914,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Onsen-dori_Street_in_Yuda_Hot_Spring_Area.jpg",
+   "by": "そらみみ",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "chuya-kuwana.jpg",
+   "cap": "「桑名の駅」を刻んだ桑名駅の詩碑（2008年撮影）",
+   "year": 1935,
+   "w": 630,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Ks_monument1.jpg",
+   "by": "Tempaku44",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "chuya-rimbaud.jpg",
+   "cap": "翻訳した『ランボオ詩抄』の表紙（1936年、山本書店）",
+   "year": 1936,
+   "w": 387,
+   "h": 613,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1121679_ランボオ詩抄.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "chuya-chomonkyo.jpg",
+   "cap": "詩集『在りし日の歌』の「冬の長門峡」に書いた長門峡（2010年撮影）",
+   "year": 1938,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Chomonkyo_during_autumn.JPG",
+   "by": "TT mk2",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ],
+ "泉鏡花": [
+  {
+   "file": "kyoka-4e44b9.jpg",
+   "cap": "金沢・下新町の生家跡に建つ泉鏡花記念館（2009年撮影）",
+   "year": 1873,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Izumi_Kyoka_Kinenkan_Museum01s3s4101.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "kyoka-e2f1d2.jpg",
+   "cap": "『高野聖』の舞台として知られる天生峠（2012年撮影）",
+   "year": 1900,
+   "w": 840,
+   "h": 420,
+   "page": "https://commons.wikimedia.org/wiki/File:Amo_Mountain_pass.jpg",
+   "by": "Alpsdake",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "kyoka-177947.jpg",
+   "cap": "神楽坂の旧居跡に立つ碑（2016年撮影）",
+   "year": 1903,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Kyoka_Izumi_memorial_-_Kagurazaka,_Tokyo_-_DSC04440.jpg",
+   "by": "Daderot",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "kyoka-88a7fe.jpg",
+   "cap": "秋谷の立石公園にある『草迷宮』の文学碑（2010年撮影）",
+   "year": 1908,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E7%9F%B3%E5%85%AC%E5%9C%92%E5%86%85%E3%81%AB%E3%81%82%E3%82%8B%E3%80%81%E6%B3%89%E9%8F%A1%E8%8A%B1%E3%81%AE%E8%A9%A9%E6%96%87%E7%A2%91_Pcs34560_IMG_0738.jpg",
+   "by": "pcs34560",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoka-805d0f.jpg",
+   "cap": "『相合傘』の表紙。橋口五葉の装幀",
+   "year": 1914,
+   "w": 599,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Aiaigasa_by_Hashiguchi_Goy%C5%8D.jpg",
+   "by": "橋口五葉",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoka-1c967c.jpg",
+   "cap": "『相合傘』の口絵。池田輝方・蕉園の画",
+   "year": 1914,
+   "w": 840,
+   "h": 683,
+   "page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_%22Ai_ai_gasa%22_by_Ikeda_Terukata_and_Sh%C5%8Den_(cropped).jpg",
+   "by": "池田輝方・池田蕉園",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoka-ae2b80.jpg",
+   "cap": "夫婦で滞在した修善寺の新井旅館（2011年撮影）",
+   "year": 1933,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Arai_ryokan_20110919.jpg",
+   "by": "Batholith",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoka-02da5d.jpg",
+   "cap": "里見弴（左）と鏡花（右）。木村伊兵衛の撮影",
+   "year": 1938,
+   "w": 840,
+   "h": 562,
+   "page": "https://commons.wikimedia.org/wiki/File:Mr.Izumi_Ky%C5%8Dka_and_Satomi-san_-_1938_-_Kimura_Ihei.png",
+   "by": "木村伊兵衛",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoka-e29535.jpg",
+   "cap": "雑司ヶ谷霊園にある墓（2011年撮影）",
+   "year": 1939,
+   "w": 600,
+   "h": 800,
+   "page": "https://commons.wikimedia.org/wiki/File:IzumiKyoka20110802.jpg",
+   "by": "三人日",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
  ]
 }
