@@ -114,3 +114,4 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .it .plot{border:1.5px solid #8b95a0;border-radius:6px;padding:8px 14px;margin:6px 0;font-size:15px;line-height:1.7}.plot svg{width:18px;height:18px;margin-right:6px;vertical-align:-3px;fill:none;stroke:var(--mark);stroke-width:1.8;stroke-linejoin:round}
 .k小>div>p.plot:first-of-type{display:block;font-size:14px;color:inherit}
 .life rect.b0{fill:#fff;stroke:#4a5561}.life text.b0{fill:var(--ink)}
+.life rect.bq{fill:none;stroke:#8b95a0;stroke-dasharray:3 2}.life text.bq{fill:var(--sub)}

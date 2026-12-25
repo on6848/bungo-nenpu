@@ -48,7 +48,7 @@ def extra(t):   # 注記から日付を除いて残る出来事（「1896年4月
     t = clean(t).split('／')[0]; x = re.sub(r'^(?:（?(?:\d{4}|(?:明治|大正|昭和|慶応|安政|文久)(?:\d+|元))年)?(?:（[^）]*）)?(?:（?\d{1,2}月(?:\d{1,2}日)?)?(?:上旬|初旬|中旬|中ば|下旬|初め|末|頃|ごろ)?(?:（[^）]*）)?[ 、]*', '', t)
     x = re.sub(r'^(?:（[^）]*）|同年|同日|同地で|から|まで|に|の|へ、|、| )+', '', x).strip(' 。、'); x = x[:x.rindex('（')].strip(' 。、') if x.count('（') > x.count('）') else x; x = x.strip('）') if x.count('）') > x.count('（') else x; return x if len(x) > 1 and not re.match(r'^[\d〜（]', x) else ''
 GENERIC = ('東京外', '東京（町名不明）')
-def place(s): return s['area'] if s.get('area') and s['area'] not in GENERIC else (s.get('place_name') or (s.get('pref') if s.get('country') in (None, '日本') else s.get('country')) or s.get('area') or '')
+def place(s): return s['area'] if s.get('area') and s['area'] not in GENERIC else (s.get('place_name') or ((s.get('pref') or '').removesuffix('都') if s.get('country') in (None, '日本') else s.get('country')) or s.get('area') or '')
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 91)
 def geo(s): return (s['town_lat'], s['town_lon']) if s.get('town_lat') else None
 def years(U):
@@ -205,7 +205,7 @@ def town_name(s):   # 説明文の最初の文に書かれた町の名前（「�
     m = re.search(r'([^\s\d、・「」『』/→ぁ-ん]{1,8}?(?:町|村))(?![谷役長立内]|に近)', t); q = re.sub('^(?:本郷|牛込|神田|赤坂|浅草|本所|下谷|小石川|芝|麻布|日本橋|四谷)(?=..)', '', m[1]) if m else ''; return '' if q in ('町', '村') else q
 def heading(n, s):
     """住まいは、直前の住まいとの関係で転居・移住・戻るを分ける。旅先は滞在の目的で分ける"""
-    p = place(s); t = clean(s.get('detail'))
+    p = re.sub('^.*から(.+)への旅$', r'\1', place(s)); t = clean(s.get('detail'))
     if s['kind'] == '季節の滞在': return f'{p}で避暑'
     if p == '航海': return '船で移動する'
     if s['kind'] != '居住':
@@ -220,8 +220,10 @@ def heading(n, s):
     prev = max(before, key=lambda u: u['start']); area = lambda u: (u.get('country'), (u.get('pref') or '')[:2])
     near = prev.get('end') and s['start'] - prev['end'] < .2   # 前の住まいから続けて移ったときだけ「どこから」を書く
     if not p: return '転居'
+    if s['area'] == '東京（町名不明）' and prev.get('pref') == '東京都': return '東京内で転居'
     if place(prev) == p:
-        if addr(prev) == addr(s): return f'{p}の住まいに戻る'
+        now = lambda u: re.findall('現・([^）]*)', clean(u.get('detail')).split('。')[0])   # 住所の文が同じでも、現在の町名が違えば別の家
+        if addr(prev) == addr(s) and not (now(prev) and now(s) and now(prev) != now(s)): return f'{p}の住まいに戻る'
         a, b = town_name(prev), town_name(s); return f'{p}の{b}へ転居' if near and a and b and a != b else f'{p}内で転居'
     if any(place(u) == p for u in before): return f'{p}に戻る'
     return f'{p}へ移住' if area(prev) != area(s) else f'{p}へ転居'
@@ -274,6 +276,11 @@ def lifebar(n, ev):
         for s in sorted((s for s in P[n] if s['kind'] != '居住' and s['start'] < f1 and (s['end'] or s['start'] + .1) > f0), key=lambda s: s['start']):
             x0, x1 = max(c, s['start']), min(f1, s['end'] or s['start'] + .1)
             if x1 - x0 > .02: st.append((x0, x1, place(s), 'b0')); c = x1
+    t = a; q = []   # それでも 3 か月以上残る期間は、住所不明と示す
+    for x0, x1, *_ in sorted(st):
+        if x0 - t >= .25: q.append((t, x0, '住所不明', 'bq'))
+        t = max(t, x1)
+    st += q
     sc = [(fy(m['from']), fy(m['to']) if m.get('to') else fy(m['from']) + 1, x['org'], '') for x in DD['orgs'] for m in x['members'] if m['name'] == n and m.get('from') and not m.get('unverified')]
     gr = [(fy(m['from']), min(b, fy(m['to'])) if m.get('to') else fy(m['from']) + 1, x['group'], '') for x in A['groups'] for m in x['members'] if m['name'] == n and m.get('from') and not m.get('unverified')]
     for lab, it, cl in (('住まい', st, 'b1'), ('学校・仕事', sc, 'b2'), ('会・雑誌', gr, 'b3')):
