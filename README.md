@@ -2,6 +2,13 @@
 
 坪内逍遥から三島由紀夫まで、22 人の文豪の一生を、地図と写真でたどるサイトです。
 
+**公開ページとリンク**
+
+<!-- readme-links:start -->
+- サイト：[文豪の年譜](https://on6848.github.io/bungo-nenpu/)
+- サイト：[https://on6848.github.io/bungo-nenpu/](https://on6848.github.io/bungo-nenpu/)
+<!-- readme-links:end -->
+
 **サイト：https://on6848.github.io/bungo-nenpu/**
 
 ![夏目漱石のページ](docs/soseki.png)
@@ -54,8 +61,6 @@ python3 build.py        # 23 ページを作る
 | 地図の表示 | [Leaflet](https://leafletjs.com/) 1.9.4 | BSD-2-Clause |
 
 肖像は切り抜いて白黒にし、年譜の写真は縮小しました。写真には、コードと別の利用条件が適用されます。
-
-## リンク
 
 - [文豪の年譜](https://on6848.github.io/bungo-nenpu/)
 - [文豪 22 人の居住地と関係のデータ](https://github.com/on6848/bungo-relations-data)
