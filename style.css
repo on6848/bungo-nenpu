@@ -27,7 +27,7 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .nd{position:relative;z-index:1;justify-self:center;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;border:1.5px solid #4a5561;font:700 12px/1 "Noto Sans JP",sans-serif}.nd .ic{width:17px;height:17px;stroke:var(--ink)}
 .k住 .nd,.k生 .nd,.k没 .nd{background:#4a5561;color:#fff}.k住 .nd .ic{stroke:#fff}.k生 .nd,.k没 .nd{width:34px;height:34px;font:700 16px/1 var(--serif);background:var(--ink)}.k生 time,.k没 time{line-height:34px}.k生 h3,.k没 h3{font-size:24px}
 .k小{padding:2px 0}.k小 .nd{width:9px;height:9px;margin-top:10px;background:#4a5561;border-color:#fff;border-width:1px;outline:1px solid #4a5561}.k小 h3{display:inline;font-size:15px;font-weight:500;margin-right:10px;line-height:28px}.k小>div>p:first-of-type{display:inline;font-size:13px;color:var(--sub)}.k小 time{font-weight:500;font-size:14px}.k小 .src{display:inline-block;margin-left:10px;vertical-align:baseline}
-.it small{margin-left:8px}.when{margin-top:8px;font-size:14px}.when>b{font-weight:400;color:var(--sub)}.when dl{margin:2px 0 0}.when dl>div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:0 10px;padding:3px 8px}.when dt{color:var(--sub);line-height:28px}.when dd{margin:0;display:flex;flex-wrap:wrap;gap:4px 14px}.when dd>span{display:inline-flex;align-items:center;gap:5px;max-width:100%}.when dd .who{flex:none}.when .co{background:#eaf0f6;border-radius:4px}.when .co dt{color:var(--ink);font-weight:700}.on .when .co{background:#fff}
+.it small{margin-left:8px}.when{margin-top:8px;font-size:14px}.when>b{font-weight:400;color:var(--sub)}.when dl{margin:2px 0 0}.when dl>div{padding:3px 8px}.when dt{color:var(--sub);line-height:28px}.when dd{margin:0;display:flex;flex-wrap:wrap;gap:4px 14px}.when dd>span{display:inline-flex;align-items:center;gap:5px;max-width:100%}.when dd .who{flex:none}.when .co{background:#eaf0f6;border-radius:4px}.when .co dt{color:var(--ink);font-weight:700}.on .when .co{background:#fff}
 .to{font-size:14px;color:var(--sub)}.to b{font-weight:500;color:var(--ink);margin-right:10px}.stage{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;margin-top:3px}.stage b{font-weight:400;color:var(--sub)}
 .ic{fill:none;stroke:var(--sub);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}.nd .ic{stroke:var(--ink)}.k住 .nd .ic{stroke:#fff}
 .on{background:#eaf0f6}.on .nd{background:var(--mark);border-color:var(--mark);color:#fff}.on .nd .ic{stroke:#fff}
@@ -64,3 +64,33 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .k住 .nd::before,.k住 .nd::before,.k生 .nd::before,.town .pt::before{background:#4a5561}.k生 .nd::before{background:var(--ink);border-color:var(--ink)}.town .pt::before{border-color:#fff}.pt.t::before{border-style:dashed}
 .pt.on::before,.town .pt.on::before,.on.k住 .nd::before,.on.k旅 .nd::before,.on.k生 .nd::before{background:var(--mark);border-color:var(--mark)}
 .k旅 .nd{color:var(--ink)}.k旅 .nd .ic{display:none}.k住 .nd,.k生 .nd{margin-bottom:4px}
+
+/* 見出しの帯・絞り込み・目次 */
+.person .top{position:sticky;top:0;z-index:1000;background:#fffffff2;display:flex;align-items:center;gap:24px;height:54px;padding-top:0;padding-bottom:0}.here{display:flex;align-items:center;gap:10px}.here[hidden]{display:none}.here img{width:34px;height:42px;object-fit:cover;object-position:50% 12%;filter:grayscale(1)}.here span{color:var(--sub);font-variant-numeric:tabular-nums}
+.person .yr>h2{top:64px}.maps{top:62px;height:calc(100vh - 76px)}.person{scroll-padding-top:64px}
+.jump{display:flex;flex-wrap:wrap;gap:8px 22px;margin:-34px 0 40px;font-size:15px}
+.find{display:flex;gap:12px;align-items:center;margin:4px 0 16px}.find input{font:inherit;width:min(320px,100%);padding:6px 14px;border:1.5px solid var(--line);border-radius:99px}.find input:focus{outline:2px solid var(--mark);border-color:transparent}.ppl li[hidden]{display:none}
+/* 年齢ごとの写真と人となり */
+.ages h2,.self h2{font-size:22px;margin:12px 0 14px}.ages ol{list-style:none;margin:0 0 36px;padding:0 0 10px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity}.ages li{flex:none;width:132px;scroll-snap-align:start}.ages a{text-decoration:none;display:block}.ages img{width:132px;height:168px;object-fit:cover;object-position:50% 15%;background:var(--pale)}.ages b{font:700 18px/1.6 var(--serif);margin-right:8px}.ages span{display:block;font-size:10.5px;line-height:1.4;color:var(--sub);overflow-wrap:anywhere}
+.self ul{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px 36px}.self li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}.self .ic{width:40px;height:40px;stroke:var(--mark);stroke-width:1.5}.self h3{font-size:20px}.self p{font-size:14.5px;line-height:1.75}.self a{font-size:12px;color:var(--sub)}
+/* 時代と土地の出来事。本人の出来事は縦線の節点、時代の出来事は灰色の囲み */
+.era-box{margin:8px 0 4px calc(var(--d) + var(--n) + 14px);background:var(--pale);border-radius:6px;padding:10px 14px;font-size:13px;line-height:1.65;color:#434b55}.eg+.eg{margin-top:8px}.eg>p{display:flex;align-items:center;gap:6px;font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--sub)}.eg .ic{width:16px;height:16px}.eg ul{list-style:none;margin:2px 0 0;padding:0}.eg li{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px}.eg li time{color:var(--sub);font-variant-numeric:tabular-nums}.eg li b{margin-right:8px;color:var(--ink)}.eg li a{margin-left:8px;font-size:11px;color:var(--sub)}
+.noctx .era-box{display:none}.ctx{display:flex;gap:8px;align-items:center;font-size:14px;margin:0 0 4px;cursor:pointer;width:max-content}
+@media(max-width:860px){.person .top{position:static;height:auto;padding-top:12px;padding-bottom:12px}.here{display:none}.person .yr>h2{top:34vh}.maps{top:0;height:34vh}.person{scroll-padding-top:36vh}.era-box{margin-left:calc(var(--d) + var(--n) - 24px)}.eg li{display:block}.eg li time{margin-right:6px}.self ul{grid-template-columns:1fr}}
+/* 読み込みと画面遷移の動き。動きを減らす設定では出さない */
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+.person .face{view-transition-name:face}
+@keyframes rise{from{opacity:0;translate:0 16px}}@keyframes grow{from{transform:scaleX(0)}}@keyframes pop{from{opacity:0;scale:.2}}@keyframes photo{from{opacity:0;clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.home h1{animation:rise .6s ease-out backwards}.lead,.jump{animation:rise .6s .12s ease-out backwards}
+.hero>div>*{animation:rise .5s ease-out backwards}.hero>div>:nth-child(2){animation-delay:.08s}.hero>div>:nth-child(3){animation-delay:.16s}.hero>div>:nth-child(n+4){animation-delay:.24s}
+.face{animation:photo .7s ease-out backwards}
+.trend .bar i{transform-origin:left;animation:grow .7s cubic-bezier(.2,.7,.2,1) backwards}.trend li .bar i{animation-delay:calc(var(--i) * 35ms + .2s)}
+.life rect{transform-box:fill-box;transform-origin:left;animation:grow .5s calc(var(--d) * .9 + .25s) ease-out backwards}.life circle{transform-box:fill-box;transform-origin:center;animation:pop .35s calc(var(--d) * .9 + .45s) ease-out backwards}
+@supports ((animation-timeline:view()) and (animation-range:entry)){
+.it,.era-box,.self li,.ph,.town li{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 110px}
+.ppl .bar i{transform-origin:left;animation:grow linear backwards;animation-timeline:view();animation-range:entry 0% cover 25%}
+body.person::after{content:"";position:fixed;left:0;top:0;width:100%;height:3px;z-index:1001;background:var(--mark);transform-origin:left;animation:grow linear;animation-timeline:scroll()}}
+}
+.home h1{font-size:clamp(34px,7.6vw,88px);word-break:keep-all}
+.k好 .nd{border-color:var(--mark);border-width:2px}.k好 .nd .ic{stroke:var(--mark)}.kd{font-size:12px;font-weight:700;color:var(--mark);margin-right:8px}

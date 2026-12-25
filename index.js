@@ -39,3 +39,10 @@ for (const T of document.querySelectorAll('.town')) {
   new ResizeObserver(draw).observe(T); draw();
   if (sp.matches) addEventListener('scroll', () => { const y = innerHeight * .62; let k = -1; li.forEach((l, i) => { if (l.getBoundingClientRect().top <= y) k = i; }); if (k >= 0) on(k); }, {passive: true});
 }
+// 名前かよみがなで一覧を絞る。区切りは、当てはまる人がいる潮流だけ残す
+const F = document.querySelector('.find input'), strip = s => s.replace(/\s/g, '');
+F.addEventListener('input', () => { const w = strip(F.value); let g = null, n = 0;
+  for (const l of PP.children) { if (l.classList.contains('gh')) { g = l; l.hidden = !!w; continue; } const hit = !w || strip(l.querySelector('.nm').textContent).includes(w); l.hidden = !hit; if (hit) { n++; if (g) g.hidden = false; } }
+  F.nextElementSibling.textContent = w ? n + '人' : ''; });
+// 押した人の肖像が、人物のページの肖像まで移動して見える
+for (const a of document.querySelectorAll('.ppl a')) a.addEventListener('click', () => { for (const i of document.querySelectorAll('.ppl img')) i.style.viewTransitionName = ''; a.querySelector('img').style.viewTransitionName = 'face'; });

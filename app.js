@@ -18,5 +18,12 @@ function show(el) {
     const k = mk[el.dataset.s], p = D.p.find(p => p.i == el.dataset.s); k.getElement()?.classList.add('on'); k.bindTooltip(p.t, {permanent: true, direction: 'top', offset: [0, -2], className: 'cur'}); now.textContent = p.t + '　' + p.y; }
   cur = el;
 }
-let q = false; function tick() { q = false; const y = innerHeight * (innerWidth <= 860 ? .55 : .4); let a = items[0]; for (const i of items) { if (i.getBoundingClientRect().top <= y) a = i; else break; } if (a) show(a); }
+// 読んでいる年と年齢、その年までに撮られた写真を見出しの帯に出す
+const here = document.querySelector('.here'), yrs = [...document.querySelectorAll('.yr')];
+here.innerHTML = `<img alt="" width="34" height="42"><b>${D.n}</b><span></span>`;
+function head() { let s; for (const x of yrs) { if (x.getBoundingClientRect().top <= innerHeight * .4) s = x; else break; }
+  here.hidden = !s; if (!s) return; const y = +s.id.slice(1), p = D.a.filter(a => a[0] <= y).pop(), src = '../img/' + (p ? p[2] : D.f), img = here.firstChild;
+  if (img.getAttribute('src') !== src) img.src = src; here.lastChild.textContent = y + '年' + (y <= D.e ? `・${y - D.y}歳` : ''); }
+document.querySelector('.ctx input')?.addEventListener('change', e => document.body.classList.toggle('noctx', !e.target.checked));
+let q = false; function tick() { q = false; head(); const y = innerHeight * (innerWidth <= 860 ? .55 : .4); let a = items[0]; for (const i of items) { if (i.getBoundingClientRect().top <= y) a = i; else break; } if (a) show(a); }
 addEventListener('scroll', () => { if (!q) { q = true; requestAnimationFrame(tick); } }, {passive: true}); addEventListener('resize', tick); tick();
