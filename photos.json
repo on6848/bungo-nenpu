@@ -2742,5 +2742,62 @@
    "lic": "CC BY-SA 3.0",
    "licurl": "http://creativecommons.org/licenses/by-sa/3.0"
   }
+ ],
+ "草野心平": [
+  {
+   "file": "shinpei-seika.jpg",
+   "cap": "1903年5月12日に生まれた上小川村の生家（2011年撮影、現・いわき市小川町）",
+   "year": 1903,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Shinpei_Kusano's_birthplace.JPG",
+   "by": "Altomarina",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "shinpei-towada.jpg",
+   "cap": "1952年6月に高村光太郎らと湖畔を訪れ、計画に加わった十和田湖の記念碑「乙女の像」。光太郎の作（2019年撮影）",
+   "year": 1952,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Lake_Towada_Otome.jpg",
+   "by": "Marho",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "file": "shinpei-hebusu.jpg",
+   "cap": "1953年9月2日にモリアオガエルのすむ沼として訪ねた、川内村の平伏沼（2016年撮影）",
+   "year": 1953,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Hebusu_numa.png",
+   "by": "Hajime NAKANO",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "file": "shinpei-tenzan.jpg",
+   "cap": "1966年7月に川内村が建てた天山文庫（2019年撮影）。没する年まで通った",
+   "year": 1966,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Tenzan_bunko.jpg",
+   "by": "Opqr",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "file": "shinpei-taru.jpg",
+   "cap": "天山文庫の庭にある、酒樽を使った書庫（2019年撮影）",
+   "year": 1966,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Tenzan_bunko_taru.jpg",
+   "by": "Opqr",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
  ]
 }
