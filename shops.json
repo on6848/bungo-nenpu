@@ -2180,5 +2180,67 @@
    "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
    "basis": "本人の文章"
   }
+ ],
+ "斎藤茂吉": [
+  {
+   "year": 1935,
+   "year_to": 1936,
+   "date": null,
+   "year_basis": "道玄坂の鰻を詠んだ歌を収める『暁紅』は、1935年から1936年までの作を集めた歌集である。",
+   "shop": "花菱",
+   "kind": "うなぎ",
+   "place": "道玄坂（現・渋谷区道玄坂二丁目）",
+   "g": [
+    35.6583,
+    139.6967
+   ],
+   "text": "店は茂吉が愛した鰻屋と紹介している。歌集『暁紅』に「あたたかき鰻を食ひてかへりくる道玄坂に月おし照れり」がある。",
+   "ate": [
+    "鰻"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.hanabishi.tokyo/",
+   "photo": [],
+   "src": "うなぎ花菱 公式サイト",
+   "url": "https://www.hanabishi.tokyo/",
+   "basis": "店の公式サイトと歌集『暁紅』"
+  }
+ ],
+ "中島敦": [
+  {
+   "year": 1941,
+   "year_to": 1942,
+   "date": null,
+   "year_basis": "1941年7月にパラオへ赴任し、翌年3月に帰国した。土方久功の回想に日付はない。",
+   "shop": "南貿の喫茶部",
+   "kind": "喫茶",
+   "place": "パラオ・コロール",
+   "g": [
+    7.342,
+    134.479
+   ],
+   "text": "食堂の代用食では腹が満たないと言って、バナナを食べに出かけた。",
+   "ate": [
+    "バナナ"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "土方久功の日記と回想文。清水久夫「『土方久功日記』と中島敦についての回想文」（跡見学園女子大学）",
+   "url": "https://atomi.repo.nii.ac.jp/record/3286/files/atomi_niikura23_06.pdf",
+   "basis": "同僚の土方久功の日記"
+  }
  ]
 }

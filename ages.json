@@ -1980,5 +1980,48 @@
    "h": 560,
    "crop_note": ""
   }
+ ],
+ "斎藤茂吉": [
+  {
+   "file": "mokichi-age-1923.jpg",
+   "year": 1923,
+   "age": 41,
+   "cap": "留学先のウィーンで",
+   "page": "https://www.ndl.go.jp/portrait/datas/6255",
+   "by": "『現代短歌全集』第12巻（改造社、1929年）",
+   "lic": "パブリックドメイン（国立国会図書館が保護期間満了と明示）",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "中島敦": [
+  {
+   "file": "atsushi-age-1934.jpg",
+   "year": 1934,
+   "age": 24,
+   "cap": "1934年2月の記念写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakajima_Atsushi_1934-02_(1)_sa.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "机に向かう写真から、上半身を切り抜いた。"
+  },
+  {
+   "file": "atsushi-age-1937.jpg",
+   "year": 1937,
+   "age": 27,
+   "cap": "1937年1月の中島敦",
+   "page": "https://commons.wikimedia.org/wiki/File:Atsushi_Nakajima_and_his_son.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "家族と並んだ写真から、本人を切り抜いた。"
+  }
  ]
 }
