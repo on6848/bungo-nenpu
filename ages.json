@@ -1,4 +1,19 @@
 {
+ "坪内逍遥": [
+  {
+   "file": "shoyo-age-1927.jpg",
+   "year": 1927,
+   "age": 68,
+   "cap": "68歳の坪内逍遥",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsubouchi_Shoyo_in_1927_at_69_years_old.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 371,
+   "h": 472,
+   "crop_note": ""
+  }
+ ],
  "森鷗外": [
   {
    "file": "ogai-age-1888.jpg",
@@ -9,8 +24,8 @@
    "by": "国立国会図書館",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 220,
-   "h": 280,
+   "w": 240,
+   "h": 305,
    "crop_note": "左端の軍服姿（Commons の画像内の注記による）"
   },
   {
@@ -35,8 +50,8 @@
    "by": "Ohashi Otowa",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 220,
-   "h": 280,
+   "w": 292,
+   "h": 372,
    "crop_note": ""
   },
   {
@@ -48,8 +63,8 @@
    "by": "Imperial Japanese Army",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 259,
-   "h": 330,
+   "w": 342,
+   "h": 435,
    "crop_note": ""
   },
   {
@@ -89,8 +104,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 240,
-   "h": 305,
+   "w": 411,
+   "h": 523,
    "crop_note": ""
   },
   {
@@ -115,8 +130,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 240,
-   "h": 305,
+   "w": 429,
+   "h": 546,
    "crop_note": ""
   },
   {
@@ -128,8 +143,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 240,
-   "h": 305,
+   "w": 324,
+   "h": 412,
    "crop_note": ""
   },
   {
@@ -141,8 +156,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 360,
-   "h": 458,
+   "w": 440,
+   "h": 560,
    "crop_note": ""
   },
   {
@@ -304,6 +319,498 @@
    "crop_note": ""
   }
  ],
+ "尾崎紅葉": [
+  {
+   "file": "koyo-age-1891.jpg",
+   "year": 1891,
+   "age": 23,
+   "cap": "硯友社の仲間と",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenyusha_members.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "前列右（Commons の説明による）"
+  }
+ ],
+ "国木田独歩": [
+  {
+   "file": "doppo-age-1898.jpg",
+   "year": 1898,
+   "age": 26,
+   "cap": "詩集『抒情詩』の仲間と",
+   "page": "https://commons.wikimedia.org/wiki/File:Authors_of_Joj%C5%8Dshi,_January_1898.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 371,
+   "h": 472,
+   "crop_note": "前列右端（Commons の説明による）"
+  },
+  {
+   "file": "doppo-age-1903.jpg",
+   "year": 1903,
+   "age": 32,
+   "cap": "田山花袋の家で",
+   "page": "https://commons.wikimedia.org/wiki/File:Tayama_Katai_and_his_friends_1903.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左から3人目（Commons の説明による）"
+  }
+ ],
+ "田山花袋": [
+  {
+   "file": "katai-age-1898.jpg",
+   "year": 1898,
+   "age": 26,
+   "cap": "詩集『抒情詩』の仲間と",
+   "page": "https://commons.wikimedia.org/wiki/File:Authors_of_Joj%C5%8Dshi,_January_1898.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 435,
+   "h": 554,
+   "crop_note": "後列右（Commons の説明による）"
+  },
+  {
+   "file": "katai-age-1903.jpg",
+   "year": 1903,
+   "age": 31,
+   "cap": "自宅で、独歩たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Tayama_Katai_and_his_friends_1903.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左から2人目（Commons の説明による）"
+  },
+  {
+   "file": "katai-age-1909.jpg",
+   "year": 1909,
+   "age": 37,
+   "cap": "37歳の田山花袋",
+   "page": "https://commons.wikimedia.org/wiki/File:Tayama_Katai,_1909.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "katai-age-1915.jpg",
+   "year": 1915,
+   "age": 43,
+   "cap": "43歳の田山花袋",
+   "page": "https://commons.wikimedia.org/wiki/File:Tayama_Katai,_September_1915.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "katai-age-1927.jpg",
+   "year": 1927,
+   "age": 55,
+   "cap": "55歳の田山花袋",
+   "page": "https://commons.wikimedia.org/wiki/File:Tayama_Katai,_November_1927.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "島崎藤村": [
+  {
+   "file": "toson-age-1935.jpg",
+   "year": 1935,
+   "age": 63,
+   "cap": "63歳の島崎藤村",
+   "page": "https://commons.wikimedia.org/wiki/File:Toson_Shimazaki_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "樋口一葉": [
+  {
+   "file": "ichiyo-age-1895.jpg",
+   "year": 1895,
+   "age": 23,
+   "cap": "23歳の樋口一葉",
+   "page": "https://commons.wikimedia.org/wiki/File:Higuchi_Ichiyo_in_1895.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 242,
+   "h": 308,
+   "crop_note": ""
+  }
+ ],
+ "永井荷風": [
+  {
+   "file": "kafu-age-1885.jpg",
+   "year": 1885,
+   "age": 6,
+   "cap": "6歳の荷風",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai1.JPG",
+   "by": "永井家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kafu-age-1927.jpg",
+   "year": 1927,
+   "age": 47,
+   "cap": "47歳の永井荷風",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai_1927.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kafu-age-1947.jpg",
+   "year": 1947,
+   "age": 68,
+   "cap": "68歳の永井荷風",
+   "page": "https://commons.wikimedia.org/wiki/File:Kafu_Nagai_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kafu-age-1951.jpg",
+   "year": 1951,
+   "age": 71,
+   "cap": "土門拳が撮影した肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Kafu_Nagai_by_Ken_Domon.jpg",
+   "by": "Ken Domon",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kafu-age-1954.jpg",
+   "year": 1954,
+   "age": 74,
+   "cap": "木村伊兵衛が撮影した肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagai_Kaf%C5%AB_-_May_19_1954_-_Kimura_Ihei.png",
+   "by": "Ihei Kimura",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "金田一京助": [
+  {
+   "file": "kyosuke-age-1908.jpg",
+   "year": 1908,
+   "age": 26,
+   "cap": "石川啄木と",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyosuke_Kindaichi_and_Takuboku_Ishikawa.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左（Commons の説明による）"
+  },
+  {
+   "file": "kyosuke-age-1928.jpg",
+   "year": 1928,
+   "age": 45,
+   "cap": "石川啄木と暮らした下宿「蓋平館」で",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshida_Koyo1928.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 353,
+   "h": 449,
+   "crop_note": "左端（Commons の説明による）"
+  },
+  {
+   "file": "kyosuke-age-1949.jpg",
+   "year": 1949,
+   "age": 67,
+   "cap": "橋本清一郎が撮影した肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Kindaichi_Kyosuke.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "志賀直哉": [
+  {
+   "file": "naoya-age-1906.jpg",
+   "year": 1906,
+   "age": 23,
+   "cap": "学習院を卒業する直前、武者小路実篤との旅で",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_and_Naoya_Shiga.webp",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 365,
+   "h": 465,
+   "crop_note": "左（Commons の説明による）"
+  },
+  {
+   "file": "naoya-age-1907.jpg",
+   "year": 1907,
+   "age": 24,
+   "cap": "学習院の仲間との朗読会「一四日会」で",
+   "page": "https://commons.wikimedia.org/wiki/File:Ichi_yokka-kai_(1907).jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 371,
+   "h": 472,
+   "crop_note": "右端（Commons の説明による）"
+  },
+  {
+   "file": "naoya-age-1910.jpg",
+   "year": 1910,
+   "age": 27,
+   "cap": "市川の砲兵連隊に入ったころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Shiga_Naoya_in_Imperial_Japanese_Army.JPG",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "naoya-age-1912.jpg",
+   "year": 1912,
+   "age": 28,
+   "cap": "『白樺』の仲間の新年会",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "前列左から2人目（Commons の説明による）"
+  },
+  {
+   "file": "naoya-age-1919.jpg",
+   "year": 1919,
+   "age": 36,
+   "cap": "『白樺』の10周年の会",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_10th_anniversary.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "後列左から11人目（Commons の説明による）"
+  },
+  {
+   "file": "naoya-age-1937.jpg",
+   "year": 1937,
+   "age": 54,
+   "cap": "奈良の家で（木村伊兵衛撮影）",
+   "page": "https://commons.wikimedia.org/wiki/File:Shiga_Naoya_1937.jpg",
+   "by": "木村伊兵衛",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "naoya-age-1938.jpg",
+   "year": 1938,
+   "age": 55,
+   "cap": "東京の家で（瀧井孝作撮影）",
+   "page": "https://commons.wikimedia.org/wiki/File:Shiga_Naoya_1938.jpg",
+   "by": "瀧井孝作",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 234,
+   "h": 298,
+   "crop_note": ""
+  },
+  {
+   "file": "naoya-age-1952.jpg",
+   "year": 1952,
+   "age": 69,
+   "cap": "69歳の志賀直哉",
+   "page": "https://commons.wikimedia.org/wiki/File:Naoya_Shiga_02.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "石川啄木": [
+  {
+   "file": "takuboku-age-1904.jpg",
+   "year": 1904,
+   "age": 18,
+   "cap": "のちに結婚する節子と、盛岡で",
+   "page": "https://commons.wikimedia.org/wiki/File:Takuboku_Ishikawa_and_his_wife_Setsuko.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "男性が啄木。妻の節子との2人の写真"
+  },
+  {
+   "file": "takuboku-age-1908.jpg",
+   "year": 1908,
+   "age": 22,
+   "cap": "東京で",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishikawa_Takuboku.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 425,
+   "h": 541,
+   "crop_note": ""
+  }
+ ],
+ "萩原朔太郎": [
+  {
+   "file": "sakutaro-age-1915.jpg",
+   "year": 1915,
+   "age": 29,
+   "cap": "29歳の萩原朔太郎",
+   "page": "https://commons.wikimedia.org/wiki/File:Ketteiban-Showashi-volume4-6.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "sakutaro-age-1931.jpg",
+   "year": 1931,
+   "age": 45,
+   "cap": "45歳の萩原朔太郎",
+   "page": "https://commons.wikimedia.org/wiki/File:Sakutaro_Hagiwara_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 425,
+   "h": 541,
+   "crop_note": ""
+  }
+ ],
+ "菊池寛": [
+  {
+   "file": "kan-age-1903.jpg",
+   "year": 1903,
+   "age": 15,
+   "cap": "15歳の菊池寛",
+   "page": "https://commons.wikimedia.org/wiki/File:Kikuchi_Kan_1903.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 328,
+   "h": 417,
+   "crop_note": ""
+  },
+  {
+   "file": "kan-age-1908.jpg",
+   "year": 1908,
+   "age": 20,
+   "cap": "20歳の菊池寛",
+   "page": "https://commons.wikimedia.org/wiki/File:Kikuchi_Kan_1908.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 317,
+   "h": 403,
+   "crop_note": ""
+  },
+  {
+   "file": "kan-age-1919.jpg",
+   "year": 1919,
+   "age": 30,
+   "cap": "長崎で、芥川龍之介たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Kikuchi_Kan,_Akutagawa_Ryunosuke,_and_so_on.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左端（Commons の説明による）"
+  },
+  {
+   "file": "kan-age-1927.jpg",
+   "year": 1927,
+   "age": 38,
+   "cap": "東北への講演旅行で、川端康成たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Novelists_of_Shinkankakuha,_June_1927.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 320,
+   "h": 407,
+   "crop_note": "左端（Commons の説明による）"
+  },
+  {
+   "file": "kan-age-1939.jpg",
+   "year": 1939,
+   "age": 50,
+   "cap": "火野葦平たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:HinoAshihei-Nov_1939.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 294,
+   "h": 374,
+   "crop_note": "左端（Commons の説明による）"
+  }
+ ],
+ "室生犀星": [
+  {
+   "file": "saisei-age-1948.jpg",
+   "year": 1948,
+   "age": 59,
+   "cap": "59歳の室生犀星",
+   "page": "https://commons.wikimedia.org/wiki/File:Saisei_Muro_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 360,
+   "h": 458,
+   "crop_note": ""
+  }
+ ],
  "芥川龍之介": [
   {
    "file": "ryunosuke-age-1919.jpg",
@@ -332,6 +839,21 @@
    "crop_note": ""
   }
  ],
+ "宮沢賢治": [
+  {
+   "file": "kenji-age-1902.jpg",
+   "year": 1902,
+   "age": 6,
+   "cap": "6歳の賢治。妹のトシと",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji_and_Toshi.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 264,
+   "h": 336,
+   "crop_note": "右の少年が賢治。左は妹のトシ"
+  }
+ ],
  "太宰治": [
   {
    "file": "dazai-age-1923.jpg",
@@ -342,8 +864,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 220,
-   "h": 280,
+   "w": 268,
+   "h": 341,
    "crop_note": "左から4人目（Commons の説明による）"
   },
   {
@@ -355,8 +877,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 220,
-   "h": 280,
+   "w": 275,
+   "h": 350,
    "crop_note": "右端（Commons の説明による）"
   },
   {
@@ -407,8 +929,8 @@
    "by": "Yoshiaki Watanabe",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 290,
-   "h": 369,
+   "w": 440,
+   "h": 560,
    "crop_note": ""
   },
   {
@@ -433,8 +955,8 @@
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
-   "w": 307,
-   "h": 391,
+   "w": 396,
+   "h": 504,
    "crop_note": "女優の関千恵子との2人の写真のうち男性"
   },
   {
@@ -449,6 +971,803 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  }
+ ],
+ "三島由紀夫": [
+  {
+   "file": "mishima-age-1930.jpg",
+   "year": 1930,
+   "age": 5,
+   "cap": "母の倭文重と",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiraoka_Shizue.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "子どもが三島。母の倭文重との写真"
+  },
+  {
+   "file": "mishima-age-1931.jpg",
+   "year": 1931,
+   "age": 6,
+   "cap": "学習院初等科に入学したころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima_1931.gif",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 239,
+   "h": 304,
+   "crop_note": ""
+  },
+  {
+   "file": "mishima-age-1944.jpg",
+   "year": 1944,
+   "age": 19,
+   "cap": "妹の美津子と",
+   "page": "https://commons.wikimedia.org/wiki/File:Mishima_Yukio_and_sister.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 365,
+   "h": 465,
+   "crop_note": "男性が三島。妹の美津子との写真"
+  },
+  {
+   "file": "mishima-age-1949.jpg",
+   "year": 1949,
+   "age": 24,
+   "cap": "林忠彦が撮影した肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mishima_Yukio_-_1949_-_Hayashi_Tadahiko.png",
+   "by": "Tadahiko Hayashi",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 397,
+   "h": 505,
+   "crop_note": ""
+  },
+  {
+   "file": "mishima-age-1951.jpg",
+   "year": 1951,
+   "age": 26,
+   "cap": "川端康成、真杉静枝と",
+   "page": "https://commons.wikimedia.org/wiki/File:Mishima,_Kawabata,_Masugi.jpg",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左（Commons の説明による）"
+  },
+  {
+   "file": "mishima-age-1953.jpg",
+   "year": 1953,
+   "age": 28,
+   "cap": "28歳の三島由紀夫",
+   "page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 400,
+   "h": 509,
+   "crop_note": ""
+  },
+  {
+   "file": "mishima-age-1955.jpg",
+   "year": 1955,
+   "age": 30,
+   "cap": "土門拳が撮影した肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955.jpg",
+   "by": "Ken Domon",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "mishima-age-1956.jpg",
+   "year": 1956,
+   "age": 31,
+   "cap": "31歳の三島由紀夫",
+   "page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima.jpg",
+   "by": "Shirou Aoyama",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": ""
+  }
+ ],
+ "井伏鱒二": [
+  {
+   "file": "ibuse-age-1952.jpg",
+   "year": 1952,
+   "age": 54,
+   "cap": "54歳の井伏鱒二",
+   "page": "https://commons.wikimedia.org/wiki/File:Masuji_Ibuse_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 428,
+   "h": 545,
+   "crop_note": ""
+  }
+ ],
+ "武者小路実篤": [
+  {
+   "file": "saneatsu-age-1890.jpg",
+   "year": 1890,
+   "age": 5,
+   "cap": "幼いころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji%27s_childhood_(1890).jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "saneatsu-age-1904.jpg",
+   "year": 1904,
+   "age": 19,
+   "cap": "学習院高等科のころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_in_high_school_uniform.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "saneatsu-age-1906.jpg",
+   "year": 1906,
+   "age": 20,
+   "cap": "学習院を卒業する直前、志賀直哉との旅で",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_and_Naoya_Shiga.webp",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 346,
+   "h": 440,
+   "crop_note": "右（Commons の説明による）"
+  },
+  {
+   "file": "saneatsu-age-1907.jpg",
+   "year": 1907,
+   "age": 21,
+   "cap": "学習院の仲間との朗読会「一四日会」で",
+   "page": "https://commons.wikimedia.org/wiki/File:Ichi_yokka-kai_(1907).jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 371,
+   "h": 472,
+   "crop_note": "左端（Commons の説明による）"
+  },
+  {
+   "file": "saneatsu-age-1912.jpg",
+   "year": 1912,
+   "age": 26,
+   "cap": "『白樺』の仲間の新年会",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "後列左端（Commons の説明による）"
+  },
+  {
+   "file": "saneatsu-age-1918.jpg",
+   "year": 1918,
+   "age": 33,
+   "cap": "「新しき村」をつくった年",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_(1918).jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "saneatsu-age-1919.jpg",
+   "year": 1919,
+   "age": 33,
+   "cap": "『白樺』の10周年の会",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_10th_anniversary.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "前列中央（Commons の説明による）"
+  },
+  {
+   "file": "saneatsu-age-1936.jpg",
+   "year": 1936,
+   "age": 51,
+   "cap": "ヨーロッパとアメリカへの旅で",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_(1936).jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "saneatsu-age-1938.jpg",
+   "year": 1938,
+   "age": 53,
+   "cap": "芦屋で、ゴッホの「ひまわり」の前で",
+   "page": "https://commons.wikimedia.org/wiki/File:Koyata_Yamamoto_and_Saneatsu_Mushanok%C5%8Dji_with_one_of_Van_Gogh%27s_Sunflowers.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "右（Commons の説明による）"
+  },
+  {
+   "file": "saneatsu-age-1947.jpg",
+   "year": 1947,
+   "age": 62,
+   "cap": "62歳の武者小路実篤",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_(1947).jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 412,
+   "h": 524,
+   "crop_note": ""
+  },
+  {
+   "file": "saneatsu-age-1953.jpg",
+   "year": 1953,
+   "age": 67,
+   "cap": "三鷹の家で",
+   "page": "https://commons.wikimedia.org/wiki/File:Saneatsu_Mushanok%C5%8Dji_at_a_desk_writing_(1953).jpg",
+   "by": "The Asahi Shimbun",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 384,
+   "h": 489,
+   "crop_note": ""
+  }
+ ],
+ "川端康成": [
+  {
+   "file": "kawabata-age-1912.jpg",
+   "year": 1912,
+   "age": 12,
+   "cap": "小学校を卒業したとき",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasunari_Kawabata_1912.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 225,
+   "h": 286,
+   "crop_note": ""
+  },
+  {
+   "file": "kawabata-age-1917.jpg",
+   "year": 1917,
+   "age": 18,
+   "cap": "第一高等学校に入ったとき",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasunari_Kawabata_1917.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 225,
+   "h": 286,
+   "crop_note": ""
+  },
+  {
+   "file": "kawabata-age-1921.jpg",
+   "year": 1921,
+   "age": 22,
+   "cap": "伊藤初代と。婚約の翌日",
+   "page": "https://commons.wikimedia.org/wiki/File:HatsuyoIto1.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "男性が川端。伊藤初代との写真"
+  },
+  {
+   "file": "kawabata-age-1927.jpg",
+   "year": 1927,
+   "age": 28,
+   "cap": "東北への講演旅行で、菊池寛たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Novelists_of_Shinkankakuha,_June_1927.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 294,
+   "h": 374,
+   "crop_note": "左から2人目（Commons の説明による）"
+  },
+  {
+   "file": "kawabata-age-1929.jpg",
+   "year": 1929,
+   "age": 30,
+   "cap": "『文芸時代』の仲間と",
+   "page": "https://commons.wikimedia.org/wiki/File:1929_bungei_group.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "右から2人目（Commons の説明による）"
+  },
+  {
+   "file": "kawabata-age-1930.jpg",
+   "year": 1930,
+   "age": 31,
+   "cap": "妻の秀子、その妹の君子と",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasunari_Kawabata_1930%2Bwife_and_sister.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "中央（Commons の説明による）"
+  },
+  {
+   "file": "kawabata-age-1938.jpg",
+   "year": 1938,
+   "age": 39,
+   "cap": "鎌倉の家で",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasunari_Kawabata_1938.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kawabata-age-1945.jpg",
+   "year": 1945,
+   "age": 46,
+   "cap": "海軍の報道班員のころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawabata_Yasunari_in_1945.jpg",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 280,
+   "h": 356,
+   "crop_note": ""
+  },
+  {
+   "file": "kawabata-age-1950.jpg",
+   "year": 1950,
+   "age": 51,
+   "cap": "家族と（林忠彦撮影）",
+   "page": "https://commons.wikimedia.org/wiki/File:The_family_of_Kawabata_Yasunari_-_1950_-_Hayashi_Tadahiko.png",
+   "by": "Tadahiko Hayashi",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 422,
+   "h": 537,
+   "crop_note": "男性が川端。家族との写真"
+  },
+  {
+   "file": "kawabata-age-1951.jpg",
+   "year": 1951,
+   "age": 52,
+   "cap": "三島由紀夫、真杉静枝と",
+   "page": "https://commons.wikimedia.org/wiki/File:Mishima,_Kawabata,_Masugi.jpg",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "中央（Commons の説明による）"
+  }
+ ],
+ "谷崎潤一郎": [
+  {
+   "file": "tanizaki-age-1908.jpg",
+   "year": 1908,
+   "age": 21,
+   "cap": "第一高等学校の『校友会雑誌』の編集委員のころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Jun%27ichir%C5%8D_Tanizaki_%26_Inaz%C5%8D_Nitobe_1908.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左の学生が谷崎。右は校長の新渡戸稲造"
+  },
+  {
+   "file": "tanizaki-age-1913.jpg",
+   "year": 1913,
+   "age": 27,
+   "cap": "27歳の谷崎潤一郎",
+   "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Tanizaki_1913.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 360,
+   "h": 458,
+   "crop_note": ""
+  },
+  {
+   "file": "tanizaki-age-1920.jpg",
+   "year": 1920,
+   "age": 34,
+   "cap": "映画『アマチュア倶楽部』の撮影の記念に",
+   "page": "https://commons.wikimedia.org/wiki/File:Tanizaki_Junichiro_1920.jpg",
+   "by": "学習研究社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 243,
+   "h": 309,
+   "crop_note": "前列左から5人目（Commons の説明による）"
+  },
+  {
+   "file": "tanizaki-age-1938.jpg",
+   "year": 1938,
+   "age": 52,
+   "cap": "娘の鮎子と",
+   "page": "https://commons.wikimedia.org/wiki/File:Jun%27ichir%C5%8D_and_Ayuko_Tanizaki.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 377,
+   "h": 480,
+   "crop_note": "男性が谷崎。娘の鮎子との写真"
+  },
+  {
+   "file": "tanizaki-age-1950.jpg",
+   "year": 1950,
+   "age": 64,
+   "cap": "熱海で（木村伊兵衛撮影）",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tanizaki_Jun%27ichir%C5%8D_-_Atami_-_1950_-_Kimura_Ihei.png",
+   "by": "Ihei Kimura",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "tanizaki-age-1951.jpg",
+   "year": 1951,
+   "age": 65,
+   "cap": "65歳の谷崎潤一郎",
+   "page": "https://commons.wikimedia.org/wiki/File:Junichiro_Tanizaki_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "正宗白鳥": [
+  {
+   "file": "hakucho-age-1954.jpg",
+   "year": 1954,
+   "age": 74,
+   "cap": "74歳の正宗白鳥",
+   "page": "https://commons.wikimedia.org/wiki/File:Hakucho_Masamune_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "徳富蘇峰": [
+  {
+   "file": "soho-age-1877.jpg",
+   "year": 1877,
+   "age": 14,
+   "cap": "同志社英学校のころ、家永豊吉たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%B3%E5%AF%8C%E8%98%87%E5%B3%B0%EF%BC%88%E5%B7%A6%E7%AB%AF%EF%BC%89%E3%81%A8%E5%AE%B6%E6%B0%B8%E8%B1%8A%E5%90%89%EF%BC%88%E5%8F%B3%E7%AB%AF%EF%BC%89.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "左端（Commons の説明による）"
+  },
+  {
+   "file": "soho-age-1886.jpg",
+   "year": 1886,
+   "age": 23,
+   "cap": "23歳の徳富蘇峰",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%BE%B3%E5%AF%8C%E8%98%87%E5%B3%B0%EF%BC%881886%E5%B9%B4%E5%A4%8F%EF%BC%89.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "soho-age-1887.jpg",
+   "year": 1887,
+   "age": 24,
+   "cap": "民友社の仲間と",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%91%E5%8F%8B%E7%A4%BE%E5%93%A1%EF%BC%881887%E5%B9%B4%E3%80%81%E5%BE%8C%E5%88%97%E5%8F%B3%E3%81%8B%E3%82%892%E4%BA%BA%E7%9B%AE%E3%81%8C%E5%BE%B3%E5%AF%8C%E8%98%87%E5%B3%B0%EF%BC%89.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 384,
+   "h": 489,
+   "crop_note": "後列右から2人目（Commons の説明による）"
+  },
+  {
+   "file": "soho-age-1899.jpg",
+   "year": 1899,
+   "age": 36,
+   "cap": "松方正義と",
+   "page": "https://commons.wikimedia.org/wiki/File:Matsukata_Masayoshi_and_Tokutomi_Soho_in_1899.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 403,
+   "h": 513,
+   "crop_note": "立っている人物。椅子の人物は、当時64歳の松方正義"
+  },
+  {
+   "file": "soho-age-1938.jpg",
+   "year": 1938,
+   "age": 75,
+   "cap": "75歳の徳富蘇峰",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokutomi_Soho_in_1938.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "soho-age-1950.jpg",
+   "year": 1950,
+   "age": 87,
+   "cap": "87歳の徳富蘇峰",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokutomi_Soho_in_1950.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 360,
+   "h": 458,
+   "crop_note": ""
+  }
+ ],
+ "徳永直": [
+  {
+   "file": "tokunaga-age-1951.jpg",
+   "year": 1951,
+   "age": 52,
+   "cap": "52歳の徳永直",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunao_Tokunaga_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 320,
+   "h": 407,
+   "crop_note": ""
+  }
+ ],
+ "坂口安吾": [
+  {
+   "file": "ango-age-1949.jpg",
+   "year": 1949,
+   "age": 43,
+   "cap": "将棋の名人戦を観戦する安吾",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsukada_vs_Kimura_1949.jpg",
+   "by": "菅谷北斗星",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 320,
+   "h": 407,
+   "crop_note": "奥の左（Commons の説明による）"
+  },
+  {
+   "file": "ango-age-1952.jpg",
+   "year": 1952,
+   "age": 45,
+   "cap": "チャタレー裁判の傍聴で",
+   "page": "https://commons.wikimedia.org/wiki/File:Observing_writers_at_the_1st_Chatterley_trial.jpg",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 294,
+   "h": 374,
+   "crop_note": "最前列の右から2人目（Commons の説明による）"
+  }
+ ],
+ "大岡昇平": [
+  {
+   "file": "ooka-age-1915.jpg",
+   "year": 1915,
+   "age": 6,
+   "cap": "6歳の大岡昇平",
+   "page": "https://commons.wikimedia.org/wiki/File:%EF%BC%AF%EF%BD%8F%EF%BD%8F%EF%BD%8B%EF%BD%81_%EF%BC%B3%EF%BD%99%EF%BD%8F%EF%BD%95%EF%BD%88%EF%BD%85%EF%BD%89.jpg",
+   "by": "大岡家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "ooka-age-1929.jpg",
+   "year": 1929,
+   "age": 20,
+   "cap": "20歳の大岡昇平",
+   "page": "https://commons.wikimedia.org/wiki/File:Syouhei_Oooka.jpg",
+   "by": "大岡家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "ooka-age-1944.jpg",
+   "year": 1944,
+   "age": 34,
+   "cap": "家族と",
+   "page": "https://commons.wikimedia.org/wiki/File:Ooka_Shohei_and_his_family.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "男性が大岡。家族との写真"
+  },
+  {
+   "file": "ooka-age-1953.jpg",
+   "year": 1953,
+   "age": 44,
+   "cap": "44歳の大岡昇平",
+   "page": "https://commons.wikimedia.org/wiki/File:Shohei_Ooka_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 398,
+   "h": 507,
+   "crop_note": ""
+  }
+ ],
+ "遠藤周作": [
+  {
+   "file": "endo-age-1954.jpg",
+   "year": 1954,
+   "age": 30,
+   "cap": "「第三の新人」の仲間と",
+   "page": "https://commons.wikimedia.org/wiki/File:Daisanno.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "座っている列の左端（Commons の説明による）"
+  }
+ ],
+ "吉行淳之介": [
+  {
+   "file": "yoshiyuki-age-1954.jpg",
+   "year": 1954,
+   "age": 30,
+   "cap": "土門拳が撮影した肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yoshiyuki_Jun%27nosuke_-_1954_-_Domon_Ken.png",
+   "by": "Domon Ken",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": ""
+  },
+  {
+   "file": "yoshiyuki-age-1956.jpg",
+   "year": 1956,
+   "age": 32,
+   "cap": "32歳の吉行淳之介",
+   "page": "https://commons.wikimedia.org/wiki/File:Junnosuke_Yoshiyuki.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": ""
+  }
+ ],
+ "吉川英治": [
+  {
+   "file": "eiji-age-1925.jpg",
+   "year": 1925,
+   "age": 33,
+   "cap": "33歳の吉川英治",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikawa_Eiji1.JPG",
+   "by": "吉川家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "eiji-age-1939.jpg",
+   "year": 1939,
+   "age": 47,
+   "cap": "47歳の吉川英治",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikawa_Eiji3.JPG",
+   "by": "吉川家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "eiji-age-1941.jpg",
+   "year": 1941,
+   "age": 49,
+   "cap": "妻の文子、2人の子と",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikawa_Family2.JPG",
+   "by": "吉川家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "右（Commons の説明にある、子を抱く吉川英治）"
+  }
+ ],
+ "小林秀雄": [
+  {
+   "file": "hideo-age-1951.jpg",
+   "year": 1951,
+   "age": 49,
+   "cap": "49歳の小林秀雄",
+   "page": "https://commons.wikimedia.org/wiki/File:Hideo_Kobayashi_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 280,
+   "h": 356,
+   "crop_note": ""
+  }
+ ],
+ "久米正雄": [
+  {
+   "file": "kume-age-1929.jpg",
+   "year": 1929,
+   "age": 38,
+   "cap": "ニューヨークで",
+   "page": "https://commons.wikimedia.org/wiki/File:Mr.Kume_Masao_-_New_York_-_1929_-_Suzuki_Rakan_Seisaku.png",
+   "by": "Suzuki Rakan Seisaku",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  },
+  {
+   "file": "kume-age-1939.jpg",
+   "year": 1939,
+   "age": 48,
+   "cap": "火野葦平たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:HinoAshihei-Nov_1939.png",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 294,
+   "h": 374,
+   "crop_note": "右端（Commons の説明による）"
   }
  ]
 }
