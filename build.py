@@ -34,7 +34,6 @@ def stay_dt(s, k):
     return y, None, None, 'この頃' if p == '頃' else 'この年'
 def iso_dt(s):
     p = [int(x) for x in str(s).split('-')]; return p[0], p[1] if len(p) > 1 else None, p[2] if len(p) > 2 else None, ym(s)[1] or 'この年'
-def until(s): y, d = ym(s); return f'{y}年{d}'
 CODE = r'^(?:W|WP|KS|SJ|TK\d|MB|[A-Z]{1,2}\d{1,2}|[A-Z])(?![A-Za-z])'
 DROP = r'記載|出典|Wikipedia|年譜|未確認|食い違|のみ$|補遺|貼り付け|利用者|事典|百科|ニッポニカ|ブリタニカ|マイペディア|精選版|年表|名簿|論文|監査|置い|置き値|座標|手がかり|推定|一致|確認|確かめ|代表点|ページ|旧版|解説|国立国会図書館|日本人の肖像|https?:|^終わりは|^始まりは|手塚|^[はとも][^（]{0,12}[\d]|\bto\b|\bfrom\b|with|と書[くき]|による$|要約|（[A-Z]\d?\b'
 def clean(t):
@@ -120,13 +119,12 @@ def events(n):
     for i, s in enumerate(P[n]):
         t = same_town(n, s); x = ''; h_ = heading(n, s)
         if t: x = f'<div class="when"><b>{e(place(s))}で過ごした文豪</b><dl>' + ''.join(f'<div{" class=co" if k == WHEN[0] else ""}><dt>{e(n) + {WHEN[0]: "と同じ時期", WHEN[1]: "より前", WHEN[2]: "以降"}[k]}</dt><dd>' + ''.join(f'<span>{link(m)}<small>{years(U)}</small></span>' for m, U in v) + '</dd></div>' for k, v in ((k, t[k]) for k in WHEN if k in t)) + '</dl></div>'
-        flag = '<span class="flag">出典未確認</span>' if '利用者提供' in (s.get('confidence') or '') else ''; d = stay_dt(s, 'start'); to = ''
-        if s['kind'] != '居住' and s['end'] and s['end'] < end - .003:   # 住まいの終わりは次の住まいの項目で分かる。旅先だけ、終わりの日付を示す
-            z = stay_dt(s, 'end')
-            if z[:3] != d[:3] and z[3] != 'この頃' and (z[0] != d[0] or z[1]): to = f'<p class="to"><b>{str(z[0]) + "年" if z[0] != d[0] else ""}{z[3].replace("この年", "").replace("この", "") if z[0] != d[0] else z[3]}まで</b></p>'
-        if h_.endswith('内で転居') and (u := [u for u in P[n] if u['kind'] == '居住' and u['start'] < s['start']]) and (u := addr(max(u, key=lambda u: u['start']))): x = f'<p class="to">前の住まい：{e(u)}</p>' + x
-        a = extra(s.get('start_note')) if abs(s['start'] - life(n)[0]) > .003 else ''; det = clean(s.get('detail'))
-        ev.append((d, '住' if s['kind'] == '居住' else '旅', h_, f'<p>{e(det)}{flag}</p>{P_(a) if a and a not in det and a not in ('この頃', 'この年', '頃', 'ころ', place(s) + '着') else ""}{to}{x}', src(s) if not flag else '', i))
+        flag = '<span class="flag">出典未確認</span>' if '利用者提供' in (s.get('confidence') or '') else ''; d = stay_dt(s, 'start')
+        a = extra(s.get('start_note')) if abs(s['start'] - life(n)[0]) > .003 else ''; det = clean(s.get('detail')); a = '' if a.endswith('まで') or a in ('この春', 'この夏', 'この秋', 'この冬') else a
+        if s['kind'] == '居住':
+            det = FACTS.get(f'住|{n}|{s["start"]}', {}).get('text') or noschool(n, det); det = moved(n, s, h_, det)
+            if re.search('入学|卒業|転校|編入|採用|退職', a) and '推薦' not in a and any(abs(fy(z) - s['start']) < .35 for _, m in member(n) for z in (m['from'], m.get('to')) if z): a = ''   # 学校・勤め先の項目に書いてある
+        ev.append((d, '住' if s['kind'] == '居住' else '旅', h_, f'<p>{e(det)}{flag}</p>{P_(a) if a and a not in det and a not in ('この頃', 'この年', '頃', 'ころ', place(s) + '着') else ""}{x}', src(s) if not flag else '', i))
     def mem(g, gk, k, verb, close, lab):
         for o in g:
             for m in o['members']:
@@ -135,9 +133,9 @@ def events(n):
                     dead = z and fy(z) >= end - .02
                     mates = {q['name']: q for q in reversed(o['members']) if q['name'] in SLUG and q['name'] != n and not q.get('unverified') and q.get('from')}; mates = sorted(mates.items(), key=lambda q: str(q[1]['from'])); role = f.get('role') or (m['roles'][0]['role'] if m.get('roles') and m['roles'][0]['from'] == m['from'] else m.get('role')) or ''   # 後から就いた役職は、分けた出来事の側に書く
                     pupil = '学生' in role or '生徒' in role; w = ending(m, f) if pupil else f.get('end', '辞める'); shut = close and z and not same and not dead and not m.get('period_assumed') and w   # 改称・休職など、辞めたと言えない終わりは facts.json の end を null にして出さない
-                    x = P_('。'.join(filter(None, [re.search('（(.*?)）', role)[1] if '（' in role else '', f['text'] if 'text' in f else clean(m.get('note'))]))) + (f'<p class="to"><b>{until(z)}まで</b></p>' if z and not same and not dead and not shut else '') + (f'<p class="same"><b>{verb or e(o[gk]) + "で過ごした文豪"}</b>' + ''.join(f'<span>{link(q)}<small>{span(ym(r["from"])[0], ym(r["to"])[0]) if r.get("to") else str(ym(r["from"])[0]) + "年〜"}</small></span>' for q, r in mates) + '</p>' if mates else '')
+                    x = P_('。'.join(filter(None, [re.search('（(.*?)）', role)[1] if '（' in role else '', f['text'] if 'text' in f else clean(m.get('note'))]))) + (f'<p class="same"><b>{verb or e(o[gk]) + "で過ごした文豪"}</b>' + ''.join(f'<span>{link(q)}<small>{span(ym(r["from"])[0], ym(r["to"])[0]) if r.get("to") else str(ym(r["from"])[0]) + "年〜"}</small></span>' for q, r in mates) + '</p>' if mates else '')
                     r_ = re.sub('（.*?）', '', role); g_ = kind(f.get('name') or re.sub('（(?:受章者|受賞者|[^）]*を含む|[0-9–]+)）' + ('|（[^）]*主宰）' if r_ == '主宰' else ''), '', o[gk]))
-                    if f.get('start', 1): ev.append((d, k, g_.replace('徴用・', '') + ('を受章' if '勲章' in g_ else 'を受賞' if r_ == '受賞者' else 'に入学' if r_ in ('学生', '生徒') else join(g_) if r_ == '社員' else f'の{ {'編集': '編集者', '常連': '常連の寄稿者' if '雑誌『' in g_ else '常連'}.get(r_, r_)}になる' if r_ else 'に加わる' if k == '会' else 'に入る'), x, src(m), None))
+                    if f.get('start', 1): ev.append((d, k, g_.replace('徴用・', '') + ('を受章' if '勲章' in g_ else 'を受賞' if r_ == '受賞者' else f.get('start_as', 'に入学') if r_ in ('学生', '生徒') else join(g_) if r_ == '社員' else f'の{ {'編集': '編集者', '常連': '常連の寄稿者' if '雑誌『' in g_ else '常連'}.get(r_, r_)}になる' if r_ else 'に加わる' if k == '会' else 'に入る'), x, src(m), None))
                     for v in f.get('events', []): ev.append((iso_dt(v['date']), k, kind(v['title']), P_(v.get('text')), src({'source_title': v['src'], 'url': v['url']}), None))
                     if shut: ev.append((iso_dt(z), k, g_ + (f'を{w}' if pupil else 'を返上' if '勲章' in g_ else ('を退社' if join(g_) == 'に入社' else 'を離れる' if join(g_) != 'に勤める' else 'を退職') if r_ == '社員' else 'を離れる' if r_ in ('同人', '発起人') else f'の{r_}を辞める' if r_ else 'を離れる'), '', src(m), None))
     mem(DD['orgs'], 'org', '学', '', True, 'D'); mem(A['groups'], 'group', '会', '同じ会・雑誌の文豪', True, 'A'); mem(HH['orgs'], 'org', '会', '同じ団体の文豪', True, 'H')
@@ -147,19 +145,22 @@ def events(n):
     for c in C['events']:
         if n in c['people'] and not c.get('unverified') and c.get('from'):
             o = [m for m in c['people'] if m != n]; z = c.get('to'); q = [x if isinstance(x, str) else x.get('name', '') for x in c.get('others') or []]
-            if o: ev.append((iso_dt(c['from']), '交', '・'.join(o) + {'書簡（期間）': 'との書簡', '書簡': 'との書簡', '誌上': 'と誌上で交流', '葬儀': 'と葬儀で同席', '同居': 'と同居', '旅行': 'と旅行', '訪問': 'と会う', '会合': 'と同席'}.get(c['kind'], 'との交流'), P_(clean(c['detail'])) + (f'<p class="to"><b>{until(z)}まで</b></p>' if z and z != c['from'] else '') + (f'<p class="stage"><b>{"掲載" if c["kind"] == "誌上" else "場所"}</b><span>{e(clean(c["place"]))}</span></p>' if c.get('place') and clean(c['place']) else '') + (f'<p class="stage"><b>同席</b><span>{e("、".join(q))}</span></p>' if any(q) else '') + f'<p class="same">{"".join(link(m) for m in o)}</p>', src(c), ('kind', '書簡') if '書簡' in c['kind'] else None))
+            if o: ev.append((iso_dt(c['from']), '交', '・'.join(o) + {'書簡（期間）': 'との書簡', '書簡': 'との書簡', '誌上': 'と誌上で交流', '葬儀': 'と葬儀で同席', '同居': 'と同居', '旅行': 'と旅行', '訪問': 'と会う', '会合': 'と同席'}.get(c['kind'], 'との交流'), P_(clean(c['detail'])) + (f'<p class="stage"><b>{"掲載" if c["kind"] == "誌上" else "場所"}</b><span>{e(clean(c["place"]))}</span></p>' if c.get('place') and clean(c['place']) else '') + (f'<p class="stage"><b>同席</b><span>{e("、".join(q))}</span></p>' if any(q) else '') + f'<p class="same">{"".join(link(m) for m in o)}</p>', src(c), ('kind', '書簡') if '書簡' in c['kind'] else None))
     seen = {p['page'] for p in PHOTO.get(n, [])}   # 年譜の写真と同じ原画の切り抜きは載せない
     for p in AGES.get(n, []):
         if p['page'] not in seen: ev.append(((int(p['year']), None, None, 'この年'), '写', f'{p["age"]}歳の{n}', f'<img src="../img/{e(p["file"])}" alt="{p["age"]}歳の{e(n)}" width="{p["w"]}" height="{p["h"]}" loading="lazy">' + (f'<p>{e(p["cap"])}</p>' if n not in p['cap'] else ''), f'<small class="lic"><a href="{e(p["page"])}" target="_blank" rel="noopener">{e(p.get("by") or "作者不詳")}／{e(p["lic"])}</a></small>', None))
     for x in LIKES.get(n, []):   # 好物・趣味・人柄は、出典で分かる時期の項目として載せる
         if x.get('year') and x['kind'] in ICON:
             ev.append(((int(x['year']), None, None, 'この頃'), '好', x['title'], f'<p>{e(x["text"])}</p>', f'<details class="src"><summary>出典</summary><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["src"])}</a>{f'<p>時期の根拠：{e(x["year_basis"])}</p>' if x.get("year_basis") else ""}</details>', ('kind', '酒' if x['kind'] == '飲み物' and re.search('お酒|晩酌|ワイン', x['title']) and '代わり' not in x['title'] else x['kind'])))
+    for x in SHOPS.get(n, []):   # 通った店
+        ev.append((iso_dt(x['date']) if x['date'] else (int(x['year']), None, None, 'この頃'), '店', shop(x), f'<p>{e(x["text"])}</p><p class="stage"><b>場所</b><span>{e(x["place"])}</span></p>' + ''.join(f'<p class="stage"><b>{t}</b>' + ''.join(f'<span>{e(q["item"])}{"　" + e(q["price"]) if q["price"] else ""}<small>{q["year"]}年</small></span>' for q in v) + '</p>' for t, v in (('当時の品書き', x['menu']), ('現在の品書き', x['menu_now'])) if v)
+            + (f'<p class="stage"><a href="{e(x["site"])}" target="_blank" rel="noopener">店の公式サイト</a></p>' if x['site'] else '') + ''.join(map(figure, x['photo'])), f'<details class="src"><summary>出典</summary><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["src"])}</a><p>根拠：{e(x["basis"])}</p><p>時期の根拠：{e(x["year_basis"])}</p></details>', None))
     done = set(); st = set()
     for w in sorted((w for w in W if w['author'] == n and not w.get('unverified') and w.get('from')), key=lambda w: str(w['from'])):
         t, no = w['title'], w.get('note') or ''; g = ''
         if t not in st:
             g = stage(n, t); st.add(t); y = WORKS.get(f'{n}|{t}')
-            if y and y['text'] not in st: st.add(y['text']); g = f'<p>{e(y["text"])}<small><a href="{e(y["url"])}" target="_blank" rel="noopener">{e(y["src"])}</a></small></p>' + g
+            if y and y['text'] not in st: st.add(y['text']); g = f'<p class="plot"><svg viewBox="0 0 24 24" role="img" aria-label="あらすじ"><use href="#pen"/></svg>{e(y["text"])}<small><a href="{e(y["url"])}" target="_blank" rel="noopener">{e(y["src"])}</a></small></p>' + g
         if '初出欄：' in no and '収録作' in no and (o := parts(no)):
             if t in done: continue
             done.add(t); first = True
@@ -169,8 +170,12 @@ def events(n):
         h, v = work(w); v = e(v)
         if f'{n}|{t}' in AOZORA: READ[f'{n}|{h}'] = AOZORA[f'{n}|{t}']
         q = re.search(r'掲載号：([^\s（:：]+)', no); v = f'{v} {e(q[1])}'.strip() if q else v; z = w.get('to')
-        ev.append((iso_dt(w['from']), '作' if w.get('major') else '小', h, (f'<p>{v}</p>' if v else '') + (f'<p class="to"><b>{until(z)}まで</b></p>' if z and z != w['from'] else '') + g, src(w), None))
+        ev.append((iso_dt(w['from']), '作' if w.get('major') else '小', h, (f'<p>{v}</p>' if v else '') + g, src(w), None))
     return sorted(ev, key=lambda x: key(x[0]))
+def shop(x):   # 店の項目の題：食べた品か飲んだ品があれば、それを書く
+    a = [t for t in x['ate'] if not re.search('酒|ビール|ウイスキー|アブサン|シャンパン', t)]
+    k = {'洋食': '洋食店', '菓子': '菓子店', 'うなぎ': 'うなぎ店', 'そば': 'そば店', '喫茶': '喫茶店', 'その他': ''}.get(x['kind'], x['kind']); s = f'{k}「{x["shop"]}」' if k else x['shop']
+    return x.get('title') or f'{s}で{re.sub("（.*?）", "", (a or x["ate"])[0])}を{"食べる" if a else "飲む"}' if x['ate'] or x.get('title') else s + ('に通う' if x['year_to'] else 'に行く')
 def work(w):
     """作品の見出し（どこに何を発表したか）と、見出しに入れない補足"""
     q = lambda x: '『' + x.replace('『', '「').replace('』', '」') + ('」' if x.count('「') > x.count('」') else '') + '』'
@@ -217,10 +222,30 @@ def heading(n, s):
     if not p: return '転居'
     if place(prev) == p:
         if addr(prev) == addr(s): return f'{p}の住まいに戻る'
-        a, b = town_name(prev), town_name(s); return f'{p}の{a}から{b}へ転居' if near and a and b and a != b else f'{p}内で転居'
-    fr = f'{place(prev)}から' if near else ''
-    if any(place(u) == p for u in before): return f'{fr}{p}に戻る'
-    return f'{fr}{p}へ移住' if area(prev) != area(s) else f'{fr}{p}へ転居'
+        a, b = town_name(prev), town_name(s); return f'{p}の{b}へ転居' if near and a and b and a != b else f'{p}内で転居'
+    if any(place(u) == p for u in before): return f'{p}に戻る'
+    return f'{p}へ移住' if area(prev) != area(s) else f'{p}へ転居'
+NOUN = lambda t: bool(t) and not re.search('[ぁ-ん]$|、|→|(?:同居|帰国|疎開|独居|転入|居候|店員|住み込み|と下宿|再び下宿|在学|同宿|寄寓|自炊|誕生|生活|滞在|奉公|入学|通学|帰郷|転居|上京|移転|に下宿|に仮寓|に寄宿|に止宿)$', t)   # 場所の名前だけの文か
+def moved(n, s, h, t):
+    """転居の説明文。最初の文を「（前の住まい）から（移った先）へ転居」にする"""
+    v = re.search('(へ|に)(転居|移住|戻る)$', h) or re.search('()(転居)$', h); u = [u for u in P[n] if u['kind'] == '居住' and u['start'] < s['start']]
+    if not v or not u or not t or h.endswith('住まいに戻る'): return t
+    u = max(u, key=lambda u: u['start']); p = place(s)
+    if not (h.endswith('内で転居') or u.get('end') and s['start'] - u['end'] < .2): return t   # 前の住まいから続けて移ったときだけ「どこから」を書く
+    fr = place(u) if place(u) != p else town_name(u) if not h.endswith('内で転居') and town_name(u) else addr(u)
+    if not NOUN(fr) or f'{fr}から' in t: return t
+    a, _, b = t.partition('。'); w = v[1] or 'へ'
+    if a.endswith('に戻る') and '、' not in a: return f'{fr}から{t}'
+    q = re.search('（(?!.*現・)[^（）0-9]*）$', a) if '現・' not in a else None; q = q[0] if q else ''; a = a.removesuffix(q); q = re.sub('(?:転居|移住)）$', '）', q)   # 住所でない注記は、文の後に置く
+    return (f'{fr}から{a}{w}{v[2]}{q}' if NOUN(re.sub('（[^（）]*(?:（[^（）]*）[^（）]*)*）', '', a).strip()) else f'{fr}から{v[2]}。{a}{q}') + ('。' + b if b else '')
+def member(n): return [(o['org'], m) for o in DD['orgs'] for m in o['members'] if m['name'] == n and not m.get('unverified') and m.get('from')]
+def noschool(n, t):
+    """学校の項目に書いてある通学・入学・卒業だけの文を、住まいの説明文から除く"""
+    O = [re.sub('（.*?）|高等|尋常|[（(].*', '', o) for o, _ in member(n)]
+    def dup(x):
+        if not re.search('(?:通う|通学|入学|卒業|進学|在学|編入学?|転校)(?:（[^）]*）)?$', x) or re.search('下宿|寄寓|寄宿|同居|住[むみ]|上京|宅|家|戻る|働き', x): return False
+        k = re.findall('[一-龥々ァ-ヶー]+?(?:小学校|中学校?|大学|高等学校|学院|予科|高校)', re.sub('（.*?）|高等|尋常', '', x)); return bool(k) and all(any(q.removesuffix('校') in o or o in q for o in O) for q in k)
+    q = t.split('。'); return '。'.join(q[:1] + [x for x in q[1:] if not dup(x)])
 def life(n): S = P[n]; return min(s['start'] for s in S), max(s['end'] or s['start'] for s in S)
 def schools(n): return list(dict.fromkeys(l['school'] for l in E_['labels'] if l['name'] == n and not l.get('unverified')))
 # 潮流の名前を読むための戦争の期間と出来事。(短い名前, 開始, 終了, 説明)
@@ -282,14 +307,14 @@ def extra_json(f):
     """調査で足すデータ。ファイルがなければ、その欄を出さない"""
     return json.load(open(f'{H}/{f}', encoding='utf-8')) if os.path.exists(f'{H}/{f}') else {}
 CTX, LIKES, AGES = extra_json('context.json'), extra_json('likes.json'), extra_json('ages.json')
-AOZORA = extra_json('aozora.json'); READ = {}   # 「著者|題」→ 青空文庫の本文。READ は「著者|見出し」→ 本文
+SHOPS = extra_json('shops.json'); AOZORA = extra_json('aozora.json'); READ = {}   # 「著者|題」→ 青空文庫の本文。READ は「著者|見出し」→ 本文
 WORKS = extra_json('works-1.json') | extra_json('works-2.json')   # 「著者|題」→ どんな作品かの 1 文
 FACTS = extra_json('facts.json')   # 「定義|集まり|人物|始まり」→ 表示用の説明文 text、在学の終わり方 end、説明文から分けた出来事 events
 def ending(m, f):   # 在学の終わり方。記録から分からないときは None（終わりの項目を出さない）
     if 'end' in f: return f['end']
     t = m.get('note') or ''; g, q = '卒業' in t, bool(re.search('中退|退学|除籍', t))
     return '卒業' if g and not q else '中退' if q and not g else None
-ICON.update({'酒': '<path d="M8 3h5v4c0 2 3 3 3 7v6H5v-6c0-4 3-5 3-7zM18 16h4l-1 4h-2z"/>', '書簡': '<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>', '国': '<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-7 10 7z"/>', '街': '<path d="M3 21h18M5 21V4h8v17M13 21V9h6v12M8 8h2M8 12h2M8 16h2"/>',
+ICON.update({'店': '<path d="M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6"/>', '酒': '<path d="M8 3h5v4c0 2 3 3 3 7v6H5v-6c0-4 3-5 3-7zM18 16h4l-1 4h-2z"/>', '書簡': '<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>', '国': '<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-7 10 7z"/>', '街': '<path d="M3 21h18M5 21V4h8v17M13 21V9h6v12M8 8h2M8 12h2M8 16h2"/>',
     '食べ物': '<path d="M3 11h18a9 9 0 0 1-18 0zM9 7c-1-2 1-3 0-5M14 7c-1-2 1-3 0-5"/>', '飲み物': '<path d="M5 8h12v7a6 6 0 0 1-12 0zM17 10h2a2.5 2.5 0 0 1 0 5h-2M9 2v3M13 2v3"/>',
     '好きなもの': '<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>', '趣味': '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.2 6L12 16.7 6.5 19.6l1.2-6L3.2 9.4l6.1-.8z"/>',
     '苦手': '<circle cx="12" cy="12" r="9"/><path d="M8 16c2-2 6-2 8 0M9 9h.01M15 9h.01"/>', '習慣': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',
@@ -326,7 +351,7 @@ def kuten(h):
     """句点を使った段落は、最後の文にも句点を付ける"""
     def f(m):
         i = re.search(r'(?:<span class="flag">[^<]*</span>|<a [^>]*>出典</a>|</?small>|</span>)*$', m[2]).start(); t = html.unescape(re.sub('<[^>]+>', '', m[2][:i])).strip()
-        return m[0] if '。' not in t or t[-1] in '。！？' else m[1] + m[2][:i] + '。' + m[2][i:] + '</p>'
+        return m[0] if 'plot' in m[1] or '。' not in t or t[-1] in '。！？' else m[1] + m[2][:i] + '。' + m[2][i:] + '</p>'
     return re.sub(r'(<p(?: [^>]*)?>)((?:(?!</p>).)*)</p>', f, h, flags=re.S)
 def person(n):
     ev = events(n); a, b = life(n); S = P[n]; y0 = int(a); ys = collections.defaultdict(list); ph = collections.defaultdict(list)
@@ -370,7 +395,7 @@ def person(n):
     i = NAMES.index(n); nav = lambda j, c, t: f'<a class="{c}" href="{SLUG[NAMES[j]]}.html"><small>{t}</small>{e(NAMES[j])}</a>' if 0 <= j < len(NAMES) else '<span></span>'
     data = json.dumps({'a': [[p["year"], p["age"], p["file"]] for p in AGES.get(n, [])], 'y': y0, 'e': int(b), 'n': n, 'f': SLUG[n] + '.jpg', 'p': pts, 'm': [[t, [min(g[0] for g in q), min(g[1] for g in q), max(g[0] for g in q), max(g[1] for g in q)], v] for t, q, v in maps]}, ensure_ascii=False)
     return (HEAD.format(t=f'{n}の年譜', d=f'{n}（{span(a, b)}）が、いつ、どこに住み、何を書き、誰と会ったかを、地図と写真でたどる年譜', x='<link rel="stylesheet" href="../vendor/leaflet.css">', r='../')
-        + f'<body class="person"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ao" viewBox="0 0 28 24"><path d="M9 12a4.200 4.200 0 0 1-.5-8.300A5.800 5.800 0 0 1 19.500 3a4.600 4.600 0 0 1 .5 9z" fill="#cfe0ee"/><path d="M14 12.500C11.500 10.500 7.500 10 3 10.400V21c4.500-.4 8.500 0 11 2 2.500-2 6.500-2.400 11-2V10.400c-4.500-.4-8.500.1-11 2.100zM14 12.500V23" fill="#fff"/></symbol></svg><header class="top"><a href="../index.html">日本近現代文豪年譜</a><p class="here" hidden></p></header><main><div class="hero"><img class="face" src="../img/{SLUG[n]}.jpg" alt="{e(n)}の肖像" width="220" height="280"><div><p class="kana">{KANA[n]}</p><h1>{e(n)}</h1><p class="yrs">{span(a, b)}<span>{wareki(y0)}〜{wareki(int(b))}</span></p>'
+        + f'<body class="person"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol><symbol id="ao" viewBox="0 0 28 24"><path d="M9 12a4.200 4.200 0 0 1-.5-8.300A5.800 5.800 0 0 1 19.500 3a4.600 4.600 0 0 1 .5 9z" fill="#cfe0ee"/><path d="M14 12.500C11.500 10.500 7.500 10 3 10.400V21c4.500-.4 8.500 0 11 2 2.500-2 6.500-2.400 11-2V10.400c-4.500-.4-8.500.1-11 2.100zM14 12.500V23" fill="#fff"/></symbol></svg><header class="top"><a href="../index.html">日本近現代文豪年譜</a><p class="here" hidden></p></header><main><div class="hero"><img class="face" src="../img/{SLUG[n]}.jpg" alt="{e(n)}の肖像" width="220" height="280"><div><p class="kana">{KANA[n]}</p><h1>{e(n)}</h1><p class="yrs">{span(a, b)}<span>{wareki(y0)}〜{wareki(int(b))}</span></p>'
         + (f'<p class="tags">{"".join(f"<span>{e(s)}</span>" for s in schools(n))}</p>' if schools(n) else '') + (f'<p class="met"><b>交流の記録がある文豪</b>{"".join(f"{link(m)}" for m, _ in met.most_common())}</p>' if met else '') + '</div></div>'
         + ('<label class="ctx"><input type="checkbox" checked>時代と土地の出来事も表示する</label>' if CTX else '')
         + f'<div class="lifewrap">{lifebar(n, ev)}</div><div class="cols"><div class="tl">{tl}</div><aside class="maps">' + ''.join(f'<div class="mp{" w" if v == "w" and sum(m[2] == "d" for m in maps) > 1 else ""}"{" hidden" if v not in "wd" else ""}><b>{t}</b><div class="map" data-m="{k}"></div></div>' for k, (t, _, v) in enumerate(maps)) + '<p class="now" aria-live="polite"></p></aside></div>'
@@ -465,6 +490,8 @@ def test():
     for n in NAMES:
         ev = events(n); a, b = life(n); assert ev; bad = [x[:3] for x in ev if x[0][0] < int(a)]; assert not bad, (n, bad)
         h = kuten(person(n)); assert len(re.findall(r'<li class="it', h)) == len(re.findall(r'<li class="it[^>]*?><time>', h)) and '>この年<' not in h and '>この頃<' not in h and 'の在学が終わる</h3>' not in h, n   # 全項目が日付の欄で始まる（年しか分からない項目は空欄）
+    assert shop({'shop': '船橋屋', 'kind': '菓子', 'ate': ['葛餅'], 'year_to': None}) == '菓子店「船橋屋」で葛餅を食べる' and shop({'shop': 'ルパン', 'kind': '酒場', 'ate': ['ビール'], 'year_to': None}) == '酒場「ルパン」でビールを飲む' and not re.search(r'<p class="to"><b>[^<]*まで</b>', h)
+    k = next(x for x in events('坂口安吾') if x[2] == '大井へ転居'); assert '<p>池袋から東京府荏原郡大井町字元芝849（現・品川区東大井）へ転居。献吉の日英醸造への通勤の便を図り一家で転居</p>' in k[3], k[3]
     k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
     assert years([{'start': 1890.5, 'end': 1891.2}, {'start': 1892, 'end': None}, {'start': 1900, 'end': 1901}]) == '1890〜1892年、1900〜1901年'
     q = ' '.join(w for _, w in GROUPS).split(); assert sorted(q) == sorted(NAMES), set(NAMES) ^ set(q)

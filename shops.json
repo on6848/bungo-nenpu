@@ -1,0 +1,1863 @@
+{
+ "永井荷風": [
+  {
+   "year": 1919,
+   "year_to": null,
+   "date": "1919-03-28",
+   "year_basis": "日記の日付",
+   "shop": "入金亭",
+   "kind": "料亭",
+   "place": "向島（現・墨田区東向島付近）",
+   "g": [
+    35.7241,
+    139.8149
+   ],
+   "text": "墨堤を歩き、百花園で楽焼に句を書いた帰りに立ち寄り、蜆汁で夕食をとった。1909年の春にも酒を飲んだ店である。",
+   "ate": [
+    "蜆汁"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "永井荷風「断腸亭日記 大正8年」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54370.html",
+   "basis": "本人の日記"
+  },
+  {
+   "year": 1919,
+   "year_to": null,
+   "date": "1919-10-16",
+   "year_basis": "日記の日付",
+   "shop": "富貴亭",
+   "kind": "料亭",
+   "place": "三十間堀（現・中央区銀座）",
+   "g": [
+    35.6693,
+    139.7644
+   ],
+   "text": "友人の井上唖々と食事をした後、木曜会の句会に出た。数年で値段が4倍になったと日記に記した。",
+   "ate": [],
+   "menu": [
+    {
+     "item": "食事1人前",
+     "price": "4円",
+     "year": 1919
+    }
+   ],
+   "menu_src": {
+    "src": "永井荷風「断腸亭日記」1919年10月16日（数年前は抹茶も付いて1円）",
+    "url": "https://www.aozora.gr.jp/cards/001341/card54370.html"
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "永井荷風「断腸亭日記 大正8年」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54370.html",
+   "basis": "本人の日記"
+  },
+  {
+   "year": 1919,
+   "year_to": null,
+   "date": "1919-12-06",
+   "year_basis": "日記の日付",
+   "shop": "風月堂",
+   "kind": "洋食",
+   "place": "銀座（現・中央区銀座）",
+   "g": [
+    35.6693,
+    139.7644
+   ],
+   "text": "毎晩の夕食をとった。葡萄酒の盃を片手に、持参した本を卓上に開いて読んだ。",
+   "ate": [
+    "葡萄酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "永井荷風「断腸亭日記 大正8年」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54370.html",
+   "basis": "本人の日記"
+  },
+  {
+   "year": 1921,
+   "year_to": null,
+   "date": "1921-09-24",
+   "year_basis": "日記の日付",
+   "shop": "カッフェー・ウクライナ",
+   "kind": "酒場",
+   "place": "日比谷の横町（現・千代田区有楽町・日比谷付近）",
+   "g": [
+    35.6745,
+    139.7605
+   ],
+   "text": "帝国劇場で歌劇を聴いた帰りに平岡権八郎と入った。居合わせたロシア人の歌劇団員に平岡がシャンパンを振る舞い、団員は故郷の歌を歌った。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "永井荷風「断腸亭日記 大正10年」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001341/card55302.html",
+   "basis": "本人の日記"
+  }
+ ],
+ "久米正雄": [
+  {
+   "year": 1915,
+   "year_to": null,
+   "date": null,
+   "year_basis": "同人誌『新思潮』（1916年2月創刊）を準備していた11月の出来事と書かれている",
+   "shop": "カフェー・ライオン",
+   "kind": "洋食",
+   "place": "銀座・尾張町（現・中央区銀座五丁目）",
+   "g": [
+    35.6706,
+    139.7648
+   ],
+   "text": "芥川龍之介と電車で銀座へ行き、早めの夕食をとってから、歌舞伎座の立見席に入った。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [
+    {
+     "file": "shop-cafe-lion-472e8c.jpg",
+     "w": 453,
+     "h": 700,
+     "cap": "開業3周年の記念絵葉書（1914年頃）。当時の建物と店内。",
+     "page": "https://commons.wikimedia.org/wiki/File:Cafe_Lion_(Ginza),_the_3rd_anniversary_-_Public_library_kano_postcard_A-01962_(ToUDA).jpg",
+     "by": "東北大学附属図書館（画像化）",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "src": "芥川龍之介「あの頃の自分の事」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card17.html",
+   "basis": "同席した芥川龍之介の回想"
+  },
+  {
+   "year": 1919,
+   "year_to": null,
+   "date": "1919-09-24",
+   "year_basis": "日記の日付",
+   "shop": "精養軒",
+   "kind": "洋食",
+   "place": "築地・采女町付近（現・中央区銀座五丁目付近）",
+   "g": [
+    35.6706,
+    139.7648
+   ],
+   "text": "ロシア歌劇団の最終公演を観た後、永井荷風、松山省三、平岡権八郎と夕食をとった。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "永井荷風「断腸亭日記 大正8年」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54370.html",
+   "basis": "同席した永井荷風の日記"
+  },
+  {
+   "year": 1921,
+   "year_to": null,
+   "date": "1921-10-09",
+   "year_basis": "日記の日付",
+   "shop": "花月",
+   "kind": "料亭",
+   "place": "東京",
+   "g": null,
+   "text": "有楽座で歌劇を観た雨の夜、永井荷風らと集まった。平岡権八郎が越前の蟹を料理させ、酒を温めて語り合った。",
+   "ate": [
+    "越前の蟹",
+    "酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "永井荷風「断腸亭日記 大正10年」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001341/card55302.html",
+   "basis": "同席した永井荷風の日記"
+  }
+ ],
+ "芥川龍之介": [
+  {
+   "year": 1915,
+   "year_to": null,
+   "date": null,
+   "year_basis": "同人誌『新思潮』（1916年2月創刊）を準備していた11月の出来事と書かれている",
+   "shop": "カフェー・ライオン",
+   "kind": "洋食",
+   "place": "銀座・尾張町（現・中央区銀座五丁目）",
+   "g": [
+    35.6706,
+    139.7648
+   ],
+   "text": "久米正雄と早めの夕食をとってから、歌舞伎座の立見席に入った。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [
+    {
+     "file": "shop-cafe-lion-472e8c.jpg",
+     "w": 453,
+     "h": 700,
+     "cap": "開業3周年の記念絵葉書（1914年頃）。当時の建物と店内。",
+     "page": "https://commons.wikimedia.org/wiki/File:Cafe_Lion_(Ginza),_the_3rd_anniversary_-_Public_library_kano_postcard_A-01962_(ToUDA).jpg",
+     "by": "東北大学附属図書館（画像化）",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "src": "芥川龍之介「あの頃の自分の事」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card17.html",
+   "basis": "本人の回想"
+  },
+  {
+   "year": 1917,
+   "year_to": null,
+   "date": null,
+   "year_basis": "日記の末尾に「大正六年」とある",
+   "shop": "天然自笑軒",
+   "kind": "料亭",
+   "place": "田端（現・北区田端）",
+   "g": [
+    35.7349,
+    139.7616
+   ],
+   "text": "赤木桁平と湯に入ってから夕食に出かけ、酒を飲みながら小唄の話をした。",
+   "ate": [
+    "酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "芥川龍之介「田端日記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card2692.html",
+   "basis": "本人の日記"
+  },
+  {
+   "year": 1921,
+   "year_to": null,
+   "date": null,
+   "year_basis": "大阪毎日新聞の特派員として上海に渡った1921年3月末の出来事",
+   "shop": "シェッファアド",
+   "kind": "洋食",
+   "place": "上海（現・中国上海市）",
+   "g": [
+    31.2304,
+    121.4737
+   ],
+   "text": "上海に着いた晩、友人のジョーンズと夕食をとった。料理は、乗ってきた船の食事より3割ほど上等だと書いた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "芥川龍之介「上海游記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card51215.html",
+   "basis": "本人の紀行文"
+  },
+  {
+   "year": 1927,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「東京日日新聞」1927年5月の連載",
+   "shop": "船橋屋",
+   "kind": "菓子",
+   "place": "亀戸（現・江東区亀戸三丁目）",
+   "g": [
+    35.7017,
+    139.8203
+   ],
+   "text": "新聞の取材で亀戸天神を歩いた後、縁台に腰を下ろして葛餅を一盆ずつ食べた。中学時代にも遠足の帰りに度々食べた。",
+   "ate": [
+    "葛餅"
+   ],
+   "menu": [
+    {
+     "item": "葛餅 一盆",
+     "price": "10銭",
+     "year": 1927
+    },
+    {
+     "item": "葛餅 一盆（中学時代）",
+     "price": "3銭",
+     "year": 1910
+    }
+   ],
+   "menu_src": {
+    "src": "芥川龍之介「本所両国」。中学時代は1905〜1910年",
+    "url": "https://www.aozora.gr.jp/cards/000879/card55721.html"
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.funabashiya.co.jp/",
+   "photo": [
+    {
+     "file": "shop-funabashiya-e02fb3.jpg",
+     "w": 700,
+     "h": 525,
+     "cap": "現在の船橋屋（2010年撮影）。芥川が訪れた当時の建物かは未確認。",
+     "page": "https://commons.wikimedia.org/wiki/File:Funabashiya6.JPG",
+     "by": "江戸村のとくぞう (Edomura no Tokuzo)",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "src": "芥川龍之介「本所両国」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000879/card55721.html",
+   "basis": "本人の随筆"
+  }
+ ],
+ "萩原朔太郎": [
+  {
+   "year": 1925,
+   "year_to": null,
+   "date": null,
+   "year_basis": "朔太郎が田端に住み、芥川と近所だった1925年4〜11月とした",
+   "shop": "天然自笑軒",
+   "kind": "料亭",
+   "place": "田端（現・北区田端）",
+   "g": [
+    35.7349,
+    139.7616
+   ],
+   "text": "芥川龍之介によく連れられて行き、風流料理を「非営養料理」と呼んで芥川を呆れさせた。後年は時々食べたくなると書いた。",
+   "ate": [
+    "風流料理"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "萩原朔太郎「悲しき決闘」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000067/card59330.html",
+   "basis": "本人の随筆",
+   "title": "天然自笑軒で風流料理を食べる"
+  },
+  {
+   "year": 1927,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「新潮」1928年4月号に載った前年の歳末の日記",
+   "shop": "ミカド",
+   "kind": "洋食",
+   "place": "万世橋駅（現・千代田区神田須田町一丁目）",
+   "g": [
+    35.6962,
+    139.7698
+   ],
+   "text": "福士幸次郎との待ち合わせに早く着き、一人でビールを飲んで待った。2人はその後、高村光太郎を訪ねた。",
+   "ate": [
+    "ビール"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "萩原朔太郎「歳末に近き或る冬の日の日記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000067/card60076.html",
+   "basis": "本人の日記"
+  },
+  {
+   "year": 1932,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「昭和七年」の夏と書かれている",
+   "shop": "菊屋",
+   "kind": "酒場",
+   "place": "軽井沢（現・長野県軽井沢町）",
+   "g": [
+    36.3508,
+    138.6302
+   ],
+   "text": "別荘を借りた夏、夕方5時半に室生犀星と落ち合い、2人でビールを2本空けて別れた。",
+   "ate": [
+    "ビール"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "室生犀星「我が愛する詩人の伝記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "basis": "同席した室生犀星の回想"
+  }
+ ],
+ "室生犀星": [
+  {
+   "year": 1932,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「昭和七年」の夏と書かれている",
+   "shop": "菊屋",
+   "kind": "酒場",
+   "place": "軽井沢（現・長野県軽井沢町）",
+   "g": [
+    36.3508,
+    138.6302
+   ],
+   "text": "夏の夕方5時半に萩原朔太郎と落ち合い、2人でビールを2本空けた。帰宅後はそれぞれの家で晩酌をした。",
+   "ate": [
+    "ビール"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "室生犀星「我が愛する詩人の伝記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "basis": "本人の回想"
+  }
+ ],
+ "北原白秋": [
+  {
+   "year": 1909,
+   "year_to": null,
+   "date": null,
+   "year_basis": "詩を載せた『屋上庭園』第2号が発売禁止になる前年の暮れと書かれている",
+   "shop": "松本楼",
+   "kind": "洋食",
+   "place": "日比谷公園（現・千代田区日比谷公園）",
+   "g": [
+    35.6728,
+    139.7541
+   ],
+   "text": "暮れに開かれた「パンの会」の大会で、自作の詩「おかる勘平」を朗読した。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://matsumotoro.co.jp/",
+   "photo": [
+    {
+     "file": "shop-matsumotoro-285082.jpg",
+     "w": 700,
+     "h": 510,
+     "cap": "現在の松本楼（2020年撮影）。1971年に焼失し、1973年に再建。",
+     "page": "https://commons.wikimedia.org/wiki/File:Hibiya_Matsumotoro.jpg",
+     "by": "Kakidai",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "src": "北原白秋「雪と花火余言」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000106/card55753.html",
+   "basis": "本人の文章",
+   "title": "松本楼で自作の詩を朗読する"
+  },
+  {
+   "year": 1910,
+   "year_to": null,
+   "date": "1910-02-27",
+   "year_basis": "木下杢太郎の日記に、発売禁止の知らせを得た日として記録がある",
+   "shop": "三州屋",
+   "kind": "洋食",
+   "place": "小伝馬町（現・中央区日本橋小伝馬町）",
+   "g": [
+    35.6915,
+    139.7787
+   ],
+   "text": "『屋上庭園』第2号が発売禁止になった晩、2階に「パンの会」の仲間と集まった。永井荷風と蒲原有明も同席した。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "北原白秋「フレップ・トリップ」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000106/card53493.html",
+   "basis": "本人の紀行文と、同席した木下杢太郎の日記"
+  },
+  {
+   "year": 1911,
+   "year_to": null,
+   "date": null,
+   "year_basis": "店を書いた詩「屋根の風見」に「四十四年」（1911年）とある",
+   "shop": "鴻の巣",
+   "kind": "洋食",
+   "place": "小網町（現・中央区日本橋小網町）",
+   "g": [
+    35.6827,
+    139.7807
+   ],
+   "text": "「パンの会」の時期に金粉酒を飲んだ。詩「屋根の風見」には、店の窓とロシアのサモワールが出てくる。",
+   "ate": [
+    "金粉酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "北原白秋「フレップ・トリップ」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000106/card53493.html",
+   "basis": "本人の紀行文"
+  }
+ ],
+ "谷崎潤一郎": [
+  {
+   "year": 1910,
+   "year_to": null,
+   "date": "1910-11-20",
+   "year_basis": "木下杢太郎「パンの会の回想」に日付と出席者の記録がある",
+   "shop": "三州屋",
+   "kind": "洋食",
+   "place": "小伝馬町（現・中央区日本橋小伝馬町）",
+   "g": [
+    35.6915,
+    139.7787
+   ],
+   "text": "「パンの会」の大会に出席し、尊敬する永井荷風に酔って話しかけた。閉会後は小山内薫らと魚河岸の屋台で飲んだ。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "谷崎潤一郎「青春物語」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001383/card59304.html",
+   "basis": "本人の回想と、同席した木下杢太郎の日記"
+  },
+  {
+   "year": 1911,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「明治四十四年の正月」と書かれている",
+   "shop": "紅葉館",
+   "kind": "料亭",
+   "place": "芝公園（現・港区芝公園四丁目付近）",
+   "g": [
+    35.6565,
+    139.7476
+   ],
+   "text": "新聞社が主催した新年会に、中央公論の瀧田樗陰と電車で向かった。美術家、評論家、小説家が広く招かれた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "谷崎潤一郎「青春物語」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001383/card59304.html",
+   "basis": "本人の回想"
+  },
+  {
+   "year": 1912,
+   "year_to": null,
+   "date": null,
+   "year_basis": "京阪を旅した1912年4月頃の出来事",
+   "shop": "菊水",
+   "kind": "料亭",
+   "place": "祇園・花見小路（現・京都市東山区祇園町南側付近）",
+   "g": [
+    35.0023,
+    135.7758
+   ],
+   "text": "京都に着いた晩、長田幹彦らと鳥料理の店で夕食をとった。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "谷崎潤一郎「青春物語」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001383/card59304.html",
+   "basis": "本人の回想"
+  },
+  {
+   "year": 1912,
+   "year_to": null,
+   "date": null,
+   "year_basis": "京阪を旅した1912年春の出来事",
+   "shop": "瓢亭",
+   "kind": "料亭",
+   "place": "南禅寺（現・京都市左京区南禅寺草川町）",
+   "g": [
+    35.012,
+    135.789
+   ],
+   "text": "上田敏に招かれ、長田幹彦と夕食をとった。豆腐や川魚の料理が次々に運ばれ、燗酒を飲んだ。",
+   "ate": [
+    "豆腐の餡かけ",
+    "加茂川のアマゴ",
+    "燗酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://hyotei.co.jp/",
+   "photo": [],
+   "src": "谷崎潤一郎「青春物語」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001383/card59304.html",
+   "basis": "本人の回想と日記"
+  }
+ ],
+ "武者小路実篤": [
+  {
+   "year": 1910,
+   "year_to": null,
+   "date": "1910-11-20",
+   "year_basis": "木下杢太郎の日記の日付",
+   "shop": "三州屋",
+   "kind": "洋食",
+   "place": "小伝馬町（現・中央区日本橋小伝馬町）",
+   "g": [
+    35.6915,
+    139.7787
+   ],
+   "text": "「パンの会」の大会に出席した。柳宗悦、高村光太郎、永井荷風、谷崎潤一郎らも集まった。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "木下杢太郎「パンの会の回想」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000120/card1394.html",
+   "basis": "同席した木下杢太郎の日記"
+  }
+ ],
+ "島崎藤村": [
+  {
+   "year": 1899,
+   "year_to": 1905,
+   "date": null,
+   "year_basis": "小諸に住んだ1899〜1905年の見聞",
+   "shop": "揚羽屋",
+   "kind": "その他",
+   "place": "小諸・鹿島神社の横手（現・長野県小諸市）",
+   "g": [
+    36.3285,
+    138.4212
+   ],
+   "text": "外出のついでに時々寄り、炉端の焚火で暖まった。客がうでだしうどんや熱い豆腐の汁で温まる様子を書き留めた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "島崎藤村「千曲川のスケッチ」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000158/card1503.html",
+   "basis": "本人の写生文",
+   "title": "揚羽屋に通う"
+  },
+  {
+   "year": 1905,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1905年4月の上京後に加わったと書かれている",
+   "shop": "龍土軒",
+   "kind": "洋食",
+   "place": "麻布・新龍土町（現・港区六本木七丁目）",
+   "g": [
+    35.6642,
+    139.7277
+   ],
+   "text": "『破戒』の原稿を抱えて小諸から上京した後、文学者の会合「龍土会」に加わり、フランス料理の店に集まった。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想"
+  },
+  {
+   "year": 1909,
+   "year_to": null,
+   "date": "1909-11-27",
+   "year_basis": "木下杢太郎の日記の日付",
+   "shop": "東洋軒",
+   "kind": "洋食",
+   "place": "東京",
+   "g": null,
+   "text": "有楽座で自由劇場の公演が終わった後、岩野泡鳴、蒲原有明、「パンの会」の仲間ら約25人でシャンパンを開けた。",
+   "ate": [
+    "シャンパン"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "木下杢太郎「パンの会の回想」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000120/card1394.html",
+   "basis": "同席した木下杢太郎の日記"
+  }
+ ],
+ "国木田独歩": [
+  {
+   "year": 1904,
+   "year_to": null,
+   "date": null,
+   "year_basis": "会合を龍土軒で開き始めた時期で、1904年11月22日の献立表が記録されている",
+   "shop": "龍土軒",
+   "kind": "洋食",
+   "place": "麻布・新龍土町（現・港区六本木七丁目）",
+   "g": [
+    35.6642,
+    139.7277
+   ],
+   "text": "青山への墓参の帰りに、必ず家族を連れて立ち寄った。文学者の会合もここで開くようになった。",
+   "ate": [],
+   "menu": [
+    {
+     "item": "尾崎紅葉の墓（牛骨の髄、焼きパン、竹べら）",
+     "price": "",
+     "year": 1904
+    }
+   ],
+   "menu_src": {
+    "src": "蒲原有明「龍土会の記」。1904年11月22日の晩餐の献立表",
+    "url": "https://www.aozora.gr.jp/cards/001055/card45663.html"
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想"
+  },
+  {
+   "year": 1907,
+   "year_to": null,
+   "date": null,
+   "year_basis": "独歩が死去した1908年の前年の初冬ではないかと書かれている",
+   "shop": "東京亭",
+   "kind": "洋食",
+   "place": "赤坂（現・港区赤坂）",
+   "g": [
+    35.6686,
+    139.7423
+   ],
+   "text": "病気の熱が続くなか、人力車で「龍土会」の例会に来て、岩野泡鳴が持参したアブサンを水で割らずに飲んだ。最後の出席である。",
+   "ate": [
+    "アブサン"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想"
+  }
+ ],
+ "田山花袋": [
+  {
+   "year": 1902,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「明治三十五年一月中旬」と書かれている",
+   "shop": "快楽亭",
+   "kind": "洋食",
+   "place": "麹町・英国公使館の裏通り（現・千代田区一番町付近）",
+   "g": [
+    35.6874,
+    139.7415
+   ],
+   "text": "柳田国男の家で開いていた文学者の会合を、初めて店に移して開いた。後の「龍土会」である。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想",
+   "title": "快楽亭で文学者の会合を開く"
+  },
+  {
+   "year": 1904,
+   "year_to": null,
+   "date": null,
+   "year_basis": "会合を龍土軒で開き始めた時期で、1904年11月22日の献立表が記録されている",
+   "shop": "龍土軒",
+   "kind": "洋食",
+   "place": "麻布・新龍土町（現・港区六本木七丁目）",
+   "g": [
+    35.6642,
+    139.7277
+   ],
+   "text": "国木田独歩、柳田国男らとの会合に出席し、話の上手な会員として会を盛り上げた。",
+   "ate": [],
+   "menu": [
+    {
+     "item": "尾崎紅葉の墓（牛骨の髄、焼きパン、竹べら）",
+     "price": "",
+     "year": 1904
+    }
+   ],
+   "menu_src": {
+    "src": "蒲原有明「龍土会の記」。1904年11月22日の晩餐の献立表",
+    "url": "https://www.aozora.gr.jp/cards/001055/card45663.html"
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想と、小山内薫「芝、麻布」"
+  },
+  {
+   "year": 1906,
+   "year_to": null,
+   "date": "1906-10-07",
+   "year_basis": "「明治三十九年十月七日」と書かれている",
+   "shop": "田中屋",
+   "kind": "料亭",
+   "place": "利根川沿いの川股（現・群馬県明和町川俣付近）",
+   "g": null,
+   "text": "幹事として「龍土会」を開き、一晩中騒いで一泊した。利根川の堤に接した別宅で、花袋が滞在して小説を書いた家である。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想",
+   "title": "田中屋で龍土会を開く"
+  }
+ ],
+ "正宗白鳥": [
+  {
+   "year": 1905,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1904年11月の晩餐より後、藤村が上京した1905年頃の加入として書かれている",
+   "shop": "龍土軒",
+   "kind": "洋食",
+   "place": "麻布・新龍土町（現・港区六本木七丁目）",
+   "g": [
+    35.6642,
+    139.7277
+   ],
+   "text": "文学者の会合「龍土会」に加わった。水野葉舟、戸川秋骨らも同じ時期に加わった。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "蒲原有明「龍土会の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+   "basis": "同席した蒲原有明の回想"
+  }
+ ],
+ "尾崎紅葉": [
+  {
+   "year": 1889,
+   "year_to": null,
+   "date": null,
+   "year_basis": "『妹背貝』（1889年8月刊）を書き終えた直後の夏の出来事",
+   "shop": "上野精養軒",
+   "kind": "洋食",
+   "place": "上野公園（現・台東区上野公園）",
+   "g": [
+    35.7147,
+    139.7717
+   ],
+   "text": "巌谷小波が『妹背貝』の原稿料を受け取ったと聞いて昼食をおごらせ、内田魯庵と3人で人力車に乗って出かけた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.seiyoken.co.jp/",
+   "photo": [
+    {
+     "file": "shop-ueno-seiyoken-2b33cc.jpg",
+     "w": 700,
+     "h": 394,
+     "cap": "現在の上野精養軒（2012年撮影）。建て替え後の建物。",
+     "page": "https://commons.wikimedia.org/wiki/File:UenoSeiyoken20120408.jpg",
+     "by": "三人日",
+     "lic": "CC BY-SA 3.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ],
+   "src": "内田魯庵「硯友社の勃興と道程」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000165/card49567.html",
+   "basis": "同席した内田魯庵の回想"
+  }
+ ],
+ "夏目漱石": [
+  {
+   "year": 1891,
+   "year_to": null,
+   "date": null,
+   "year_basis": "子規が大宮の万松楼に滞在した1891年秋（Wikipedia「大宮公園」）",
+   "shop": "万松楼",
+   "kind": "料亭",
+   "place": "大宮公園（現・さいたま市大宮区）",
+   "g": [
+    35.9188,
+    139.6318
+   ],
+   "text": "正岡子規に手紙で呼び出されて訪ね、うずらなどの焼き物を食べた。原文は店名を「万松庵」と書いている。",
+   "ate": [
+    "うずらなどの焼き物"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "夏目漱石「正岡子規」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card1751.html",
+   "basis": "本人の回想",
+   "title": "万松楼でうずらの焼き物を食べる"
+  },
+  {
+   "year": 1897,
+   "year_to": null,
+   "date": null,
+   "year_basis": "漱石が熊本に赴任していた間に上京したのは1897年7〜9月",
+   "shop": "神田川",
+   "kind": "うなぎ",
+   "place": "外神田と推定（現・千代田区外神田二丁目）",
+   "g": [
+    35.7007,
+    139.7686
+   ],
+   "text": "熊本から上京した折に、正岡子規、五百木飄亭と3人で行った。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "夏目漱石「正岡子規」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card1751.html",
+   "basis": "漱石の回想。原文は「神田川」とだけ書くため、外神田のうなぎ店と判断した。"
+  },
+  {
+   "year": 1907,
+   "year_to": null,
+   "date": "1907-04-10",
+   "year_basis": "店の公式サイトにある漱石の日記の日付",
+   "shop": "平八茶屋",
+   "kind": "料亭",
+   "place": "山端（現・京都市左京区山端川岸町）",
+   "g": [
+    35.0534,
+    135.7907
+   ],
+   "text": "春雨の日に高浜虚子に誘われ、昼食に川魚を食べた。2か月後に連載を始めた『虞美人草』に店の名を出した。",
+   "ate": [
+    "川魚"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.heihachi.co.jp/",
+   "photo": [],
+   "src": "高浜虚子「漱石氏と私」（青空文庫）、平八茶屋公式サイト",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "basis": "同席した高浜虚子の回想と、店の公式サイト"
+  },
+  {
+   "year": 1909,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1909年9月の満洲旅行",
+   "shop": "大連ヤマトホテルの食堂",
+   "kind": "洋食",
+   "place": "大連（現・中国遼寧省大連市）",
+   "g": [
+    38.92,
+    121.64
+   ],
+   "text": "満洲旅行の宿の食堂で食事をした。知らない西洋人と同じ卓に着き、犬を連れて入ってきた客にも出会った。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [
+    {
+     "file": "shop-yamato-hotel-03614b.jpg",
+     "w": 700,
+     "h": 450,
+     "cap": "「大連大和ホテル」の絵葉書（1907年とされる）。漱石は1909年5月に移転した後のホテルに泊まった。写真が移転前か移転後かは未確認。",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Yamato_Hotel,_Dairen_(NYPL_Hades-2359331-4043687).jpg",
+     "by": "ニューヨーク公共図書館（画像化）",
+     "lic": "パブリックドメイン",
+     "licurl": ""
+    }
+   ],
+   "src": "夏目漱石「満韓ところどころ」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card781.html",
+   "basis": "本人の紀行文",
+   "title": "大連ヤマトホテルの食堂で食事をする"
+  }
+ ],
+ "正岡子規": [
+  {
+   "year": 1891,
+   "year_to": null,
+   "date": null,
+   "year_basis": "子規が大宮の万松楼に滞在した1891年秋（Wikipedia「大宮公園」）",
+   "shop": "万松楼",
+   "kind": "料亭",
+   "place": "大宮公園（現・さいたま市大宮区）",
+   "g": [
+    35.9188,
+    139.6318
+   ],
+   "text": "奥座敷に滞在し、夏目漱石を手紙で呼び寄せて、うずらなどの焼き物をごちそうした。",
+   "ate": [
+    "うずらなどの焼き物"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "夏目漱石「正岡子規」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card1751.html",
+   "basis": "同席した夏目漱石の回想",
+   "title": "万松楼で夏目漱石にごちそうする"
+  },
+  {
+   "year": 1895,
+   "year_to": null,
+   "date": null,
+   "year_basis": "須磨保養院にいた1895年7〜8月の出来事",
+   "shop": "敦盛蕎麦",
+   "kind": "そば",
+   "place": "須磨寺（現・神戸市須磨区須磨寺町）",
+   "g": [
+    34.6489,
+    135.1114
+   ],
+   "text": "須磨保養院で療養中に、高浜虚子と須磨寺へ出かけて食べた。食べる量は虚子を大きく上回った。",
+   "ate": [
+    "敦盛蕎麦"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "高浜虚子「子規居士と余」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "basis": "同席した高浜虚子の回想",
+   "title": "須磨寺で敦盛蕎麦を食べる"
+  },
+  {
+   "year": 1897,
+   "year_to": null,
+   "date": null,
+   "year_basis": "漱石が熊本に赴任していた間に上京したのは1897年7〜9月",
+   "shop": "神田川",
+   "kind": "うなぎ",
+   "place": "外神田と推定（現・千代田区外神田二丁目）",
+   "g": [
+    35.7007,
+    139.7686
+   ],
+   "text": "熊本から上京した夏目漱石、五百木飄亭と3人で行った。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "夏目漱石「正岡子規」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000148/card1751.html",
+   "basis": "漱石の回想。原文は「神田川」とだけ書くため、外神田のうなぎ店と判断した。"
+  }
+ ],
+ "森鷗外": [
+  {
+   "year": 1885,
+   "year_to": null,
+   "date": "1885-12-27",
+   "year_basis": "日記の日付",
+   "shop": "アウエルバッハス・ケラー",
+   "kind": "酒場",
+   "place": "ライプツィヒ（現・ドイツ）",
+   "g": [
+    51.3397,
+    12.3755
+   ],
+   "text": "ゲーテ『ファウスト』の舞台になった酒場で、井上哲次郎と漢詩への翻訳を語り合った。井上に勧められ、訳すことを引き受けた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.auerbachs-keller-leipzig.de/",
+   "photo": [
+    {
+     "file": "shop-auerbachs-keller-a64f21.jpg",
+     "w": 700,
+     "h": 493,
+     "cap": "1900年頃の店内。鷗外が訪れた15年ほど後の撮影。",
+     "page": "https://commons.wikimedia.org/wiki/File:Auerbachs_Keller_1900.jpg",
+     "by": "",
+     "lic": "パブリックドメイン",
+     "licurl": ""
+    },
+    {
+     "file": "shop-auerbachs-keller-18f7d5.jpg",
+     "w": 700,
+     "h": 456,
+     "cap": "店の絵葉書（1904年）。学生時代のゲーテと店を描いた図。",
+     "page": "https://commons.wikimedia.org/wiki/File:Leipzig,_Sachsen_-_Auerbachs_Keller_(Zeno_Ansichtskarten).jpg",
+     "by": "Bruno Brüger & Ottillie, Leipzig",
+     "lic": "パブリックドメイン",
+     "licurl": ""
+    }
+   ],
+   "src": "フンボルト大学「Ogai Portal」（『独逸日記』の英訳を掲載）",
+   "url": "https://www.ogai.hu-berlin.de/studies-in-germany",
+   "basis": "本人の日記"
+  },
+  {
+   "year": 1906,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1907年頃に始まった観潮楼歌会の「前年の夏」と書かれている",
+   "shop": "常磐",
+   "kind": "料亭",
+   "place": "浜町（現・中央区日本橋浜町）",
+   "g": [
+    35.6904,
+    139.7874
+   ],
+   "text": "賀古鶴所と歌人たちを招き、時代に合う歌学を研究する会を相談した。店の名から「常磐会」と名付けた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "小金井喜美子「鴎外の思い出」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001247/card46831.html",
+   "basis": "妹の小金井喜美子の回想",
+   "title": "常磐で歌学の研究会を相談する"
+  }
+ ],
+ "太宰治": [
+  {
+   "year": 1934,
+   "year_to": null,
+   "date": null,
+   "year_basis": "井伏鱒二「青ヶ島大概記」（1934年発表）を清書した頃の回想",
+   "shop": "ピノチオ",
+   "kind": "その他",
+   "place": "阿佐ヶ谷（現・杉並区阿佐谷南付近）",
+   "g": [
+    35.7011,
+    139.6398
+   ],
+   "text": "支那料理店で酔い、谷崎潤一郎にはなれても井伏鱒二にはなれないと友人に語った。",
+   "ate": [
+    "酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "太宰治「『井伏鱒二選集』後記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000035/card42359.html",
+   "basis": "本人の文章"
+  },
+  {
+   "year": 1938,
+   "year_to": null,
+   "date": "1938-09-13",
+   "year_basis": "随筆に9月13日から滞在とあり、公式サイトに昭和13年とある",
+   "shop": "天下茶屋",
+   "kind": "その他",
+   "place": "御坂峠（現・山梨県富士河口湖町）",
+   "g": [
+    35.4972,
+    138.755
+   ],
+   "text": "9月13日から約3か月、2階の部屋を借りて小説を書いた。滞在を「富嶽百景」に描いた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://tenkachaya.jp/",
+   "photo": [],
+   "src": "太宰治「富士に就いて」（青空文庫）、天下茶屋公式サイト",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1594.html",
+   "basis": "本人の随筆と、店の公式サイト",
+   "title": "天下茶屋の2階で小説を書く"
+  },
+  {
+   "year": 1946,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「改造」1946年12月号に載った、執筆当日の出来事",
+   "shop": "ルパン",
+   "kind": "酒場",
+   "place": "銀座（現・中央区銀座五丁目）",
+   "g": [
+    35.671,
+    139.7633
+   ],
+   "text": "坂口安吾、織田作之助と小説の話をしながらビールを飲んだ。安吾はウイスキー、徹夜を控えた織田はコーヒーを飲んだ。",
+   "ate": [
+    "ビール"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "http://www.lupin.co.jp/",
+   "photo": [
+    {
+     "file": "shop-lupin-0cc1b3.jpg",
+     "w": 700,
+     "h": 467,
+     "cap": "現在のルパンのゴールデン・フィズ（2025年撮影）。太宰らが飲んだ品ではない。",
+     "page": "https://commons.wikimedia.org/wiki/File:Bar_Lupin%27s_Golden_Fizz.jpg",
+     "by": "Araisyohei",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "src": "織田作之助「可能性の文学」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
+   "basis": "同席した織田作之助の文章"
+  },
+  {
+   "year": 1947,
+   "year_to": 1948,
+   "date": null,
+   "year_basis": "国分寺市商工会の記述に昭和22〜23年とある",
+   "shop": "若松屋",
+   "kind": "うなぎ",
+   "place": "三鷹駅前（現・三鷹市下連雀）",
+   "g": [
+    35.6991,
+    139.5625
+   ],
+   "text": "午後3時まで仕事をした後に毎日立ち寄り、酒を飲んだ。編集者との連絡場所にも使った。",
+   "ate": [
+    "酒"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [
+    {
+     "item": "大串重",
+     "price": "4540円",
+     "year": 2025
+    }
+   ],
+   "still_open": true,
+   "site": "",
+   "photo": [],
+   "src": "さんたつ by 散歩の達人（国分寺市商工会の記述と太宰の書簡を引用）",
+   "url": "https://san-tatsu.jp/articles/452657/",
+   "basis": "店の女将への取材記事と、国分寺市商工会の記述",
+   "title": "若松屋に通う"
+  }
+ ],
+ "坂口安吾": [
+  {
+   "year": 1942,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「文学界」1942年11・12月号に、同年の春の出来事として書かれている",
+   "shop": "染太郎",
+   "kind": "その他",
+   "place": "浅草（現・台東区西浅草二丁目）",
+   "g": [
+    35.712,
+    139.7907
+   ],
+   "text": "『現代文学』の同人と集まった。お好み焼屋だが、酒を飲む客にはオムレツ、ビフテキ、魚、野菜も焼くと書いた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "坂口安吾「青春論」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001095/card42624.html",
+   "basis": "本人の随筆"
+  },
+  {
+   "year": 1946,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「改造」1946年12月号に載った、執筆当日の出来事",
+   "shop": "ルパン",
+   "kind": "酒場",
+   "place": "銀座（現・中央区銀座五丁目）",
+   "g": [
+    35.671,
+    139.7633
+   ],
+   "text": "太宰治、織田作之助と小説の話をしながらウイスキーを飲んだ。",
+   "ate": [
+    "ウイスキー"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "http://www.lupin.co.jp/",
+   "photo": [
+    {
+     "file": "shop-lupin-0cc1b3.jpg",
+     "w": 700,
+     "h": 467,
+     "cap": "現在のルパンのゴールデン・フィズ（2025年撮影）。太宰らが飲んだ品ではない。",
+     "page": "https://commons.wikimedia.org/wiki/File:Bar_Lupin%27s_Golden_Fizz.jpg",
+     "by": "Araisyohei",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "src": "織田作之助「可能性の文学」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
+   "basis": "同席した織田作之助の文章"
+  }
+ ],
+ "井伏鱒二": [
+  {
+   "year": 1938,
+   "year_to": null,
+   "date": null,
+   "year_basis": "公式サイトに昭和13年9月とある",
+   "shop": "天下茶屋",
+   "kind": "その他",
+   "place": "御坂峠（現・山梨県富士河口湖町）",
+   "g": [
+    35.4972,
+    138.755
+   ],
+   "text": "太宰治を連れて訪れ、太宰が滞在するきっかけを作った。店の先代とのやりとりを「大空の鷲」に書いた。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://tenkachaya.jp/",
+   "photo": [],
+   "src": "天下茶屋公式サイト",
+   "url": "https://tenkachaya.jp/history.html",
+   "basis": "店の公式サイト",
+   "title": "太宰治を天下茶屋へ連れて行く"
+  }
+ ],
+ "三島由紀夫": [
+  {
+   "year": 1970,
+   "year_to": null,
+   "date": "1970-11-24",
+   "year_basis": "店主の証言の日付",
+   "shop": "末げん",
+   "kind": "料亭",
+   "place": "新橋（現・港区新橋二丁目）",
+   "g": [
+    35.6664,
+    139.7561
+   ],
+   "text": "楯の会の4人と、鶏がらのスープで煮る鳥鍋「ソップ炊き」を食べた。幼い頃から両親と訪れていた店である。",
+   "ate": [
+    "鳥鍋（ソップ炊き）"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "",
+   "photo": [],
+   "src": "さんたつ by 散歩の達人（店主・丸哲夫の証言）",
+   "url": "https://san-tatsu.jp/articles/199742/",
+   "basis": "当日に厨房にいた店主への取材記事"
+  }
+ ],
+ "川端康成": [
+  {
+   "year": 1921,
+   "year_to": null,
+   "date": null,
+   "year_basis": "菊池寛の家で横光利一に紹介された年（川端康成記念会の略年表）",
+   "shop": "江知勝",
+   "kind": "その他",
+   "place": "本郷・湯島（現・文京区湯島二丁目）",
+   "g": [
+    35.7052,
+    139.7659
+   ],
+   "text": "横光利一と知り合った頃に、牛鍋をごちそうになった。",
+   "ate": [
+    "牛鍋"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": false,
+   "site": "",
+   "photo": [],
+   "src": "和樂web（川端の文章を引用）",
+   "url": "https://intojapanwaraku.com/rock/travel-rock/1030/",
+   "basis": "本人の文章の引用"
+  },
+  {
+   "year": 1946,
+   "year_to": 1972,
+   "date": null,
+   "year_basis": "店に近い長谷に住んだ1946〜1972年",
+   "shop": "つるや",
+   "kind": "うなぎ",
+   "place": "鎌倉・由比ガ浜（現・鎌倉市由比ガ浜三丁目）",
+   "g": [
+    35.3133,
+    139.5425
+   ],
+   "text": "自宅に近く、うなぎが焼ける間に隣の茶道具店で骨董を見て待った。晩年は出前を注文した。",
+   "ate": [
+    "うなぎ"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "和樂web（3代目店主・河合吉英への取材）",
+   "url": "https://intojapanwaraku.com/rock/travel-rock/1030/",
+   "basis": "店主への取材記事",
+   "title": "つるやに通う"
+  },
+  {
+   "year": 1964,
+   "year_to": 1972,
+   "date": null,
+   "year_basis": "店が鎌倉に開いた昭和39年から、川端が死去した1972年まで",
+   "shop": "一茶庵",
+   "kind": "そば",
+   "place": "鎌倉（現・鎌倉市雪ノ下一丁目付近）",
+   "g": [
+    35.3226,
+    139.5545
+   ],
+   "text": "夏は三色そば、冬は鴨南蛮を注文した。店主の丸山幸男には、来店のたびに励ましの言葉をかけた。",
+   "ate": [
+    "三色そば",
+    "鴨南蛮"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "MEN'S Precious（店主・丸山幸男の証言）",
+   "url": "https://precious.jp/articles/-/7327",
+   "basis": "店主への取材記事",
+   "title": "一茶庵に通う"
+  }
+ ],
+ "小林秀雄": [
+  {
+   "year": 1928,
+   "year_to": 1929,
+   "date": null,
+   "year_basis": "奈良に住んだ1928〜1929年春",
+   "shop": "江戸三",
+   "kind": "料亭",
+   "place": "奈良公園（現・奈良市高畑町）",
+   "g": [
+    34.6754,
+    135.8473
+   ],
+   "text": "敷地の離れに住み、志賀直哉の家に出入りした。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://www.edosan.jp/",
+   "photo": [
+    {
+     "file": "shop-edosan-86d41b.jpg",
+     "w": 700,
+     "h": 467,
+     "cap": "現在の江戸三の入口（2018年撮影）。当時の建物かは未確認。",
+     "page": "https://commons.wikimedia.org/wiki/File:Edosan_-_Nara_Park_-_Nara,_Japan_-_DSC07426.jpg",
+     "by": "Daderot",
+     "lic": "CC0",
+     "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "file": "shop-edosan-551870.jpg",
+     "w": 700,
+     "h": 426,
+     "cap": "現在の江戸三の敷地に立つ建物（2018年撮影）。当時の建物かは未確認。",
+     "page": "https://commons.wikimedia.org/wiki/File:Edosan_-_Nara_Park_-_Nara,_Japan_-_DSC07420.jpg",
+     "by": "Daderot",
+     "lic": "CC0",
+     "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "src": "CREA WEB（文藝春秋）、西村孝次『わが従兄・小林秀雄』",
+   "url": "https://crea.bunshun.jp/articles/-/59763",
+   "basis": "いとこの西村孝次の回想と、店の社長への取材記事",
+   "title": "江戸三の離れに住む"
+  },
+  {
+   "year": 1977,
+   "year_to": null,
+   "date": null,
+   "year_basis": "贈った『本居宣長』の刊行年",
+   "shop": "つるや",
+   "kind": "うなぎ",
+   "place": "鎌倉・由比ガ浜（現・鎌倉市由比ガ浜三丁目）",
+   "g": [
+    35.3133,
+    139.5425
+   ],
+   "text": "ゴルフの帰りに、仲間と2階でうなぎを食べた。署名を入れた著書『本居宣長』を店に贈った。",
+   "ate": [
+    "うなぎ"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "和樂web（3代目店主・河合吉英への取材）",
+   "url": "https://intojapanwaraku.com/rock/travel-rock/1030/",
+   "basis": "店主への取材記事"
+  }
+ ],
+ "吉川英治": [
+  {
+   "year": 1909,
+   "year_to": 1910,
+   "date": null,
+   "year_basis": "18歳で横浜ドックに入り、約1年半勤めた時期",
+   "shop": "遠州屋",
+   "kind": "その他",
+   "place": "横浜ドックの前（現・横浜市西区みなとみらい付近）",
+   "g": [
+    35.4552,
+    139.6318
+   ],
+   "text": "横浜ドックの船具工だった頃、何度か自分への褒美として昼の弁当を食べた。煮魚、ちくわ、焼き豆腐が入っていた。",
+   "ate": [
+    "弁当"
+   ],
+   "menu": [
+    {
+     "item": "昼の弁当",
+     "price": "7銭",
+     "year": 1909
+    }
+   ],
+   "menu_src": {
+    "src": "吉川英治「折々の記」。本人の記憶による値段",
+    "url": "https://www.aozora.gr.jp/cards/001562/card55252.html"
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "吉川英治「折々の記」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001562/card55252.html",
+   "basis": "本人の回想",
+   "title": "遠州屋で昼の弁当を食べる"
+  },
+  {
+   "year": 1950,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1951年2月11日付の掲載回に、12月中旬に出発したと書かれている",
+   "shop": "和田金",
+   "kind": "その他",
+   "place": "松阪（現・三重県松阪市中町）",
+   "g": [
+    34.5774,
+    136.5318
+   ],
+   "text": "『新・平家物語』の史跡をめぐる取材旅行の初日に松阪へ泊まり、こんろを囲んで松阪牛の牛鍋を食べた。",
+   "ate": [
+    "牛鍋"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://e-wadakin.co.jp/",
+   "photo": [
+    {
+     "file": "shop-wadakin-3a905e.jpg",
+     "w": 700,
+     "h": 525,
+     "cap": "現在の和田金（2018年撮影）。建て替え後の建物。",
+     "page": "https://commons.wikimedia.org/wiki/File:Wadakin.jpg",
+     "by": "Suikotei",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "src": "吉川英治「随筆 新平家」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001562/card52436.html",
+   "basis": "本人の紀行文"
+  }
+ ],
+ "佐藤春夫": [
+  {
+   "year": 1934,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1959年の文章に「二十数年前」とあり、同席した神代種亮が死去した1935年より前とした",
+   "shop": "村の茶屋",
+   "kind": "喫茶",
+   "place": "東京",
+   "g": null,
+   "text": "神代種亮に誘われ、カフェー「村の小屋」「村の茶屋」で、夕方から閉店まで永井荷風を囲んで話した。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "佐藤春夫「荷風先生と情人の写真」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001763/card59395.html",
+   "basis": "本人の回想"
+  }
+ ]
+}

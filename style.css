@@ -111,3 +111,6 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .wards .sm text{font-size:19px}.wards .sm .n{font-size:16px}
 .find label{display:inline-flex;gap:8px;align-items:center;font-size:14px}.find select{font:inherit;font-size:16px;padding:7px 8px;border:1px solid #8b95a0;border-radius:4px;background:#fff;color:var(--ink)}.sv:empty{display:none}.nm .sv{color:var(--mark);font-weight:700;font-size:13px}
 .find{flex-wrap:wrap}.find label{white-space:nowrap}.find>span:empty{display:none}
+.k店 .nd{border-color:var(--mark);border-width:2px}.k店 .nd .ic{stroke:var(--mark)}.it .ph{margin:10px 0 6px;max-width:300px}.it .ph img{max-height:260px}
+.it .plot{border:1.5px solid #8b95a0;border-radius:6px;padding:8px 14px;margin:6px 0;font-size:15px;line-height:1.7}.plot svg{width:18px;height:18px;margin-right:6px;vertical-align:-3px;fill:none;stroke:var(--mark);stroke-width:1.8;stroke-linejoin:round}
+.k小>div>p.plot:first-of-type{display:block;font-size:14px;color:inherit}
