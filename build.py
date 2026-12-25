@@ -237,11 +237,15 @@ def era(n, y, has):
     o = ''
     for k, lab, q in (('街', '住んでいた土地', [x for x in CTX.get('place', []) if ymd(x['date'])[0] == y and lived(x)]), ('国', '日本', [x for x in CTX.get('japan', []) if ymd(x['date'])[0] == y and (x.get('rank') == 1 or has)])):
         if not q: continue
-        li = ''
+        li = []
         for x in sorted(q, key=lambda x: ymd(x['date'])):
             v = ymd(x['date']); d = (f'{v[1]}月' if v[1] else '') + (f'{v[2]}日' if v[2] else '')
-            li += f'<li><time>{d or "この年"}</time><p><b>{e(x["title"])}</b>{e(x["text"])}<a href="{e(x["url"])}" target="_blank" rel="noopener" title="{e(x["src"])}">出典</a></p></li>'
-        o += f'<div class="eg"><p>{ico(k)}{lab}の出来事</p><ul>{li}</ul></div>'
+            li.append((x.get('rank') == 1, f'<li><time>{d or "この年"}</time><p><b>{e(x["title"])}</b>{e(x["text"])}<a href="{e(x["url"])}" target="_blank" rel="noopener" title="{e(x["src"])}">出典</a></p></li>'))
+        # 件数が多い年は畳む。開戦・終戦などの重要な出来事（rank 1）は畳まない。重要度がない土地の出来事は先頭の 5 件を残す
+        keep = [m or (k == '街' and j < 5) for j, (m, _) in enumerate(li)] if len(li) > 6 else [True] * len(li)
+        rest = [h for f, (_, h) in zip(keep, li) if not f]
+        more = f'<details><summary>ほかの出来事 {len(rest)} 件</summary><ul>{"".join(rest)}</ul></details>' if rest else ''
+        o += f'<div class="eg"><p>{ico(k)}{lab}の出来事</p><ul>{"".join(h for f, (_, h) in zip(keep, li) if f)}</ul>{more}</div>'
     return f'<aside class="era-box">{o}</aside>' if o else ''
 def figure(p):
     lic = f'<a href="{e(p["licurl"])}" target="_blank" rel="noopener">{e(p["lic"])}</a>' if p['licurl'] else e(p['lic'])
@@ -367,6 +371,7 @@ def test():
     k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
     assert years([{'start': 1890.5, 'end': 1891.2}, {'start': 1892, 'end': None}, {'start': 1900, 'end': 1901}]) == '1890〜1892年、1900〜1901年'
     q = ' '.join(w for _, w in GROUPS).split(); assert sorted(q) == sorted(NAMES), set(NAMES) ^ set(q)
+    h = era('太宰治', 1945, True); assert '玉音放送' in h.split('<details>')[0]
     print('合格', {n: len(events(n)) for n in NAMES})
 if __name__ == '__main__':
     if sys.argv[1:] == ['test']: test()
