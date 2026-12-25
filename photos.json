@@ -2211,5 +2211,84 @@
    "lic": "CC BY-SA 3.0",
    "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
+ ],
+ "鈴木三重吉": [
+  {
+   "file": "miekichi-hototogisu-1906.jpg",
+   "cap": "「千鳥」を載せた『ホトトギス』1906年5月号の表紙",
+   "year": 1906,
+   "w": 583,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Mei_1906_Hototogisu_(titel_op_object),_RP-P-2005-587-5.jpg",
+   "by": "Rijksmuseum",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "miekichi-chiyogami-1907.jpg",
+   "cap": "最初の作品集『千代紙』（1907年）の表紙",
+   "year": 1907,
+   "w": 285,
+   "h": 487,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL887259_%E5%8D%83%E4%BB%A3%E7%B4%99.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miekichi-inuiwa.jpg",
+   "cap": "1907年の夏に滞在した銚子・犬若の犬岩（2025年撮影）",
+   "year": 1907,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%8A%AC%E5%B2%A9%EF%BC%88%E5%8D%83%E8%91%89%E7%9C%8C%E9%8A%9A%E5%AD%90%E5%B8%82%E3%83%BB%E7%8A%AC%E8%8B%A5%E6%BC%81%E6%B8%AF%EF%BC%8920250222-IMG_3120.jpg",
+   "by": "くろふね",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "file": "miekichi-soseki-sanbo-1914.jpg",
+   "cap": "木曜会が開かれた漱石山房の書斎。写っているのは夏目漱石（1914年12月撮影）",
+   "year": 1914,
+   "w": 840,
+   "h": 623,
+   "page": "https://commons.wikimedia.org/wiki/File:Natsume_Soseki_at_Soseki_Sanbo_in_1914.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miekichi-letter-1915.jpg",
+   "cap": "島田青峰に宛てた三重吉の自筆書簡（1915年、早稲田大学図書館蔵）",
+   "year": 1915,
+   "w": 815,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko14_c0092_%E9%88%B4%E6%9C%A8%E4%B8%89%E9%87%8D%E5%90%89%E6%9B%B8%E7%B0%A1.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miekichi-akaitori-1918.jpg",
+   "cap": "三重吉が創刊した『赤い鳥』創刊号（1918年7月）の表紙。清水良雄画",
+   "year": 1918,
+   "w": 415,
+   "h": 646,
+   "page": "https://commons.wikimedia.org/wiki/File:Akai-Tori_first_issue.jpg",
+   "by": "清水良雄（画）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miekichi-akaitori-1924.jpg",
+   "cap": "『赤い鳥』13巻1号（1924年7月）の表紙。清水良雄画",
+   "year": 1924,
+   "w": 577,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Cover_of_Akai_Tori_magazine,_Vol._13,_No._1.jpg",
+   "by": "清水良雄（画）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  }
  ]
 }
