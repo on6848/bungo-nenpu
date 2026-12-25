@@ -2077,5 +2077,100 @@
    "h": 560,
    "crop_note": "上半身を切り抜いた。"
   }
+ ],
+ "里見弴": [
+  {
+   "file": "ton-age-1912.jpg",
+   "year": 1912,
+   "age": 23,
+   "cap": "1912年1月、『白樺』同人の記念写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "集合写真から、本人を切り抜いた。"
+  },
+  {
+   "file": "ton-age-1938.jpg",
+   "year": 1938,
+   "age": 49,
+   "cap": "1938年、泉鏡花との写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Mr.Izumi_Ky%C5%8Dka_and_Satomi-san_-_1938_-_Kimura_Ihei.png",
+   "by": "木村伊兵衛",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "集合写真から、本人を切り抜いた。"
+  },
+  {
+   "file": "ton-age-1941.jpg",
+   "year": 1941,
+   "age": 53,
+   "cap": "1941年10月、小村雪岱遺作展の記念写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Commemorative_photo_of_the_Komura_Settai_Posthumous_Works_Exhibition.jpg",
+   "by": "作者不詳（『さしゑ』3号、1956年2月に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "集合写真から、本人を切り抜いた。"
+  },
+  {
+   "file": "ton-age-1948.jpg",
+   "year": 1948,
+   "age": 60,
+   "cap": "1948年、高木静園の撮影",
+   "page": "https://commons.wikimedia.org/wiki/File:Satomi_Ton_01.jpg",
+   "by": "高木静園",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。"
+  },
+  {
+   "file": "ton-age-1952.jpg",
+   "year": 1952,
+   "age": 64,
+   "cap": "1952年10月の写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Ton_Satomi_01.jpg",
+   "by": "作者不詳（角川書店『昭和文学全集』33巻、1954年に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。"
+  },
+  {
+   "file": "ton-age-1953.jpg",
+   "year": 1953,
+   "age": 65,
+   "cap": "1953年、田村茂の撮影",
+   "page": "https://commons.wikimedia.org/wiki/File:Satomi_Ton_photographed_by_Shigeru_Tamura.jpg",
+   "by": "田村茂",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。"
+  }
+ ],
+ "檀一雄": [
+  {
+   "file": "dan-age-1955.jpg",
+   "year": 1955,
+   "age": 43,
+   "cap": "1955年10月、『アサヒグラフ』に掲載",
+   "page": "https://commons.wikimedia.org/wiki/File:Dan_Kazuo.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。"
+  }
  ]
 }
