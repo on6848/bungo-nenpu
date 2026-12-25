@@ -2336,5 +2336,33 @@
    "h": 255,
    "crop_note": "集合写真から、最前列の右から2人目を切り抜いた。位置は本の説明文による。"
   }
+ ],
+ "大江健三郎": [
+  {
+   "file": "oe-age-2005.jpg",
+   "year": 2005,
+   "age": 70,
+   "cap": "オーストリアの文学祭で",
+   "page": "https://commons.wikimedia.org/wiki/File:K_oe.jpg",
+   "by": "Reinhold Embacher",
+   "lic": "著作権者が自由な利用を許可",
+   "licurl": "",
+   "w": 330,
+   "h": 420,
+   "crop_note": "本人の周囲を切り抜いた。"
+  },
+  {
+   "file": "oe-age-2008.jpg",
+   "year": 2008,
+   "age": 73,
+   "cap": "ドイツ、ケルンの日本文化会館で",
+   "page": "https://commons.wikimedia.org/wiki/File:Oe_kenzaburo_japaninstitut_koeln_041108.jpg",
+   "by": "Hpschaefer",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "w": 410,
+   "h": 447,
+   "crop_note": "本人の周囲を切り抜いた。"
+  }
  ]
 }
