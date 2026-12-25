@@ -2610,5 +2610,101 @@
    "url": "https://www.aozora.gr.jp/cards/000320/card2168.html",
    "basis": "本人の紀行。「暗殺の酒場」「兎の酒場」と書いている。座標は概略の位置"
   }
+ ],
+ "高浜虚子": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1907,
+   "date": "1907-04-10",
+   "year_basis": "店の公式サイトに日付がある。虚子の回想にも、京都で漱石を誘った日の昼食とある。",
+   "shop": "山ばな平八茶屋",
+   "kind": "料亭",
+   "place": "京都市左京区山端川岸町8-1",
+   "g": [
+    35.0535,
+    135.7906
+   ],
+   "text": "京都に来ていた漱石を誘い、昼食をとった。1938年と1947年にも訪れた。",
+   "still_open": true,
+   "site": "https://www.heihachi.co.jp/",
+   "src": "高浜虚子「京都で会った漱石氏」、山ばな平八茶屋「歴史」",
+   "url": "https://www.heihachi.co.jp/history-02.php",
+   "basis": "本人の回想と店の公式サイト"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1907,
+   "date": "1907-04-10",
+   "year_basis": "平八茶屋で漱石と昼食をとった日の夜。",
+   "shop": "一力",
+   "kind": "その他",
+   "place": "京都市東山区祇園町南側569",
+   "g": [
+    35.0034,
+    135.7755
+   ],
+   "text": "漱石と都踊を見たあとに訪れた。前の月にも祇園で舞を見て、「風流懺法」を書いた。",
+   "still_open": null,
+   "site": "",
+   "src": "高浜虚子「京都で会った漱石氏」",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "basis": "本人の回想",
+   "title": "お茶屋「一力」に行く"
+  },
+  {
+   "year_to": 1952,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-hiiragiya.jpg",
+     "cap": "現在の柊家（2010年撮影）",
+     "w": 700,
+     "h": 525,
+     "page": "https://commons.wikimedia.org/wiki/File:HIIRAGIYA.JPG",
+     "by": "Mariemon",
+     "lic": "CC BY 3.0",
+     "licurl": "https://creativecommons.org/licenses/by/3.0"
+    }
+   ],
+   "year": 1948,
+   "date": "1948-11-01",
+   "year_basis": "句の注の日付。",
+   "shop": "柊家",
+   "kind": "その他",
+   "place": "京都市中京区中白山町277",
+   "g": [
+    35.0104,
+    135.7656
+   ],
+   "text": "1948年11月に旅館の柊家で休み、1952年10月に泊まった。",
+   "still_open": true,
+   "site": "https://www.hiiragiya.co.jp/",
+   "src": "高浜虚子『六百五十句』『七百五十句』",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51841.html",
+   "basis": "本人の句集の注",
+   "title": "旅館「柊家」で休む"
+  }
  ]
 }

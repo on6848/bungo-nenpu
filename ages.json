@@ -2254,5 +2254,46 @@
    "h": 318,
    "crop_note": "集合写真から、前列左の人物を切り抜いた。"
   }
+ ],
+ "高浜虚子": [
+  {
+   "file": "kyoshi-age-1948.jpg",
+   "year": 1948,
+   "age": 73,
+   "cap": "『アサヒグラフ』1948年2月4日号に載った虚子",
+   "page": "https://commons.wikimedia.org/wiki/File:Takahama_Kyoshi.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 336,
+   "h": 428,
+   "crop_note": "机に向かう写真の左右を切り抜いた。"
+  },
+  {
+   "file": "kyoshi-age-1949.jpg",
+   "year": 1949,
+   "age": 74,
+   "cap": "『アサヒグラフ』1949年新年号に載った虚子",
+   "page": "https://commons.wikimedia.org/wiki/File:Takahama_Kyoshi_and_Ito.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 200,
+   "h": 255,
+   "crop_note": "2人が写る写真から、左の人物を切り抜いた。"
+  },
+  {
+   "file": "kyoshi-age-1953.jpg",
+   "year": 1953,
+   "age": 79,
+   "cap": "1953年の虚子。『昭和文学全集』43巻（1954年）所収",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyoshi_Takahama_02.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "机に向かう写真の周囲を切り抜いた。"
+  }
  ]
 }

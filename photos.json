@@ -2674,5 +2674,73 @@
    "lic": "パブリックドメイン",
    "licurl": ""
   }
+ ],
+ "高浜虚子": [
+  {
+   "file": "kyoshi-hototogisu-1905.jpg",
+   "cap": "漱石の「吾輩は猫である」を載せた『ホトトギス』1905年1月号の表紙",
+   "year": 1905,
+   "w": 588,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Januari_1905,_RP-P-2005-595-3.jpg",
+   "by": "Rijksmuseum",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "kyoshi-ichiriki.jpg",
+   "cap": "「風流懺法」（1907年）に書いた祇園の一力（2013年撮影）",
+   "year": 1907,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Ichiriki_entrance.jpg",
+   "by": "jit bag",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "kyoshi-nishinoshita.jpg",
+   "cap": "幼い頃に住んだ松山市柳原・西ノ下の大師堂（2024年撮影）。1917年に再び訪れ、句に詠んだ",
+   "year": 1917,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Nishinoshita_Daishido_20240613.jpg",
+   "by": "CT-May",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "kyoshi-550ku.jpg",
+   "cap": "句集『五百五十句』の表紙。初版は1943年、写真は1947年の版",
+   "year": 1947,
+   "w": 388,
+   "h": 628,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1128665_%E4%BA%94%E7%99%BE%E4%BA%94%E5%8D%81%E5%8F%A5_part1.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoshi-marunouchi-1953.jpg",
+   "cap": "1953年の丸の内。虚子は1923年、丸ビルに『ホトトギス』の発行所を移した",
+   "year": 1953,
+   "w": 687,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Marunouchi_circa_1953.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kyoshi-enryakuji-to.jpg",
+   "cap": "比叡山・横川の虚子之塔（2008年撮影）。1953年10月11日、虚子は塔の開眼式に出た",
+   "year": 1953,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Enryakuji_kyoshi_no_to.jpg",
+   "by": "KENPEI",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "http://creativecommons.org/licenses/by-sa/3.0"
+  }
  ]
 }
