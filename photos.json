@@ -3848,5 +3848,73 @@
    "lic": "パブリックドメイン",
    "licurl": "https://www.ndl.go.jp/portrait/about"
   }
+ ],
+ "徳田秋声": [
+  {
+   "file": "shusei-kinenkan.jpg",
+   "cap": "生まれた金沢の、浅野川沿いに建つ徳田秋聲記念館（2013年撮影）。2005年に開館した",
+   "year": 1872,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Tokudashuseikinenkan003.jpg",
+   "by": "金沢市",
+   "lic": "CC BY 2.1 JP",
+   "licurl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en"
+  },
+  {
+   "file": "shusei-utatsuyama.jpg",
+   "cap": "小学生の頃に「自分の庭のやうに」登ったと自伝小説に書いた卯辰山。望湖台からの眺め（2014年撮影）。望湖台の下に、1947年に建った秋声の文学碑がある",
+   "year": 1879,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:望湖台２.jpg",
+   "by": "金沢市",
+   "lic": "CC BY 2.1 JP",
+   "licurl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en"
+  },
+  {
+   "file": "shusei-arajotai.jpg",
+   "cap": "1909年10月に新潮社が出した『新世帯』の表紙",
+   "year": 1909,
+   "w": 546,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/885346",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "shusei-arakure.jpg",
+   "cap": "1915年9月に新潮社が出した『あらくれ』の表紙",
+   "year": 1915,
+   "w": 529,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/914773",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "shusei-nagatoro.jpg",
+   "cap": "1922年6月に近松秋江、中村武羅夫と旅した秩父・長瀞の岩畳（2014年撮影）",
+   "year": 1922,
+   "w": 840,
+   "h": 558,
+   "page": "https://commons.wikimedia.org/wiki/File:Nagatoro_Keikoku,_iwa-datami.jpg",
+   "by": "Saigen Jiro",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "shusei-washigamine.jpg",
+   "cap": "1934年に息子と歩き、「霧ヶ峰から鷲ヶ峰へ」に書いた鷲ヶ峰の登山道（2012年撮影）",
+   "year": 1934,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:山頂へ_To_the_Summit_(8317697410).jpg",
+   "by": "Yuya Sekiguchi",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0"
+  }
  ]
 }

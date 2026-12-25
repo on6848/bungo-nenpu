@@ -2584,5 +2584,33 @@
    "h": 257,
    "crop_note": "2人が写る写真から、右の人物を切り抜いた。"
   }
+ ],
+ "徳田秋声": [
+  {
+   "file": "shusei-age-1938.jpg",
+   "year": 1938,
+   "age": 66,
+   "cap": "『婦人之友』第32巻（1938年）に載った、机に向かう秋声",
+   "page": "https://commons.wikimedia.org/wiki/File:Shusei_Tokuda_1938.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 275,
+   "h": 350,
+   "crop_note": "机に向かう写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "shusei-age-1939.jpg",
+   "year": 1939,
+   "age": 67,
+   "cap": "1939年の秋声。『昭和文学全集』11巻（1953年）所収",
+   "page": "https://commons.wikimedia.org/wiki/File:Shusei_Tokuda_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "縁側に座る写真の周囲を切り抜いた。"
+  }
  ]
 }
