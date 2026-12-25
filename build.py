@@ -52,17 +52,28 @@ GENERIC = ('東京外', '東京（町名不明）')
 def place(s): return s['area'] if s.get('area') and s['area'] not in GENERIC else (s.get('place_name') or (s.get('pref') if s.get('country') in (None, '日本') else s.get('country')) or s.get('area') or '')
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 91)
 def geo(s): return (s['town_lat'], s['town_lon']) if s.get('town_lat') else None
+def years(U):
+    """滞在の年を、続いている年はまとめて「1888〜1894年」の形にする"""
+    o = []
+    for a, b in sorted((int(u['start']), int(u['end'] or u['start'])) for u in U):
+        if o and a <= o[-1][1] + 1: o[-1][1] = max(o[-1][1], b)
+        else: o.append([a, b])
+    return '、'.join(span(a, b) for a, b in o)
+WHEN = ('同じ時期', 'それより前', 'それより後')
 def same_town(n, s):
-    if s['kind'] != '居住' or not geo(s): return []
-    o = {}
+    """同じ場所に住んだほかの文豪を、本人の滞在 s を基準に 同じ時期・それより前・それより後 に分ける"""
+    if s['kind'] != '居住' or not geo(s): return {}
+    E = lambda t: t['end'] or t['start'] + 1 / 12; o = {k: [] for k in WHEN}
     for m, T in P.items():
         if m == n: continue
+        g = {k: [] for k in WHEN}
         for t in T:
             if t['kind'] != '居住' or not geo(t): continue
             if (s['area'] == t['area']) if s['area'] not in GENERIC else (t['area'] in GENERIC and km(geo(s), geo(t)) < 1.2):
-                ov = min(s['end'] or s['start'], t['end'] or t['start']) - max(s['start'], t['start']); q = o.get(m)
-                if q is None or ov > q[0]: o[m] = (ov, t)
-    return sorted(((m, t, ov > 0) for m, (ov, t) in o.items()), key=lambda x: (not x[2], x[1]['start']))
+                g['それより前' if E(t) <= s['start'] + 1e-3 else 'それより後' if t['start'] >= E(s) - 1e-3 else '同じ時期'].append(t)
+        for k in (WHEN[:1] if g['同じ時期'] else WHEN[1:]):
+            if g[k]: o[k].append((m, g[k]))
+    return {k: sorted(v, key=lambda x: min(t['start'] for t in x[1])) for k, v in o.items() if v}
 ICON = {'住': '<path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/>', '旅': '<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>', '学': '<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5"/>', '会': '<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-5 3-7 6-7s4 1 4 3c0-2 1-3 4-3s6 2 6 7"/>',
         '作': '<path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>', '交': '<path d="M3 5h12v8H8l-4 3v-3H3zM17 9h4v8h-1v3l-4-3h-5v-2"/>', '師': '<path d="M4 20h16M6 20V6l6-3 6 3v14M10 10h4M10 14h4"/>', '生': '<circle cx="12" cy="12" r="8"/>', '没': '<circle cx="12" cy="12" r="8"/><path d="M12 7v10M8 11h8"/>'}
 ico = lambda k: f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">{ICON[k]}</svg>'
@@ -96,7 +107,7 @@ def events(n):
     P_ = lambda t: f'<p>{e(t)}</p>' if t else ''
     for i, s in enumerate(P[n]):
         t = same_town(n, s); x = ''
-        if t: x = '<p class="same"><b>同じ場所で過ごした文豪</b>' + ''.join(f'<span>{link(m)}<small>{span(u["start"], u["end"] or u["start"])}{"・同じ時期" if ov else ""}</small></span>' for m, u, ov in t) + '</p>'
+        if t: x = '<div class="when"><b>同じ場所で過ごした文豪</b><dl>' + ''.join(f'<div{" class=co" if k == WHEN[0] else ""}><dt>{k}</dt><dd>' + ''.join(f'<span>{link(m)}<small>{years(U)}</small></span>' for m, U in v) + '</dd></div>' for k, v in ((k, t[k]) for k in WHEN if k in t)) + '</dl></div>'
         flag = '<span class="flag">出典未確認</span>' if '利用者提供' in (s.get('confidence') or '') else ''; d = stay_dt(s, 'start'); to = ''
         if s['end'] and s['end'] < end - .003:
             nx = next((u for u in P[n] if abs(u['start'] - s['end']) < .004), None) if s.get('end_precision') == '次の居住の開始' else None; z = stay_dt(nx, 'start') if nx else stay_dt(s, 'end'); q = extra(s.get('end_note'))
@@ -267,6 +278,8 @@ def test():
     for n in NAMES:
         ev = events(n); a, b = life(n); assert ev; bad = [x[:3] for x in ev if x[0][0] < int(a)]; assert not bad, (n, bad)
         h = person(n); q = [re.sub('<[^>]+>', '', x) for x in re.findall(r'<li class="it.*?</li>', h, re.S)]; assert all(re.match(r'(\d+月|この|[春夏秋冬])', x) for x in q), (n, [x[:40] for x in q if not re.match(r'(\d+月|この|[春夏秋冬])', x)])
+    k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
+    assert years([{'start': 1890.5, 'end': 1891.2}, {'start': 1892, 'end': None}, {'start': 1900, 'end': 1901}]) == '1890〜1892年、1900〜1901年'
     print('合格', {n: len(events(n)) for n in NAMES})
 if __name__ == '__main__':
     if sys.argv[1:] == ['test']: test()
