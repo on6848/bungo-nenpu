@@ -3307,5 +3307,85 @@
    "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
    "basis": "内田巌の回想と本人の日記を紹介した記念館の記事。座標は銀座に置いた概略の位置"
   }
+ ],
+ "福沢諭吉": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-bansuiro.jpg",
+     "cap": "現在の萬翠楼福住（2008年撮影）",
+     "w": 700,
+     "h": 524,
+     "page": "https://commons.wikimedia.org/wiki/File:Bansuiro.jpg",
+     "by": "sgico",
+     "lic": "CC BY-SA 3.0",
+     "licurl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "date": null,
+   "year": 1870,
+   "year_basis": "宿の公式サイトの年表に、1870年に初めて泊まったとある。",
+   "shop": "福住旅館（現・萬翠楼福住）",
+   "kind": "その他",
+   "place": "神奈川県箱根町湯本643",
+   "g": [
+    35.2315,
+    139.0999
+   ],
+   "text": "病後の湯治で箱根を回ったときに初めて泊まり、その後も訪れた。主人の福住正兄と話すのを楽しみにし、『学問のすゝめ』を5冊贈った。",
+   "still_open": true,
+   "site": "https://www.2923.co.jp/",
+   "src": "慶應義塾『三田評論』「福住正兄」、萬翠楼福住「萬翠楼福住の歴史」",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/202101-1/",
+   "basis": "慶應義塾の記事と宿の公式サイト",
+   "title": "旅館「福住」に泊まる"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-fukuzumiro.jpg",
+     "cap": "現在の福住楼（2008年撮影）",
+     "w": 700,
+     "h": 525,
+     "page": "https://commons.wikimedia.org/wiki/File:Fukizumiro.jpg",
+     "by": "sgico",
+     "lic": "CC BY-SA 3.0",
+     "licurl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "date": null,
+   "year": 1873,
+   "year_basis": "滞在中に書いた「箱根道普請の相談」に、明治6年3月16日の日付がある。",
+   "shop": "塔之沢福住（現・福住楼）",
+   "kind": "その他",
+   "place": "神奈川県箱根町塔之澤74",
+   "g": [
+    35.2316,
+    139.0932
+   ],
+   "text": "湯本の福住から分かれた宿で、箱根での定宿の1つにした。滞在中に、湯本と塔之沢を結ぶ道を造るよう勧める文章を書き、10両の寄付を申し出た。",
+   "still_open": true,
+   "site": "https://www.fukuzumi-ro.com/",
+   "src": "慶應義塾『三田評論』「福住正兄」、福住楼「福住楼について」",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/202101-1/",
+   "basis": "慶應義塾の記事と宿の公式サイト。福住楼は創業を1890年とし、1910年の水害の後に今の場所へ移ったと説明する",
+   "title": "塔之沢の「福住」に泊まる"
+  }
  ]
 }

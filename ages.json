@@ -2612,5 +2612,98 @@
    "h": 560,
    "crop_note": "縁側に座る写真の周囲を切り抜いた。"
   }
+ ],
+ "福沢諭吉": [
+  {
+   "file": "yukichi-age-1860.jpg",
+   "year": 1860,
+   "age": 25,
+   "cap": "1860年、咸臨丸で渡ったサンフランシスコの写真館で写した福沢",
+   "page": "https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi_with_the_girl_of_the_photo_studio.jpg",
+   "by": "ウィリアム・シュー",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 236,
+   "h": 300,
+   "crop_note": "写真館の娘と並ぶ写真から、福沢を切り抜いた。"
+  },
+  {
+   "file": "yukichi-age-1862-paris.jpg",
+   "year": 1862,
+   "age": 27,
+   "cap": "1862年、幕府の遣欧使節の随員として訪れたパリで写した福沢",
+   "page": "https://commons.wikimedia.org/wiki/File:FukuzawaYukichi.jpg",
+   "by": "フィリップ＝ジャック・ポトー",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身の写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "yukichi-age-1862-berlin.jpg",
+   "year": 1862,
+   "age": 27,
+   "cap": "1862年、遣欧使節の随員として訪れたベルリンで写した福沢",
+   "page": "https://commons.wikimedia.org/wiki/File:Yukichi_Fukuzawa_Berlin2.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "刀を持って椅子に座る写真から、上半身を切り抜いた。"
+  },
+  {
+   "file": "yukichi-age-1874.jpg",
+   "year": 1874,
+   "age": 39,
+   "cap": "1874年、乗馬服を着た福沢。『続福沢全集』第2巻（1933年）所収",
+   "page": "https://www.ndl.go.jp/portrait/datas/185",
+   "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身の写真から、上半身を切り抜いた。"
+  },
+  {
+   "file": "yukichi-age-1887.jpg",
+   "year": 1887,
+   "age": 52,
+   "cap": "1887年の福沢。『続福沢全集』第1巻（1933年）所収",
+   "page": "https://www.ndl.go.jp/portrait/datas/185",
+   "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身の写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "yukichi-age-1891.jpg",
+   "year": 1891,
+   "age": 56,
+   "cap": "1891年頃の福沢。1984年に発行された一万円札の肖像の原画になった写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi_1891.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身の写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "yukichi-age-1900.jpg",
+   "year": 1900,
+   "age": 65,
+   "cap": "1900年、病後の福沢。『続福沢全集』第5巻所収",
+   "page": "https://dl.ndl.go.jp/pid/1078087/1/4",
+   "by": "作者不詳、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "口絵の写真の周囲を切り抜いた。"
+  }
  ]
 }

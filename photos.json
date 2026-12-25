@@ -3916,5 +3916,84 @@
    "lic": "CC BY 2.0",
    "licurl": "https://creativecommons.org/licenses/by/2.0"
   }
+ ],
+ "福沢諭吉": [
+  {
+   "file": "yukichi-seitan.jpg",
+   "cap": "1835年1月10日に生まれた中津藩蔵屋敷の跡に立つ記念碑（2008年撮影、大阪市福島区）",
+   "year": 1835,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Hotarumachi-FukuzawaYukichi-Monument.jpg",
+   "by": "Inoue-hiro",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "yukichi-kyukyo.jpg",
+   "cap": "1849年頃から1854年まで暮らした中津の旧居（2017年撮影）",
+   "year": 1849,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Former_residence_of_Fukuzawa_Yukichi.jpg",
+   "by": "そらみみ",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "file": "yukichi-koeiji.jpg",
+   "cap": "1854年に下宿して蘭学を学び始めた長崎の光永寺に立つ碑（2023年撮影）",
+   "year": 1854,
+   "w": 630,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E6%B2%A2%E5%85%88%E7%94%9F%E7%95%99%E5%AD%A6%E5%9D%80.jpg",
+   "by": "遠枝",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "file": "yukichi-tekijuku.jpg",
+   "cap": "1856年11月から住み込み、翌年に塾長となった大阪の適塾（2005年撮影）",
+   "year": 1856,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%81%A9%E5%A1%BE%E3%80%91%E6%AD%A3%E9%9D%A2_01.jpg",
+   "by": "大阪大学",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "yukichi-gakumon.jpg",
+   "cap": "1872年に出た『学問のすゝめ』初編の本文の最初のページ。小幡篤次郎との共著とある",
+   "year": 1872,
+   "w": 535,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Gakumon-no-susume.jpg",
+   "by": "福沢諭吉・小幡篤次郎",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "yukichi-enzetsukan.jpg",
+   "cap": "1875年5月に開いた三田演説館（2009年撮影）。1924年に今の場所へ移された",
+   "year": 1875,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E7%94%B0%E6%BC%94%E8%AA%AC%E9%A4%A8-%E6%85%B6%E6%87%89%E4%B8%89%E7%94%B0.jpg",
+   "by": "塾生",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "yukichi-mitatei.jpg",
+   "cap": "1893年頃の、三田の慶應義塾の構内にあった福沢の家。『東京景色写真版』（江木商店）所収",
+   "year": 1893,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E6%A7%8B%E5%86%85%E3%81%AE%E7%A6%8F%E6%BE%A4%E8%AB%AD%E5%90%89%E9%82%B8.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  }
  ]
 }
