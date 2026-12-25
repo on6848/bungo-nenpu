@@ -2023,5 +2023,59 @@
    "h": 560,
    "crop_note": "家族と並んだ写真から、本人を切り抜いた。"
   }
+ ],
+ "高村光太郎": [
+  {
+   "file": "kotaro-age-1912.jpg",
+   "year": 1912,
+   "age": 28,
+   "cap": "1912年1月、『白樺』同人の記念写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "集合写真から、本人を切り抜いた。"
+  },
+  {
+   "file": "kotaro-age-1919.jpg",
+   "year": 1919,
+   "age": 36,
+   "cap": "1919年4月、『白樺』十周年の記念写真",
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_10th_anniversary.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "集合写真から、本人を切り抜いた。"
+  },
+  {
+   "file": "kotaro-age-1951.jpg",
+   "year": 1951,
+   "age": 67,
+   "cap": "1951年3月の高村光太郎",
+   "page": "https://commons.wikimedia.org/wiki/File:Kotaro_Takamura_02.jpg",
+   "by": "『昭和文学全集』第22巻（角川書店、1953年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。"
+  },
+  {
+   "file": "kotaro-age-1952.jpg",
+   "year": 1952,
+   "age": 69,
+   "cap": "1952年の高村光太郎",
+   "page": "https://commons.wikimedia.org/wiki/File:Kotaro_Takamura_01.jpg",
+   "by": "『毎日グラフ』1952年11月20日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。"
+  }
  ]
 }

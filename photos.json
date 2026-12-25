@@ -2110,5 +2110,106 @@
    "lic": "パブリックドメイン",
    "licurl": ""
   }
+ ],
+ "高村光太郎": [
+  {
+   "file": "kotaro-shirakaba.jpg",
+   "cap": "1912年1月4日の『白樺』同人の記念写真。後列左から3人目が高村光太郎",
+   "year": 1912,
+   "w": 840,
+   "h": 419,
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kotaro-dotei.jpg",
+   "cap": "1914年10月に出した詩集『道程』（早稲田大学図書館蔵）",
+   "year": 1914,
+   "w": 470,
+   "h": 620,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko03a_00519_%E9%81%93%E7%A8%8B.pdf",
+   "by": "早稲田大学図書館",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kotaro-shirakaba10.jpg",
+   "cap": "1919年4月、芝公園の三縁亭で開いた『白樺』十周年の記念写真。後列右端が高村光太郎",
+   "year": 1919,
+   "w": 840,
+   "h": 486,
+   "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_10th_anniversary.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kotaro-chiekosho.jpg",
+   "cap": "1941年8月に出した詩集『智恵子抄』（早稲田大学図書館蔵）",
+   "year": 1941,
+   "w": 470,
+   "h": 625,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko03a_00521_%E8%A9%A9%E9%9B%86%E6%99%BA%E6%81%B5%E5%AD%90%E6%8A%84.pdf",
+   "by": "早稲田大学図書館",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kotaro-ota.jpg",
+   "cap": "1945年秋に移り住んだ太田村山口（現・岩手県花巻市）の風景（2007年撮影）",
+   "year": 1945,
+   "w": 840,
+   "h": 563,
+   "page": "https://commons.wikimedia.org/wiki/File:Takamura_sanso02s3872.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "kotaro-sanso.jpg",
+   "cap": "太田村で7年間暮らした小屋を保存する高村山荘の中（2007年撮影）",
+   "year": 1946,
+   "w": 562,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Takamura_sanso06s3872.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "kotaro-domon.jpg",
+   "cap": "1951年5月21日、土門拳が撮った高村光太郎",
+   "year": 1951,
+   "w": 580,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Kotaro_Takamura_by_Ken_Domon.jpg",
+   "by": "土門拳『風貌』（1953年）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kotaro-otome.jpg",
+   "cap": "1953年に十和田湖畔に建った「乙女の像」。最後の彫刻作品（2019年撮影）",
+   "year": 1953,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Lake_Towada_Otome.jpg",
+   "by": "Marho",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "kotaro-haka.jpg",
+   "cap": "父の光雲、妻の智恵子とともに眠る染井霊園の墓（2011年撮影）",
+   "year": 1956,
+   "w": 800,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Takamura20111001.jpg",
+   "by": "三人日",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
  ]
 }
