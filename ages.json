@@ -2541,5 +2541,48 @@
    "h": 560,
    "crop_note": "肖像写真の周囲を切り抜いた。"
   }
+ ],
+ "三木露風": [
+  {
+   "file": "rofu-age-1948.jpg",
+   "year": 1948,
+   "age": 58,
+   "cap": "『アサヒグラフ』1948年3月24日号に載った露風",
+   "page": "https://commons.wikimedia.org/wiki/File:Miki_Rofu.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "椅子に座る写真の左端を切り抜いた。"
+  },
+  {
+   "file": "rofu-age-1956.jpg",
+   "year": 1956,
+   "age": 66,
+   "cap": "『毎日グラフ』1956年5月6日号に載った露風",
+   "page": "https://commons.wikimedia.org/wiki/File:Rofu_Miki_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "写真の上下を切り抜いた。"
+  }
+ ],
+ "堀口大學": [
+  {
+   "file": "daigaku-age-1948.jpg",
+   "year": 1948,
+   "age": 56,
+   "cap": "『アサヒグラフ』1948年9月22日号に載った大學",
+   "page": "https://commons.wikimedia.org/wiki/File:Horiguchi_Daigaku_1948.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 202,
+   "h": 257,
+   "crop_note": "2人が写る写真から、右の人物を切り抜いた。"
+  }
  ]
 }
