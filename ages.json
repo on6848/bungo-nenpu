@@ -2364,5 +2364,152 @@
    "h": 447,
    "crop_note": "本人の周囲を切り抜いた。"
   }
+ ],
+ "徳富蘆花": [
+  {
+   "file": "roka-age-1878.jpg",
+   "year": 1878,
+   "age": 9,
+   "cap": "同志社で学んだ頃の蘆花。『蘇峰自伝』（1935年）所収",
+   "page": "https://dl.ndl.go.jp/pid/1236758",
+   "by": "作者不詳、『蘇峰自伝』所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 270,
+   "h": 344,
+   "crop_note": "3人が写る写真から、説明文に「中央 徳富健次郎氏」とある人物を切り抜いた。"
+  },
+  {
+   "file": "roka-age-1887.jpg",
+   "year": 1887,
+   "age": 18,
+   "cap": "京都の同志社に学んだ頃の蘆花",
+   "page": "https://dl.ndl.go.jp/pid/1883483",
+   "by": "作者不詳、『蘆花全集』第10巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "周囲を切り抜いた。"
+  },
+  {
+   "file": "roka-age-1899.jpg",
+   "year": 1899,
+   "age": 30,
+   "cap": "1899年の夏、逗子で本を読む蘆花",
+   "page": "https://dl.ndl.go.jp/pid/1883446",
+   "by": "作者不詳、『蘆花全集』第6巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "周囲を切り抜いた。"
+  },
+  {
+   "file": "roka-age-1901.jpg",
+   "year": 1901,
+   "age": 32,
+   "cap": "1901年1月、東京で写した蘆花",
+   "page": "https://dl.ndl.go.jp/pid/1883446",
+   "by": "作者不詳、『蘆花全集』第6巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "夫婦の写真から、蘆花を切り抜いた。"
+  },
+  {
+   "file": "roka-age-1918.jpg",
+   "year": 1918,
+   "age": 49,
+   "cap": "1918年2月、書斎の蘆花",
+   "page": "https://dl.ndl.go.jp/pid/1883483",
+   "by": "作者不詳、『蘆花全集』第10巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "周囲を切り抜いた。"
+  },
+  {
+   "file": "roka-age-1920.jpg",
+   "year": 1920,
+   "age": 51,
+   "cap": "1920年2月10日、世界一周の旅で訪れたニューヨークの蘆花",
+   "page": "https://www.ndl.go.jp/portrait/datas/297",
+   "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "周囲を切り抜いた。"
+  }
+ ],
+ "小川未明": [
+  {
+   "file": "mimei-age-1937.jpg",
+   "year": 1937,
+   "age": 54,
+   "cap": "1937年2月、児童文学者の集まりで",
+   "page": "https://commons.wikimedia.org/wiki/File:Children%27s_literature_authors_in_Japan.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "12人が写る写真から、後列左から2人目を切り抜いた。"
+  },
+  {
+   "file": "mimei-age-1942.jpg",
+   "year": 1942,
+   "age": 60,
+   "cap": "1942年9月2日、坪田譲治らと",
+   "page": "https://commons.wikimedia.org/wiki/File:Children%27s_literature_authors_2_in_Japan.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "4人が写る写真から、左から2人目を切り抜いた。"
+  },
+  {
+   "file": "mimei-age-1948.jpg",
+   "year": 1948,
+   "age": 66,
+   "cap": "『アサヒグラフ』1948年11月24日号に載った未明。手前に盆栽がある",
+   "page": "https://commons.wikimedia.org/wiki/File:Ogawa_Mimei_1948.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 712,
+   "crop_note": "切り抜きなし。"
+  },
+  {
+   "file": "mimei-age-1953.jpg",
+   "year": 1953,
+   "age": 71,
+   "cap": "『アサヒグラフ』1953年12月2日号に載った未明",
+   "page": "https://commons.wikimedia.org/wiki/File:Ogawa_Mimei.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 406,
+   "h": 517,
+   "crop_note": "写真の下を切り抜いた。"
+  },
+  {
+   "file": "mimei-age-1955.jpg",
+   "year": 1955,
+   "age": 72,
+   "cap": "『毎日グラフ』1955年2月9日号に載った未明",
+   "page": "https://commons.wikimedia.org/wiki/File:Mimei_Ogawa_02.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "写真の上下を切り抜いた。"
+  }
  ]
 }
