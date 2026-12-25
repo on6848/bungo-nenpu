@@ -1,10 +1,6 @@
-// 潮流を押すと、その期間を縦の帯で示し、出典が名を挙げる文豪と時期の根拠を開く
-const PP = document.querySelector('.ppl'), S = document.querySelector('.shade'), B = [...document.querySelectorAll('.trend button')];
-for (const b of B) b.addEventListener('click', () => {
-  const on = b.getAttribute('aria-pressed') !== 'true', [x, d] = b.dataset.x.split(',');
-  for (const c of B) { c.setAttribute('aria-pressed', c === b && on); c.nextElementSibling.hidden = !(c === b && on); }
-  S.hidden = !on; Object.assign(S.firstChild.style, {left: x + '%', width: d + '%'});
-});
+const PP = document.querySelector('.ppl');
+// 潮流の名前・関係の図・目次を押すと、その解説まで移る
+for (const b of document.querySelectorAll('[data-c]:is(button,g)')) { const go = () => document.getElementById('c' + b.dataset.c).scrollIntoView(); b.addEventListener('click', go); if (b.tagName === 'g') b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } }); }
 // 町の地図：地図は画面に固定し、読んでいる町（か、ポインターを置いた町）のピンを塗って名前を出す
 for (const T of document.querySelectorAll('.town')) {
   const li = [...T.querySelectorAll('li')], G = li.map(l => l.dataset.g.split(',').map(Number)), pin = [], sp = matchMedia('(max-width:860px)'); let cur = -1;
