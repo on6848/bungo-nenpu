@@ -1241,5 +1241,84 @@
    "lic": "CC BY 3.0",
    "licurl": "https://creativecommons.org/licenses/by/3.0"
   }
+ ],
+ "三好達治": [
+  {
+   "file": "miyoshi-pari.jpg",
+   "cap": "翻訳したボードレールの散文詩集『巴里の憂鬱』の表紙（1930年発行）",
+   "year": 1930,
+   "w": 454,
+   "h": 675,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1226979_巴里の憂鬱.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miyoshi-hoppo.jpg",
+   "cap": "「発哺温泉にて」の短歌に詠んだ信州の発哺温泉（2009年撮影）",
+   "year": 1933,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Hoppo-onsen01s5s4272.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "miyoshi-kanka.jpg",
+   "cap": "詩集『閒花集』の表紙（1934年）",
+   "year": 1934,
+   "w": 442,
+   "h": 622,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1209164_間花集_-_詩集.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miyoshi-mikuni.jpg",
+   "cap": "疎開して約5年を過ごした福井県三国の港（2005年撮影）",
+   "year": 1944,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Mikuniminato_port,_Fukui_200507.jpg",
+   "by": "っ",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "miyoshi-itten.jpg",
+   "cap": "詩集『一点鐘』の表紙（1944年発行の本）",
+   "year": 1944,
+   "w": 404,
+   "h": 624,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1129046_一点鐘_-_詩集_part1.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "miyoshi-daita.jpg",
+   "cap": "晩年まで住んだ世田谷区代田の近く、北沢川緑道に立つ文学顕彰碑の説明板（2014年撮影）",
+   "year": 1949,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:三好達治文学顕彰碑.JPG",
+   "by": "Hayabusa77",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "miyoshi-honchoji.jpg",
+   "cap": "墓所のある高槻市の本澄寺に建つ三好達治記念館（2010年撮影）",
+   "year": 1964,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Hontyoji02.jpg",
+   "by": "bittercup",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
  ]
 }

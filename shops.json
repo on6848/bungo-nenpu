@@ -1859,5 +1859,34 @@
    "url": "https://www.aozora.gr.jp/cards/001763/card59395.html",
    "basis": "本人の回想"
   }
+ ],
+ "三好達治": [
+  {
+   "year": 1950,
+   "year_to": null,
+   "date": null,
+   "year_basis": "本文に、東京都の露店がこの3月いっぱいで姿を消すとある。東京の露店の全面禁止は1950年3月（現代ビジネスの記事 https://gendai.media/articles/-/155027 ）。初出は未確認。",
+   "shop": "カフェ・ライオン",
+   "kind": "酒場",
+   "place": "銀座四丁目の交差点（現・中央区銀座）",
+   "g": [
+    35.6706,
+    139.7648
+   ],
+   "text": "季節外れの空いたビヤホールで、いつもの席から窓の外の人の流れを眺めた。天井に蠅を見つけ、梶井基次郎がこの店の蠅について話したことを思い出した。",
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "三好達治「銀座街頭」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/001749/card56788.html",
+   "basis": "本人の随筆"
+  }
  ]
 }
