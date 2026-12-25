@@ -4,7 +4,8 @@ const maps = [...document.querySelectorAll('.map')].map(el => {
   const b = D.m[+el.dataset.m][1], m = L.map(el, {zoomSnap: .25, scrollWheelZoom: false, attributionControl: false, zoomControl: false});
   L.control.zoom({position: 'bottomright'}).addTo(m);
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {minZoom: 0, minNativeZoom: 2, maxZoom: 18}).addTo(m);
-  const fit = () => m.fitBounds([[b[0], b[1]], [b[2], b[3]]], {paddingTopLeft: [26, 60], paddingBottomRight: [26, 18], maxZoom: D.m[+el.dataset.m][2].length > 1 ? 5 : 14, animate: false}); fit(); new ResizeObserver(() => { m.invalidateSize(); fit(); }).observe(el);
+  m.setView([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], 5);
+  const fit = () => el.offsetWidth && m.fitBounds([[b[0], b[1]], [b[2], b[3]]], {paddingTopLeft: [26, 60], paddingBottomRight: [26, 18], maxZoom: D.m[+el.dataset.m][2].length > 1 ? 5 : 14, animate: false}); fit(); new ResizeObserver(() => { m.invalidateSize(); fit(); }).observe(el);
   L.polyline(D.p.filter(p => p.n).map(p => p.g), {color: '#4a5561', weight: 1.2, opacity: .55, interactive: false}).addTo(m);
   const mk = {};
   for (const p of D.p) { const s = p.n ? 20 : 13;
@@ -41,11 +42,11 @@ function show(el) {
 // 読んでいる年と年齢、その年までに撮られた写真を見出しの帯に出す
 const here = document.querySelector('.here'), yrs = [...document.querySelectorAll('.yr')];
 here.innerHTML = `<img alt="" width="34" height="42"><b>${D.n}</b><span></span>`;
-function head() { let s; for (const x of yrs) { if (x.getBoundingClientRect().top <= innerHeight * .4) s = x; else break; }
-  here.hidden = !s; if (!s) return; const y = +s.id.slice(1), p = D.a.filter(a => a[0] <= y).pop(), src = '../img/' + (p ? p[2] : D.f), img = here.firstChild;
+function head() { let s; for (const x of yrs) { if (!x.offsetParent) continue; if (x.getBoundingClientRect().top <= innerHeight * .4) s = x; else break; }
+  const v = document.body.dataset.v; here.hidden = v === 'life'; if (v === 'life') return; if (!s) s = yrs.find(x => x.offsetParent) || yrs[0]; const y = +s.id.slice(1), p = D.a.filter(a => a[0] <= y).pop(), src = '../img/' + (p ? p[2] : D.f), img = here.firstChild;
   if (img.getAttribute('src') !== src) img.src = src; here.lastChild.textContent = y + '年' + (y <= D.e ? `・${y - D.y}歳` : ''); }
 document.querySelector('.ctx input')?.addEventListener('change', e => document.body.classList.toggle('noctx', !e.target.checked));
-let q = false; function tick() { q = false; head(); const y = innerHeight * (innerWidth <= 860 ? .55 : .4); let a = items[0]; for (const i of items) { if (i.getBoundingClientRect().top <= y) a = i; else break; } if (a) show(a); }
-addEventListener('scroll', () => { if (!q) { q = true; requestAnimationFrame(tick); } }, {passive: true}); addEventListener('resize', tick); tick();
+let q = false; function tick() { q = false; head(); const y = innerHeight * (innerWidth <= 860 ? .55 : .4); let a = items.find(i => i.offsetParent); if (!a) return; for (const i of items) { if (!i.offsetParent) continue; if (i.getBoundingClientRect().top <= y) a = i; else break; } if (a) show(a); }
+addEventListener('scroll', () => { if (!q) { q = true; requestAnimationFrame(tick); } }, {passive: true}); addEventListener('resize', tick); addEventListener('view', tick); tick();
 // 畳んだ作品は、初めて開いたときに組み立てる（数百件ある人のページを速く開くため）
 for (const d of document.querySelectorAll('.more details')) d.addEventListener('toggle', () => { const s = d.querySelector('script'); if (s) { const o = document.createElement('ol'); o.innerHTML = s.textContent; s.replaceWith(o); } });
