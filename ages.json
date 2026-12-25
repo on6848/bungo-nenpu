@@ -2511,5 +2511,20 @@
    "h": 560,
    "crop_note": "写真の上下を切り抜いた。"
   }
+ ],
+ "有島武郎": [
+  {
+   "file": "arishima-age-1915.jpg",
+   "year": 1915,
+   "age": 37,
+   "cap": "1915年3月の武郎。農科大学の退職の手続きで札幌を訪れた月",
+   "page": "https://commons.wikimedia.org/wiki/File:Arishima_Takeo.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 264,
+   "h": 336,
+   "crop_note": "立ち姿の写真から上半身を切り抜いた。"
+  }
  ]
 }

@@ -1,7 +1,7 @@
-// 地図の範囲は動かさない。読んでいる項目の土地だけを塗って示す（前の位置を覚えなくてよいように）
+// 1 枚目（日本）の範囲は動かさない。2 枚目は、読んでいる項目の移動が入るいちばん狭い範囲（東京・岩手・札幌など）に替える
 const D = JSON.parse(document.getElementById('d').textContent), now = document.querySelector('.now');
 const maps = [...document.querySelectorAll('.map')].map(el => {
-  const b = D.m[+el.dataset.m][1], m = L.map(el, {zoomSnap: .25, scrollWheelZoom: false, attributionControl: false, zoomControl: false});
+  let b = D.m[+el.dataset.m][1]; const near = D.m[+el.dataset.m][2] === 'l', m = L.map(el, {zoomSnap: .25, scrollWheelZoom: false, attributionControl: false, zoomControl: false});
   L.control.zoom({position: 'bottomright'}).addTo(m);
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {minZoom: 0, minNativeZoom: 2, maxZoom: 18}).addTo(m);
   m.setView([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2], 5);
@@ -10,15 +10,18 @@ const maps = [...document.querySelectorAll('.map')].map(el => {
   const mk = {};
   for (const p of D.p) { if (p.m != null) { mk[p.i] = mk[p.m]; continue; } const s = p.q ? 30 : p.n ? 20 : 13, h = s * (p.q ? .5 : 1.2);   // 町まで分からない場所は、点線の丸で「このあたり」を示す
     mk[p.i] = L.marker(p.g, {icon: L.divIcon({className: 'pt' + (p.n ? '' : ' t') + (p.q ? ' q' : ''), html: p.n || '', iconSize: [s, s], iconAnchor: [s / 2, h], tooltipAnchor: [0, -h]}), title: p.t + '（' + p.y + '）', alt: p.t}).addTo(m).on('click', () => { const t = document.querySelector(`[data-s="${p.i}"]`); if (t) scrollBy({top: t.getBoundingClientRect().top - line() + 20}); }); }
-  return {m, mk, fit, w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), tk: D.m[+el.dataset.m][0] === '東京'};
+  return {m, mk, fit, near, w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), at: -1, tk: D.m[+el.dataset.m][0] === '東京',
+    to(k) { if (k == null || k === this.at) return; this.at = k; b = D.l[k][1]; this.tk = D.l[k][0] === '東京'; el.previousSibling.textContent = D.l[k][0]; fit(); }};
 });
 // 移動の矢印。その項目を初めて読んだときだけ、前の住まいから今の場所まで飛ぶ。最後まで見せた項目では、次から止まった矢印を出す
 const seen = new Set(), calm = matchMedia('(prefers-reduced-motion:reduce)'), HEAD = 'M1 2 17 9 1 16 5 9z';
 const head_ = (r, s = '') => `<i style="${s}"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="rotate:${r}rad"><path d="${HEAD}"/></svg></i>`;
 const mark = (v, g, html) => L.marker(g, {interactive: false, keyboard: false, zIndexOffset: 5000, icon: L.divIcon({className: 'ah', iconSize: [0, 0], html})}).addTo(v).getElement();
-function arrow(m, v, a, b, i, last) {
-  const l = L.polyline([a, b], {color: '#1f4e79', weight: 3, interactive: false}).addTo(v), z = m.getSize();
-  const c = z.x && L.LineUtil.clipSegment(m.latLngToContainerPoint(a), m.latLngToContainerPoint(b), L.bounds([0, 0], z)); if (!c) return false;   // 地図の外から来るときは、地図の端から飛ばす
+function arrow(m, v, a, b, i, last, two) {
+  let A = m.latLngToContainerPoint(a), B = m.latLngToContainerPoint(b); const z = m.getSize(), u = A.distanceTo(B);
+  if (two && u) { const s = L.point(B.y - A.y, A.x - B.x).multiplyBy(9 / u); A = A.add(s); B = B.add(s); }   // 往復では、行きと帰りが重ならないように、それぞれ進む向きの左へずらして 2 本並べる
+  const l = L.polyline([A, B].map(p => m.containerPointToLatLng(p)), {color: '#1f4e79', weight: 3, interactive: false}).addTo(v);
+  const c = z.x && L.LineUtil.clipSegment(A, B, L.bounds([0, 0], z)); if (!c) return false;   // 地図の外から来るときは、地図の端から飛ばす
   const [p, q] = c, x = p.x - q.x, y = p.y - q.y, d = Math.hypot(x, y); if (d < 14) return false;
   const h = mark(v, m.containerPointToLatLng(q), head_(Math.atan2(-y, -x))); if (d < 40) return false;
   if (seen.has(i) || calm.matches) return true;
@@ -36,8 +39,8 @@ function hop(m, v, a, b, i, last) {
   h.lastChild.animate([{offsetDistance: '0%'}, {offsetDistance: '100%'}], o).onfinish = () => { if (last) seen.add(i); h.remove(); };
 }
 // 1 区間を、見えている全ての地図に描く
-function leg(a, b, i, last) {
-  let far = false, near; for (const {m, v} of maps) { if (!m.getContainer().offsetWidth) continue; const on = arrow(m, v, a, b, i, last); if (!m.getBounds().contains(b)) continue; if (on) far = true; else near = [m, v]; }   // 移った先が見えている地図だけで判定する
+function leg(a, b, i, last, two) {
+  let far = false, near; for (const {m, v} of maps) { if (!m.getContainer().offsetWidth) continue; const on = arrow(m, v, a, b, i, last, two); if (!m.getBounds().contains(b)) continue; if (on) far = true; else near = [m, v]; }   // 移った先が見えている地図だけで判定する
   if (!far && near) hop(...near, a, b, i, last);
 }
 // 来た元（p.f）のピンを薄く塗り、今の場所まで矢印を飛ばす。帰りがある旅（p.b）では、続けて帰りの矢印を飛ばす。通り過ぎただけの項目で飛び終わらないよう、少し留まってから始める
@@ -45,8 +48,8 @@ let pv = null, wait;
 function before(i) {
   const at = j => D.p.find(p => p.i === j), c = at(i), a = at(c.f), z = at(c.b), still = seen.has(i) || calm.matches;
   for (const {mk, v} of maps) { if (pv) mk[pv.i].getElement()?.classList.remove('pv'); v.clearLayers(); if (a) mk[a.i].getElement()?.classList.add('pv'); }
-  pv = a; clearTimeout(wait);
-  const back = () => z && leg(c.g, z.g, i, true), go = () => { if (a) leg(a.g, c.g, i, !z); if (still) back(); else if (z) wait = setTimeout(back, a ? 1500 : 0); };
+  pv = a; clearTimeout(wait); const two = !!(a && z) && String(a.g) === String(z.g);
+  const back = () => z && leg(c.g, z.g, i, true, two), go = () => { if (a) leg(a.g, c.g, i, !z, two); if (still) back(); else if (z) wait = setTimeout(back, a ? 1500 : 0); };
   if (still) go(); else wait = setTimeout(go, 300);
 }
 // 当時の区（実線）と今の区（破線）を東京の地図に重ね、名前を下に書く
@@ -62,12 +65,12 @@ function show(el) {
   if (el === cur) return; cur?.classList.remove('on'); el.classList.add('on');
   for (const {mk} of maps) { if (cur) { const o = mk[cur.dataset.s]; o.getElement()?.classList.remove('on'); o.unbindTooltip(); }
     const k = mk[el.dataset.s], p = D.p.find(p => p.i == el.dataset.s); k.getElement()?.classList.add('on'); k.bindTooltip(p.t, {permanent: true, direction: 'top', offset: [0, -2], className: 'cur'}); now.textContent = p.t + '　' + p.y; }
-  ward(D.p.find(p => p.i == el.dataset.s).w);
   // 海外の項目では、日本と東京の地図を、世界とその地域の地図に替える
-  const r = D.p.find(p => p.i == el.dataset.s).r, W = D.m.some(m => m[2] === 'w'), box = document.querySelectorAll('.mp');
-  box[0].parentNode.classList.toggle('ab', !!r); D.m.forEach((m, i) => { box[i].hidden = m[2] === 'w' ? false : r && W ? m[2] !== r : m[2] !== 'd'; });
+  const P = D.p.find(p => p.i == el.dataset.s), r = P.r, W = D.m.some(m => m[2] === 'w'), box = document.querySelectorAll('.mp');
+  box[0].parentNode.classList.toggle('ab', !!r); D.m.forEach((m, i) => { box[i].hidden = m[2] === 'w' ? false : r && W ? m[2] !== r : m[2] !== 'd' && m[2] !== 'l'; });
+  for (const x of maps) if (x.near && !r) x.to(P.l);
   for (const x of maps) if (x.m.getContainer().offsetWidth && x.m.getSize().x !== x.m.getContainer().offsetWidth) { x.m.invalidateSize({animate: false}); x.fit(); }   // 隠れていた地図は、表示した時点で大きさを合わせてから矢印を引く
-  before(+el.dataset.s); cur = el;
+  ward(P.w); before(+el.dataset.s); cur = el;
 }
 // 読んでいる年と年齢、その年までに撮られた写真を見出しの帯に出す
 const hero = document.querySelector('.hero'), here = document.querySelector('.here'), yrs = [...document.querySelectorAll('.yr')];

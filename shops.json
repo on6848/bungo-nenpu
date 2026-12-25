@@ -3036,5 +3036,102 @@
    "basis": "記念館の刊行物。番地は安城市が示す料亭川本の所在地で、当時の所在地は未確認",
    "title": "食堂「川本」に通う"
   }
+ ],
+ "有島武郎": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-matsumotoro.jpg",
+     "cap": "現在の日比谷松本楼（2014年撮影）",
+     "w": 700,
+     "h": 467,
+     "page": "https://commons.wikimedia.org/wiki/File:Hibiya_Matsumotoro_-_Hibiya_Park_-_Tokyo,_Japan_-_DSC09739.JPG",
+     "by": "Daderot",
+     "lic": "CC0",
+     "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "year": 1908,
+   "date": "1908-09-01",
+   "year_basis": "年譜の日付。",
+   "shop": "日比谷松本楼",
+   "kind": "洋食",
+   "place": "東京都千代田区日比谷公園1-2",
+   "g": [
+    35.6728,
+    139.7541
+   ],
+   "text": "神尾安子と見合いをした。翌年3月に結婚した。",
+   "still_open": true,
+   "site": "https://matsumotoro.co.jp/",
+   "src": "有島武郎年譜（山田昭夫・内田満編。増子正一『有島武郎研究』収録）",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "basis": "年譜。座標は日比谷公園1番の代表点",
+   "title": "「松本楼」で見合いをする"
+  },
+  {
+   "year_to": 1921,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1917,
+   "date": "1917-04-03",
+   "year_basis": "年譜の日付。1921年4月の滞在にも「常宿」とある。",
+   "shop": "あかまん屋",
+   "kind": "その他",
+   "place": "京都市東山区・縄手通三条下ル",
+   "g": [
+    35.0083,
+    135.7732
+   ],
+   "text": "1917年4月に初めて泊まり、京都での定宿にした。1921年4月には家族で9日まで泊まった。",
+   "still_open": null,
+   "site": "",
+   "src": "有島武郎年譜（山田昭夫・内田満編。増子正一『有島武郎研究』収録）",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "basis": "年譜。座標は縄手通三条下ルにある大黒町の代表点",
+   "title": "旅館「あかまん屋」に泊まる"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1921,
+   "date": "1921-04-21",
+   "year_basis": "年譜の日付。",
+   "shop": "花屋敷",
+   "kind": "その他",
+   "place": "京都府宇治市宇治塔川20-21",
+   "g": [
+    34.8875,
+    135.81
+   ],
+   "text": "同志社での講演の期間中に宇治で泊まった。翌日、成瀬無極らを呼んで歓談した。",
+   "still_open": true,
+   "site": "http://www.ukifune-en.co.jp/",
+   "src": "有島武郎年譜（山田昭夫・内田満編。増子正一『有島武郎研究』収録）、花やしき浮舟園「公式サイト」",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "basis": "年譜。1894年創業の旅館「花やしき浮舟園」にあたる",
+   "title": "宇治の旅館「花屋敷」に泊まる"
+  }
  ]
 }

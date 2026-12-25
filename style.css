@@ -161,3 +161,4 @@ details.when summary{cursor:pointer;color:var(--sub);width:max-content;max-width
 @media(max-width:860px){.net svg.nw{display:none}.net svg.nn{display:block}.net .nn text{font-size:11.5px}.net .nn text.k{font-size:10.5px}}
 .pt.q::before{border-radius:50%;border:2px dashed #4a5561;background:#ffffffb0;transform:none}.pt.q.on::before{background:#1f4e79b8;border-color:var(--mark)}.pt.q.pv::before{background:#b4cde2b0;border-color:#1f4e79}
 .hop{position:absolute;left:0;top:0;overflow:visible}.ah .hop path{fill:none;stroke:#1f4e79;stroke-width:3}
+.person .mp>b{max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
