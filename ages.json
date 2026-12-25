@@ -1937,5 +1937,48 @@
    "h": 280,
    "crop_note": "里見弴と並んだ写真から、右の人物を切り抜いた。"
   }
+ ],
+ "織田作之助": [
+  {
+   "file": "odasaku-age-1946.jpg",
+   "year": 1946,
+   "age": 33,
+   "cap": "銀座の酒場ルパンで",
+   "page": "https://commons.wikimedia.org/wiki/File:Oda_Sakunosuke_at_Lupin,_the_bar_in_Ginza,_Tokyo_-_1946.png",
+   "by": "林忠彦",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
+ ],
+ "横光利一": [
+  {
+   "file": "yokomitsu-age-1928.jpg",
+   "year": 1928,
+   "age": 30,
+   "cap": "30歳になる年の横光",
+   "page": "https://commons.wikimedia.org/wiki/File:Yokomitsu_Riichi.JPG",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 240,
+   "h": 305,
+   "crop_note": ""
+  },
+  {
+   "file": "yokomitsu-age-1937.jpg",
+   "year": 1937,
+   "age": 38,
+   "cap": "38歳の横光。1937年2月の撮影",
+   "page": "https://commons.wikimedia.org/wiki/File:Riichi_Yokomitsu_01.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
+  }
  ]
 }

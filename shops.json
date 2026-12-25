@@ -1976,5 +1976,209 @@
    "url": "https://arairyokan.net/bunka.htm",
    "basis": "本人の随筆と店の公式サイト"
   }
+ ],
+ "織田作之助": [
+  {
+   "year": 1936,
+   "year_to": null,
+   "date": null,
+   "year_basis": "1946年に発表した「神経」が、「もう十年も昔のこと」と書いた時期に当たる。",
+   "shop": "花屋",
+   "kind": "喫茶",
+   "place": "千日前（現・大阪市中央区千日前付近）",
+   "g": [
+    34.6676,
+    135.5044
+   ],
+   "text": "銭湯「浪花湯」の帰りに毎日のように立ち寄った。店は1945年3月の空襲で焼けた。",
+   "ate": [
+    "珈琲"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": false,
+   "site": "",
+   "photo": [],
+   "src": "織田作之助「神経」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46304.html",
+   "basis": "本人の文章"
+  },
+  {
+   "year": 1940,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「大阪発見」は『改造』1940年8月号に載った。",
+   "shop": "しる市",
+   "kind": "その他",
+   "place": "戎橋そごう横（現・大阪市中央区心斎橋筋付近）",
+   "g": [
+    34.6705,
+    135.5013
+   ],
+   "text": "25人ほどの客で混み合う店で、白味噌の汁を三杯食べた。汁のほかには飯も酒も出さない店だった。",
+   "ate": [
+    "白味噌の汁"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "織田作之助「大阪発見」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card4106.html",
+   "basis": "本人の随筆"
+  },
+  {
+   "year": 1940,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「大阪発見」は『改造』1940年8月号に載った。",
+   "shop": "めをとぜんざい",
+   "kind": "菓子",
+   "place": "法善寺（現・大阪市中央区難波一丁目）",
+   "g": [
+    34.6678,
+    135.5027
+   ],
+   "text": "大阪らしい場所を案内してほしいと頼まれると、法善寺へ連れて行った。店頭の阿多福人形を「法善寺のぬし」と呼んだ。現在の「夫婦善哉」は、1964年にのれんを引き継いだ店である。",
+   "ate": [
+    "ぜんざい"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "https://sato-res.com/meotozenzai/",
+   "photo": [],
+   "src": "織田作之助「大阪発見」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card4106.html",
+   "basis": "本人の随筆"
+  },
+  {
+   "year": 1940,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「大阪発見」は『改造』1940年8月号に載った。",
+   "shop": "正弁丹吾亭",
+   "kind": "その他",
+   "place": "法善寺（現・大阪市中央区難波一丁目）",
+   "g": [
+    34.6678,
+    135.5027
+   ],
+   "text": "法善寺で寄席を楽しんだ帰りに寄る店として挙げ、「ここの関東煮が頗るうまい」と書いた。小説「夫婦善哉」にも登場する。",
+   "ate": [
+    "関東煮"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": null,
+   "site": "",
+   "photo": [],
+   "src": "織田作之助「大阪発見」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card4106.html",
+   "basis": "本人の随筆"
+  },
+  {
+   "year": 1940,
+   "year_to": null,
+   "date": null,
+   "year_basis": "自由軒が登場する「夫婦善哉」は、『海風』1940年4月号に載った。",
+   "shop": "自由軒",
+   "kind": "洋食",
+   "place": "難波（現・大阪市中央区難波三丁目）",
+   "g": [
+    34.6664,
+    135.5024
+   ],
+   "text": "店の記録では、常連として毎日のように名物カレーを食べ、店内で「夫婦善哉」の構想を練った。作中でも、蝶子が玉子入りのライスカレーを食べる。",
+   "ate": [
+    "名物カレー"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "自由軒「難波本店 メニュー」",
+    "url": "https://www.jiyuken.co.jp/menu/index.html"
+   },
+   "menu_now": [
+    {
+     "item": "名物カレー",
+     "price": "990円",
+     "year": 2026
+    }
+   ],
+   "still_open": true,
+   "site": "https://www.jiyuken.co.jp/",
+   "photo": [
+    {
+     "file": "shop-jiyuken-curry.jpg",
+     "cap": "自由軒の名物カレー（2010年撮影）",
+     "w": 700,
+     "h": 525,
+     "page": "https://commons.wikimedia.org/wiki/File:大阪_-_自由軒_(4716239424).jpg",
+     "by": "bnhsu",
+     "lic": "CC BY-SA 2.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   ],
+   "src": "自由軒「自由軒と織田作之助」",
+   "url": "https://www.jiyuken.co.jp/history/oda.html",
+   "basis": "店の公式サイト"
+  },
+  {
+   "year": 1946,
+   "year_to": null,
+   "date": null,
+   "year_basis": "「改造」1946年12月号に載った、執筆当日の出来事",
+   "shop": "ルパン",
+   "kind": "酒場",
+   "place": "銀座（現・中央区銀座五丁目）",
+   "g": [
+    35.671,
+    139.7633
+   ],
+   "text": "太宰治、坂口安吾と小説の話をした。その夜は徹夜で原稿を書くため、酒を飲まずに珈琲を飲んだ。",
+   "ate": [
+    "珈琲"
+   ],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "still_open": true,
+   "site": "http://home.u06.itscom.net/lupin/",
+   "photo": [
+    {
+     "file": "shop-lupin-0cc1b3.jpg",
+     "w": 700,
+     "h": 467,
+     "cap": "現在のルパンのゴールデン・フィズ（2025年撮影）。太宰らが飲んだ品ではない。",
+     "page": "https://commons.wikimedia.org/wiki/File:Bar_Lupin%27s_Golden_Fizz.jpg",
+     "by": "Araisyohei",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "src": "織田作之助「可能性の文学」（青空文庫）",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
+   "basis": "本人の文章"
+  }
  ]
 }

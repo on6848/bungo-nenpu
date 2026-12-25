@@ -121,14 +121,8 @@ footer{max-width:1240px;margin:96px auto 0;padding:24px 28px 56px;color:var(--su
 .tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .tabs a:hover{color:var(--ink)}.tabs a[aria-current]{color:var(--mark);font-weight:700;border-top-color:var(--mark)}.tabs a:focus-visible{outline-offset:-3px}
 body{padding-bottom:62px}footer{margin-top:64px}
-body[data-v=people] [data-t]:not([data-t~=people]),body[data-v=trend] [data-t]:not([data-t~=trend]),body[data-v=places] [data-t]:not([data-t~=places]),body[data-v=wards] [data-t]:not([data-t~=wards]),
-body[data-v=life] [data-t]:not([data-t~=life]),body[data-v=nenpu] [data-t]:not([data-t~=nenpu]),body[data-v=homes] [data-t]:not([data-t~=homes]),body[data-v=works] [data-t]:not([data-t~=works]),body[data-v=met] [data-t]:not([data-t~=met]){display:none}
-/* 住まい・作品・交流は、年譜からその種類の項目だけを残した画面 */
-body:is([data-v=homes],[data-v=works],[data-v=met]) :is(.era-box,.gap,.yr>.ph){display:none}
-[data-v=homes] :is(.it:not(.k住,.k旅,.k生),.more),[data-v=works] .it:not(.k作,.k小),[data-v=met] :is(.it:not(.k交,.k師,.k会),.more){display:none}
-[data-v=homes] .yr:not(:has(.k住,.k旅,.k生)),[data-v=works] .yr:not(:has(.k作,.k小,.more)),[data-v=met] .yr:not(:has(.k交,.k師,.k会)){display:none}
-.none{display:none;color:var(--sub)}[data-v=works] .tl:not(:has(.k作,.k小,.more))>.none,[data-v=met] .tl:not(:has(.k交,.k師,.k会))>.none{display:block}
-:is([data-v=works],[data-v=met]) .maps{display:none}:is([data-v=works],[data-v=met]) .cols{display:block;max-width:820px}
+body[data-v=people] [data-t]:not([data-t~=people]),body[data-v=trend] [data-t]:not([data-t~=trend]),body[data-v=places] [data-t]:not([data-t~=places]),body[data-v=wards] [data-t]:not([data-t~=wards]),body:not([data-sub=o]) [data-s=o],body[data-sub=o] [data-s='']{display:none}
+.seg{display:flex;gap:28px;margin:0 0 22px;border-bottom:1px solid var(--line)}.seg a{padding:6px 2px 8px;font:700 19px/1.4 var(--serif);text-decoration:none;color:var(--sub);border-bottom:3px solid transparent;margin-bottom:-1px}.seg small{margin-left:8px;font:400 13px sans-serif}.seg a:hover{color:var(--ink)}.seg a[aria-current]{color:var(--mark);border-color:var(--mark)}.seg~div .tt{font-size:0;margin:0 0 12px}.seg~div .tt small{margin:0;font-size:13px}
 .person .maps{height:calc(100vh - 138px)}.home[data-v] main>[data-t] h2:first-child,.home .chart h2.s{margin-top:18px}.home h1{padding-top:36px}.lead{margin-bottom:28px}
 .trend p{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}.trend p[hidden]{display:none}.trend p>span{flex-basis:100%}
-@media(max-width:860px){.person .maps{height:34vh}.here:not([hidden]){display:flex}.person .top{justify-content:space-between;gap:10px;font-size:13px}.here b{font-size:16px}.here span{display:none}:is([data-v=works],[data-v=met]) .yr>h2{top:0}:is([data-v=works],[data-v=met]).person{scroll-padding-top:16px}}
+@media(max-width:860px){.person .maps{height:34vh}.here:not([hidden]){display:flex}.person .top{justify-content:space-between;gap:10px;font-size:13px}.here b{font-size:16px}}
