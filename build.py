@@ -2,9 +2,9 @@
 import json, os, re, sys, math, glob, collections, html, learn
 H = os.path.dirname(os.path.abspath(__file__)); D = os.path.expanduser(os.environ.get('BUNGO_DATA', '~/bungo-relations-data'))
 J = lambda f: json.load(open(f'{D}/{f}', encoding='utf-8')); e = lambda s: html.escape(str(s or ''))
-SLUG = dict(zip('坪内逍遥 森鷗外 夏目漱石 正岡子規 尾崎紅葉 国木田独歩 田山花袋 島崎藤村 樋口一葉 永井荷風 金田一京助 志賀直哉 北原白秋 石川啄木 萩原朔太郎 菊池寛 室生犀星 芥川龍之介 宮沢賢治 小林多喜二 太宰治 三島由紀夫 佐藤春夫 井伏鱒二 武者小路実篤 川端康成 谷崎潤一郎 正宗白鳥 徳富蘇峰 徳永直 坂口安吾 大岡昇平 安部公房 遠藤周作 大江健三郎 吉行淳之介 小林秀雄 久米正雄 井上靖 吉川英治 三好達治 幸田露伴 梶井基次郎 堀辰雄 中原中也 石川達三 泉鏡花 織田作之助 横光利一 斎藤茂吉 中島敦 高村光太郎 鈴木三重吉 里見弴'.split(),
-    'shoyo ogai soseki shiki koyo doppo katai toson ichiyo kafu kyosuke naoya hakushu takuboku sakutaro kan saisei ryunosuke kenji takiji dazai mishima sato ibuse saneatsu kawabata tanizaki hakucho soho tokunaga ango ooka abe endo oe yoshiyuki hideo kume inoue yoshikawa miyoshi rohan kajii hori chuya tatsuzo kyoka odasaku yokomitsu mokichi atsushi kotaro miekichi ton'.split()))
-KANA = dict(zip(SLUG, 'つぼうち しょうよう,もり おうがい,なつめ そうせき,まさおか しき,おざき こうよう,くにきだ どっぽ,たやま かたい,しまざき とうそん,ひぐち いちよう,ながい かふう,きんだいち きょうすけ,しが なおや,きたはら はくしゅう,いしかわ たくぼく,はぎわら さくたろう,きくち かん,むろう さいせい,あくたがわ りゅうのすけ,みやざわ けんじ,こばやし たきじ,だざい おさむ,みしま ゆきお,さとう はるお,いぶせ ますじ,むしゃのこうじ さねあつ,かわばた やすなり,たにざき じゅんいちろう,まさむね はくちょう,とくとみ そほう,とくなが すなお,さかぐち あんご,おおおか しょうへい,あべ こうぼう,えんどう しゅうさく,おおえ けんざぶろう,よしゆき じゅんのすけ,こばやし ひでお,くめ まさお,いのうえ やすし,よしかわ えいじ,みよし たつじ,こうだ ろはん,かじい もとじろう,ほり たつお,なかはら ちゅうや,いしかわ たつぞう,いずみ きょうか,おだ さくのすけ,よこみつ りいち,さいとう もきち,なかじま あつし,たかむら こうたろう,すずき みえきち,さとみ とん'.split(',')))
+SLUG = dict(zip('坪内逍遥 森鷗外 夏目漱石 正岡子規 尾崎紅葉 国木田独歩 田山花袋 島崎藤村 樋口一葉 永井荷風 金田一京助 志賀直哉 北原白秋 石川啄木 萩原朔太郎 菊池寛 室生犀星 芥川龍之介 宮沢賢治 小林多喜二 太宰治 三島由紀夫 佐藤春夫 井伏鱒二 武者小路実篤 川端康成 谷崎潤一郎 正宗白鳥 徳富蘇峰 徳永直 坂口安吾 大岡昇平 安部公房 遠藤周作 大江健三郎 吉行淳之介 小林秀雄 久米正雄 井上靖 吉川英治 三好達治 幸田露伴 梶井基次郎 堀辰雄 中原中也 石川達三 泉鏡花 織田作之助 横光利一 斎藤茂吉 中島敦 高村光太郎 鈴木三重吉 里見弴 檀一雄'.split(),
+    'shoyo ogai soseki shiki koyo doppo katai toson ichiyo kafu kyosuke naoya hakushu takuboku sakutaro kan saisei ryunosuke kenji takiji dazai mishima sato ibuse saneatsu kawabata tanizaki hakucho soho tokunaga ango ooka abe endo oe yoshiyuki hideo kume inoue yoshikawa miyoshi rohan kajii hori chuya tatsuzo kyoka odasaku yokomitsu mokichi atsushi kotaro miekichi ton dan'.split()))
+KANA = dict(zip(SLUG, 'つぼうち しょうよう,もり おうがい,なつめ そうせき,まさおか しき,おざき こうよう,くにきだ どっぽ,たやま かたい,しまざき とうそん,ひぐち いちよう,ながい かふう,きんだいち きょうすけ,しが なおや,きたはら はくしゅう,いしかわ たくぼく,はぎわら さくたろう,きくち かん,むろう さいせい,あくたがわ りゅうのすけ,みやざわ けんじ,こばやし たきじ,だざい おさむ,みしま ゆきお,さとう はるお,いぶせ ますじ,むしゃのこうじ さねあつ,かわばた やすなり,たにざき じゅんいちろう,まさむね はくちょう,とくとみ そほう,とくなが すなお,さかぐち あんご,おおおか しょうへい,あべ こうぼう,えんどう しゅうさく,おおえ けんざぶろう,よしゆき じゅんのすけ,こばやし ひでお,くめ まさお,いのうえ やすし,よしかわ えいじ,みよし たつじ,こうだ ろはん,かじい もとじろう,ほり たつお,なかはら ちゅうや,いしかわ たつぞう,いずみ きょうか,おだ さくのすけ,よこみつ りいち,さいとう もきち,なかじま あつし,たかむら こうたろう,すずき みえきち,さとみ とん,だん かずお'.split(',')))
 R = J('bungo-residences-v2.json'); P = {p['name']: [s for s in p['stays'] if s['start'] is not None] for p in R['people']}; NAMES = list(P)
 A, B, C, DD, E_, HH = (J(f'relations/{k}.json') for k in 'ABCDEH')
 W = [w for f in sorted(glob.glob(f'{D}/relations/F-*.json')) for w in json.load(open(f, encoding='utf-8'))['works']]
@@ -127,7 +127,7 @@ def events(n):
         t = same_town(n, s); x = ''; h_ = heading(n, s)
         if t: x = f'<div class="when"><b>{e(place(s))}で過ごした文豪</b><dl>' + ''.join(f'<div{" class=co" if k == WHEN[0] else ""}><dt>{e(n) + {WHEN[0]: "と同じ時期", WHEN[1]: "より前", WHEN[2]: "以降"}[k]}</dt><dd>' + ''.join(f'<span>{link(m)}<small>{years(U)}</small></span>' for m, U in v) + '</dd></div>' for k, v in ((k, t[k]) for k in WHEN if k in t)) + '</dl></div>'
         flag = '<span class="flag">出典未確認</span>' if '利用者提供' in (s.get('confidence') or '') else ''; d = stay_dt(s, 'start')
-        a = extra(s.get('start_note')) if abs(s['start'] - life(n)[0]) > .003 else ''; det = clean(s.get('detail')); a = '' if a.endswith('まで') or re.match('は|に居|過ぎ|ごろ|.*の次$', a) or len(a) < 3 or a in ('この春', 'この夏', 'この秋', 'この冬', '建てる') else a
+        a = extra(s.get('start_note')) if abs(s['start'] - life(n)[0]) > .003 else ''; det = clean(s.get('detail')); a = '' if a.endswith('まで') or re.match('は|に居|過ぎ|ごろ|.*の次$', a) or len(a) < 3 or a in ('この春', 'この夏', 'この秋', 'この冬', '建てる', 'この年から') else a
         if s['kind'] == '居住':
             det = FACTS.get(f'住|{n}|{s["start"]}', {}).get('text') or noschool(n, det); det = moved(n, s, h_, det)
             if re.search('入学|卒業|転校|編入|採用|退職', a) and '推薦' not in a and any(abs(fy(z) - s['start']) < .35 for _, m in member(n) for z in (m['from'], m.get('to')) if z): a = ''   # 学校・勤め先の項目に書いてある
@@ -182,9 +182,13 @@ def events(n):
     at = {}; nx = None   # 月の分からない住まいは年の終わりに並ぶので、同じ年に次の住まいの日付があれば、その直前に置く
     for x in sorted((x for x in ev if x[1] == '住'), key=lambda x: -P[n][x[5]]['start']):
         k = key(x[0])
-        if not x[0][1] and nx and nx[0] == k[0] and nx[1] < 13: k = (nx[0], nx[1], nx[2] - .5)
+        if nx and nx[0] == k[0] and nx[1] < 13 and k > nx: k = (nx[0], nx[1], nx[2] - .5)   # 季節しか分からない住まいも同じ
         at[x[5]] = nx = k
-    return sorted(ev, key=lambda x: at[x[5]] if x[1] == '住' else (x[0][0], 13, -1) if not x[0][1] and x[2].endswith('を卒業') else key(x[0]))   # 月の分からない卒業は、同じ年の入学より前
+    for x in ev:   # 始まりの月が分からず終わりの月が分かる旅行は、その後の住まいの直前に置く
+        if x[1] == '旅' and not x[0][1] and x[5] is not None and P[n][x[5]].get('end') and stay_dt(P[n][x[5]], 'end')[1]:
+            u = [at[i] for i in at if P[n][i]['kind'] == '居住' and int(P[n][i]['start']) == x[0][0] and P[n][i]['start'] >= P[n][x[5]]['end'] - .01]
+            if u and min(u)[1] < 13: at[x[5]] = (min(u)[0], min(u)[1], min(u)[2] - .3)
+    return sorted(ev, key=lambda x: at[x[5]] if x[1] in '住旅' and x[5] in at else (x[0][0], 13, -1) if not x[0][1] and x[2].endswith('を卒業') else key(x[0]))   # 月の分からない卒業は、同じ年の入学より前
 def shop(x):   # 店の項目の題：食べた品か飲んだ品があれば、それを書く
     a = [t for t in x['ate'] if not re.search('酒|ビール|ウイスキー|アブサン|シャンパン', t)]
     k = {'洋食': '洋食店', '菓子': '菓子店', 'うなぎ': 'うなぎ店', 'そば': 'そば店', '喫茶': '喫茶店', 'その他': ''}.get(x['kind'], x['kind']); s = f'{k}「{x["shop"]}」' if k else x['shop']
@@ -459,12 +463,12 @@ TREND = [
  ('新感覚派', 1924.75, 1924.75, 1927.4, 1927.4, '川端康成 横光利一', '雑誌『文芸時代』の創刊（1924年10月）から終刊（1927年5月）まで。横光利一・川端康成ら', KB + '文芸時代'),
  ('新興芸術派', 1929, 1929, 1931, 1931, '川端康成 井伏鱒二', '十三人倶楽部（1929年）と新興芸術派倶楽部（1930年）', KB + '新興芸術派'),
  ('四季派', 1934.75, 1934.75, 1944.5, 1944.5, '三好達治 堀辰雄 中原中也', '第2次『四季』の創刊（1934年10月）から終刊（1944年6月）まで。編集は三好達治・丸山薫・堀辰雄', KB + '四季-72528'),
- ('日本浪曼派', 1935.17, 1935.17, 1938.67, 1938.67, '太宰治', '雑誌『日本浪曼派』の創刊（1935年3月）から廃刊（1938年8月）まで', KB + '日本浪曼派'),
- ('無頼派', 1946, 1946, 1950, 1951, '太宰治 坂口安吾 織田作之助', '太平洋戦争の終結（1945年8月）後、1946年から1949〜50年にかけて', KB + '無頼派'),
+ ('日本浪曼派', 1935.17, 1935.17, 1938.67, 1938.67, '太宰治 檀一雄', '雑誌『日本浪曼派』の創刊（1935年3月）から廃刊（1938年8月）まで', KB + '日本浪曼派'),
+ ('無頼派', 1946, 1946, 1950, 1951, '太宰治 坂口安吾 織田作之助 檀一雄', '太平洋戦争の終結（1945年8月）後、1946年から1949〜50年にかけて', KB + '無頼派'),
  ('戦後派', 1946, 1946, 1951, 1951, '三島由紀夫 大岡昇平 安部公房', '太平洋戦争の終結（1945年8月）後、1946年から1950年頃までに登場した新人', KB + '戦後派文学'),
  ('第三の新人', 1950, 1953, 1956, 1956, '遠藤周作 吉行淳之介', '昭和20年代後半に登場。安岡章太郎・吉行淳之介ら。名は1953年1月の評論から', KB + '第三の新人')]
 GROUPS = [('写実主義', '坪内逍遥 尾崎紅葉 幸田露伴'), ('浪漫主義', '森鷗外 樋口一葉 泉鏡花 石川啄木'), ('写生（俳句・短歌の革新）', '正岡子規 斎藤茂吉'), ('余裕派・高踏派', '夏目漱石 鈴木三重吉'), ('自然主義', '国木田独歩 田山花袋 島崎藤村 正宗白鳥'), ('耽美派', '永井荷風 谷崎潤一郎 北原白秋 佐藤春夫'),
-          ('白樺派', '志賀直哉 武者小路実篤 里見弴'), ('新現実主義・新思潮派', '菊池寛 久米正雄 芥川龍之介'), ('口語自由詩', '高村光太郎 室生犀星 萩原朔太郎'), ('新感覚派', '川端康成 横光利一'), ('新興芸術派', '井伏鱒二'), ('四季派', '三好達治 堀辰雄 中原中也'), ('プロレタリア文学', '小林多喜二 徳永直'), ('無頼派', '太宰治 坂口安吾 織田作之助'), ('戦後派', '大岡昇平 三島由紀夫 安部公房'), ('第三の新人', '遠藤周作 吉行淳之介'), ('上の潮流に含まれない人', '徳富蘇峰 金田一京助 宮沢賢治 梶井基次郎 小林秀雄 吉川英治 石川達三 井上靖 中島敦 大江健三郎')]
+          ('白樺派', '志賀直哉 武者小路実篤 里見弴'), ('新現実主義・新思潮派', '菊池寛 久米正雄 芥川龍之介'), ('口語自由詩', '高村光太郎 室生犀星 萩原朔太郎'), ('新感覚派', '川端康成 横光利一'), ('新興芸術派', '井伏鱒二'), ('四季派', '三好達治 堀辰雄 中原中也'), ('プロレタリア文学', '小林多喜二 徳永直'), ('無頼派', '太宰治 坂口安吾 織田作之助 檀一雄'), ('戦後派', '大岡昇平 三島由紀夫 安部公房'), ('第三の新人', '遠藤周作 吉行淳之介'), ('上の潮流に含まれない人', '徳富蘇峰 金田一京助 宮沢賢治 梶井基次郎 小林秀雄 吉川英治 石川達三 井上靖 中島敦 大江健三郎')]
 def index():
     lo, hi = 1855, 2025; X = lambda t: (t - lo) / (hi - lo) * 100; row = ''; tr = ''
     for k, (t, a, a1, b1, b, who, why, u) in enumerate(TREND):
