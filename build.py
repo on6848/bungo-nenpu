@@ -462,9 +462,9 @@ def kuten(h):
         i = re.search(r'(?:<span class="flag">[^<]*</span>|<a [^>]*>出典</a>|</?small>|</span>)*$', m[2]).start(); t = html.unescape(re.sub('<[^>]+>', '', m[2][:i])).strip()
         return m[0] if 'plot' in m[1] or '。' not in t or t[-1] in '。！？' else m[1] + m[2][:i] + '。' + m[2][i:] + '</p>'
     return re.sub(r'(<p(?: [^>]*)?>)((?:(?!</p>).)*)</p>', f, h, flags=re.S)
-TAB = {'文豪': ICON['会'], '潮流': '<path d="M3 6h9M7 12h10M12 18h9" stroke-width="3.500"/>', '場所': '<path d="M12 21c-5-6-7-9-7-12a7 7 0 0 1 14 0c0 3-2 6-7 12z"/><circle cx="12" cy="9" r="2.500"/>', '昔の区': '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>'}
+TAB = {'文豪': ICON['会'], '潮流': '<path d="M3 6h9M7 12h10M12 18h9" stroke-width="3.500"/>', '場所': '<path d="M12 21c-5-6-7-9-7-12a7 7 0 0 1 14 0c0 3-2 6-7 12z"/><circle cx="12" cy="9" r="2.500"/>', '豆知識': '<path d="M9 18h6M10 21h4M8.500 14.500a6 6 0 1 1 7 0c-.6.5-1 1.200-1 2v1.500h-5V16.500c0-.8-.4-1.500-1-2z"/>'}
 def tabs(r=''):   # どのページでも同じ 4 つを画面の下に固定するメニュー。r は人物のページから入口への道
-    return '<nav class="tabs" aria-label="画面の切り替え">' + ''.join(f'<a href="{r}#{i}"{" aria-current=true" if r and i == "people" else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{TAB[t]}</svg>{t}</a>' for i, t in (('people', '文豪'), ('trend', '潮流'), ('places', '場所'), ('wards', '昔の区'))) + '</nav>'
+    return '<nav class="tabs" aria-label="画面の切り替え">' + ''.join(f'<a href="{r}#{i}"{" aria-current=true" if r and i == "people" else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{TAB[t]}</svg>{t}</a>' for i, t in (('people', '文豪'), ('trend', '潮流'), ('places', '場所'), ('wards', '豆知識'))) + '</nav>'
 NOTE = {k: v for k, v in extra_json('notes-people.json').items() if k not in SLUG}   # 一覧にいない人物の説明 {名前: {text, src, url}}
 NOTE_RE = re.compile('|'.join(map(re.escape, sorted(NOTE, key=len, reverse=True))) or '(?!)')
 def gloss(h):
@@ -633,7 +633,7 @@ def wardmap():
         cen = [p for k in C15 for p in O[k + '区']['g'][0]]
         box = f'<path class="cb" d="{path([[[max(p[0] for p in cen), min(p[1] for p in cen)], [max(p[0] for p in cen), max(p[1] for p in cen)], [min(p[0] for p in cen), max(p[1] for p in cen)], [min(p[0] for p in cen), min(p[1] for p in cen)]]])}"/>' if small else ''
         return f'<figure{" class=sm" if small else ""}><figcaption>{t}</figcaption><svg viewBox="-6 -6 712 {ht + 12:.0f}" role="img" aria-label="{t}の昔の区と今の区"><g class="o">{"".join(f"<path d=\"{path(O[k]["g"])}\"/>" for k in ks)}</g><g class="w">{"".join(f"<path d=\"{path(v["g"])}\"/>" for v in N.values())}</g>{box}{lb}</svg></figure>'
-    return '<h2>昔の区と今の区</h2><p class="wk"><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="o"/></svg>1932〜1947年の35区</span><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="w"/></svg>今の23区</span><span class="n">灰色の文字：名前が変わった区の今の名前</span></p><div class="wards">' + fig([k + '区' for k in C15], '中心部（1878年からの15区）', False) + fig(list(O), '全体（1932年に20区を加えた範囲）', True) + '</div>' if WARDS else ''
+    return '<p class="wk"><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="o"/></svg>1932〜1947年の35区</span><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="w"/></svg>今の23区</span><span class="n">灰色の文字：名前が変わった区の今の名前</span></p><div class="wards">' + fig([k + '区' for k in C15], '中心部（1878年からの15区）', False) + fig(list(O), '全体（1932年に20区を加えた範囲）', True) + '</div>' if WARDS else ''
 def test():
     g = lambda k, a, z, p='日': {'kind': k, 'start': a, 'end': z, 'start_precision': p, 'end_precision': p, 'town_lat': 35, 'town_lon': 139}
     assert legs([g('居住', 0, 9), g('旅行・滞在', 1, 2), g('旅行・滞在', 2, 3), g('旅行・滞在', 5, 5.1), g('居住', 9, 20), g('旅行・滞在', 19, 20)]) == {0: (None, None), 1: (0, None), 2: (1, 0), 3: (0, 0), 4: (0, None), 5: (4, None)}
