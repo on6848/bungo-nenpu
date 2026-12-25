@@ -2358,6 +2358,20 @@
    "url": "https://www.city.bunkyo.lg.jp/b014/p005249.html"
   },
   {
+   "date": "1878",
+   "title": "麹町区・神田区の設置",
+   "text": "郡区町村編制法により東京に15区が置かれ、麹町区と神田区も生まれた。",
+   "areas": [
+    "麹町",
+    "神田"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "文京区「文京区の歴史」",
+   "url": "https://www.city.bunkyo.lg.jp/b014/p005249.html"
+  },
+  {
    "date": "1882",
    "title": "上野の博物館と動物園の開館",
    "text": "上野公園に博物館が開館し、付属の施設として日本最初の動物園も開園した。",
@@ -2461,6 +2475,19 @@
    "countries": [],
    "src": "三井住友トラスト不動産「このまちアーカイブス」",
    "url": "https://smtrc.jp/town-archives/city/kanda/p06.html"
+  },
+  {
+   "date": "1886",
+   "title": "青山練兵場の設置",
+   "text": "日比谷の練兵場が青山へ移転し、陸軍の青山練兵場となった。",
+   "areas": [
+    "赤坂"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/azabu/p05.html"
   },
   {
    "date": "1887",
@@ -2714,6 +2741,19 @@
    "url": "https://smtrc.jp/town-archives/city/kanda/p03.html"
   },
   {
+   "date": "1891",
+   "title": "陸軍大学校の青山移転",
+   "text": "陸軍大学校が赤坂区の青山北町へ移転した。",
+   "areas": [
+    "赤坂"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/azabu/p05.html"
+  },
+  {
    "date": "1894",
    "title": "牛込駅・四ツ谷駅の開業",
    "text": "甲武鉄道の新宿・牛込間が開通し、牛込駅と四ツ谷駅が開業した。",
@@ -2898,6 +2938,19 @@
    "url": "https://smtrc.jp/town-archives/city/kanda/p03.html"
   },
   {
+   "date": "1904",
+   "title": "青山への路面電車の開通",
+   "text": "三宅坂と青山四丁目を結ぶ路面電車が開業した。",
+   "areas": [
+    "赤坂"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/azabu/p06.html"
+  },
+  {
    "date": "1906",
    "title": "原宿駅の開業",
    "text": "日本鉄道の山手線に原宿駅が開業した。",
@@ -3033,6 +3086,20 @@
    "url": "https://smtrc.jp/town-archives/city/kamakura/p03.html"
   },
   {
+   "date": "1910",
+   "title": "豊多摩監獄の開設",
+   "text": "市谷監獄が豊多摩郡野方村へ移転し、のちに豊多摩刑務所となって思想犯も収容した。",
+   "areas": [
+    "中野",
+    "新井（中野）"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/yotsuya/p04.html"
+  },
+  {
    "date": "1911",
    "title": "日本橋の架け替え",
    "text": "日本橋川に、現在も残る石造りの日本橋が架けられた。",
@@ -3119,6 +3186,20 @@
     "世田谷新町",
     "世田谷",
     "麻布"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/sangenjaya/p02.html"
+  },
+  {
+   "date": "1913",
+   "title": "新町住宅地の分譲",
+   "text": "玉川電気鉄道の沿線で、関東で最初の郊外住宅地とされる新町住宅地が分譲された。",
+   "areas": [
+    "世田谷新町",
+    "経堂"
    ],
    "place_names": [],
    "prefs": [],
@@ -3220,6 +3301,20 @@
    "countries": [],
    "src": "三井住友トラスト不動産「このまちアーカイブス」",
    "url": "https://smtrc.jp/town-archives/city/omori/p02.html"
+  },
+  {
+   "date": "1922",
+   "title": "高円寺駅・阿佐ケ谷駅の開業",
+   "text": "中央線の中野・荻窪間に、高円寺駅と阿佐ケ谷駅などが設けられた。",
+   "areas": [
+    "高円寺",
+    "成田東"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/ogikubo/p03.html"
   },
   {
    "date": "1923",
@@ -3421,6 +3516,21 @@
    "url": "https://smtrc.jp/town-archives/city/kamakura/p06.html"
   },
   {
+   "date": "1923-09",
+   "title": "本所での関東大震災",
+   "text": "陸軍被服廠の跡地に避難した約4万人の住民を火災が襲い、多数が死亡した。",
+   "areas": [
+    "本所",
+    "向島",
+    "浅草"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/honjo/p07.html"
+  },
+  {
    "date": "1924",
    "title": "東京天文台の三鷹移転",
    "text": "麻布の東京天文台が、市街地の明かりを避けて三鷹へ移転した。",
@@ -3539,6 +3649,20 @@
    "countries": [],
    "src": "三井住友トラスト不動産「このまちアーカイブス」",
    "url": "https://smtrc.jp/town-archives/city/setagaya/p03.html"
+  },
+  {
+   "date": "1926",
+   "title": "明治神宮外苑の完成",
+   "text": "青山練兵場の跡地に明治神宮外苑が完成し、神宮球場も開場した。",
+   "areas": [
+    "赤坂",
+    "四谷"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/yotsuya/p09.html"
   },
   {
    "date": "1927",
@@ -3730,6 +3854,20 @@
    "url": "https://smtrc.jp/town-archives/city/honjo/p07.html"
   },
   {
+   "date": "1931",
+   "title": "羽田の東京飛行場の開設",
+   "text": "逓信省が、立川にあった東京飛行場を羽田の埋立地へ移した。",
+   "areas": [
+    "蒲田",
+    "大森"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/omori/p05.html"
+  },
+  {
    "date": "1932",
    "title": "向島区の成立",
    "text": "寺島・隅田・吾嬬の3町が東京市に編入され、向島区が置かれた。",
@@ -3754,6 +3892,83 @@
    "countries": [],
    "src": "三井住友トラスト不動産「このまちアーカイブス」",
    "url": "https://smtrc.jp/town-archives/city/nihombashi/p05.html"
+  },
+  {
+   "date": "1932",
+   "title": "大東京市の成立と周辺の町村の編入",
+   "text": "隣接する5郡82町村が東京市に編入され、新しい20区を加えて35区となった。",
+   "areas": [
+    "世田谷",
+    "下北沢",
+    "経堂",
+    "松原",
+    "上野毛",
+    "世田谷新町",
+    "奥沢",
+    "渋谷",
+    "代々木",
+    "原宿",
+    "天沼",
+    "成田東",
+    "高円寺",
+    "田端",
+    "雑司ヶ谷",
+    "池袋",
+    "巣鴨",
+    "長崎",
+    "目黒",
+    "上目黒",
+    "中目黒",
+    "駒場",
+    "中野",
+    "新井（中野）",
+    "小岩",
+    "葛飾",
+    "千住",
+    "大井",
+    "北品川",
+    "戸越",
+    "田園調布",
+    "石神井"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/shibuya/p06.html"
+  },
+  {
+   "date": "1932-10",
+   "title": "大森区・蒲田区の成立",
+   "text": "馬込・大森などの5町が大森区、蒲田・羽田などの4町が蒲田区として東京市に編入された。",
+   "areas": [
+    "大森",
+    "馬込",
+    "蒲田",
+    "洗足（南千束）",
+    "田園調布"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "大田区「大田区のプロフィール」",
+   "url": "https://www.city.ota.tokyo.jp/kuseijoho/info/oota_profile.html"
+  },
+  {
+   "date": "1932-10",
+   "title": "淀橋区の成立",
+   "text": "淀橋・大久保・戸塚・落合の4町が東京市に編入され、淀橋区が置かれた。",
+   "areas": [
+    "大久保",
+    "新宿",
+    "落合",
+    "柏木"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "新宿区「新宿区について」",
+   "url": "https://www.city.shinjuku.lg.jp/kanko/file02_00002.html"
   },
   {
    "date": "1933",
@@ -3934,6 +4149,19 @@
    "url": "https://smtrc.jp/town-archives/city/ogikubo/p04.html"
   },
   {
+   "date": "1937",
+   "title": "桜の映画撮影所の開設",
+   "text": "現在の桜三丁目に東京発声映画の撮影所が設けられ、のちに東宝などの撮影所として使われた。",
+   "areas": [
+    "経堂"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/setagaya/p06.html"
+  },
+  {
    "date": "1939-11-03",
    "title": "鎌倉市の成立",
    "text": "鎌倉町と腰越町が合併し、市制を施行して鎌倉市となった。",
@@ -3945,6 +4173,21 @@
    "countries": [],
    "src": "鎌倉市「都市マスタープラン 鎌倉のあゆみ」",
    "url": "https://www.city.kamakura.kanagawa.jp/keiki/documents/masterplan-ayumi.pdf"
+  },
+  {
+   "date": "1940",
+   "title": "馬事公苑の開苑",
+   "text": "日本競馬会が、馬術の訓練と競技のための馬事公苑を世田谷に開いた。",
+   "areas": [
+    "経堂",
+    "世田谷新町",
+    "世田谷"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/setagaya/p03.html"
   },
   {
    "date": "1941",
@@ -4161,6 +4404,37 @@
    "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kanto_12.html"
   },
   {
+   "date": "1945-04-13",
+   "title": "田端・滝野川の空襲",
+   "text": "アメリカ軍の爆撃で滝野川区と王子区の市街地が焼けた。",
+   "areas": [
+    "田端"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "総務省「国内各都市の戦災の状況」",
+   "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kanto_16.html"
+  },
+  {
+   "date": "1945-05",
+   "title": "四谷・牛込の空襲",
+   "text": "5月から8月の空襲で新宿駅の周辺、四谷、神楽坂が焼け、3区の戸数の約9割が失われた。",
+   "areas": [
+    "牛込・早稲田",
+    "四谷",
+    "大久保",
+    "新宿",
+    "落合",
+    "柏木"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "新宿区「新宿区について」",
+   "url": "https://www.city.shinjuku.lg.jp/kanko/file02_00002.html"
+  },
+  {
    "date": "1945-05-24",
    "title": "大井・北品川の空襲",
    "text": "5月24日の空襲で品川区と荏原区の市街地が焼けた。",
@@ -4173,6 +4447,21 @@
    "countries": [],
    "src": "総務省「国内各都市の戦災の状況」",
    "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kanto_13.html"
+  },
+  {
+   "date": "1945-05-25",
+   "title": "目黒の空襲",
+   "text": "5月25日夜の空襲で、中目黒・上目黒・駒場などを中心に目黒区内の5087戸が全焼した。",
+   "areas": [
+    "目黒",
+    "上目黒",
+    "駒場"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "総務省「国内各都市の戦災の状況」",
+   "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kanto_14.html"
   },
   {
    "date": "1945-06-18",
@@ -4258,6 +4547,19 @@
    "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/tokai_04.html"
   },
   {
+   "date": "1945-07-24",
+   "title": "新宮の空襲",
+   "text": "爆撃で新宮高等女学校などが被災し、50人が死亡した。",
+   "areas": [],
+   "place_names": [
+    "新宮"
+   ],
+   "prefs": [],
+   "countries": [],
+   "src": "総務省「国内各都市の戦災の状況」",
+   "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kinki_16.html"
+  },
+  {
    "date": "1945-07-26",
    "title": "松山の空襲",
    "text": "深夜の空襲で松山の市街地の多くが焼け、松山城の一部も焼失した。",
@@ -4282,6 +4584,34 @@
    "countries": [],
    "src": "総務省「国内各都市の戦災の状況」",
    "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/shinetsu_01.html"
+  },
+  {
+   "date": "1945-08",
+   "title": "芦屋・西宮の空襲",
+   "text": "8月5日深夜から6日の空襲で、芦屋と西宮の市街地が焼けた。",
+   "areas": [],
+   "place_names": [
+    "芦屋（打出）",
+    "西宮",
+    "西宮（夙川）"
+   ],
+   "prefs": [],
+   "countries": [],
+   "src": "総務省「国内各都市の戦災の状況」",
+   "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kinki_12.html"
+  },
+  {
+   "date": "1945-08-06",
+   "title": "芦屋の空襲",
+   "text": "8月5日深夜からの空襲で芦屋の市街地が焼けた。",
+   "areas": [],
+   "place_names": [
+    "芦屋（打出）"
+   ],
+   "prefs": [],
+   "countries": [],
+   "src": "総務省「国内各都市の戦災の状況」",
+   "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/situation/state/kinki_12.html"
   },
   {
    "date": "1945-08-08",
@@ -4382,6 +4712,34 @@
    "url": "https://smtrc.jp/town-archives/city/honjo/p07.html"
   },
   {
+   "date": "1947",
+   "title": "港区の成立",
+   "text": "芝・麻布・赤坂の3区が合併し、港区が発足した。",
+   "areas": [
+    "芝",
+    "麻布",
+    "赤坂"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "コトバンク「港区」",
+   "url": "https://kotobank.jp/word/%E6%B8%AF%E5%8C%BA-139098"
+  },
+  {
+   "date": "1947",
+   "title": "北区の成立",
+   "text": "滝野川区と王子区が合併し、北区が発足した。",
+   "areas": [
+    "田端"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "コトバンク「北区」",
+   "url": "https://kotobank.jp/word/%E5%8C%97%E5%8C%BA-50781"
+  },
+  {
    "date": "1947-03-15",
    "title": "文京区の成立",
    "text": "本郷区と小石川区が合併し、文京区が発足した。",
@@ -4396,6 +4754,41 @@
    "countries": [],
    "src": "文京区「戦後の復興と新しいまちづくり」",
    "url": "https://www.city.bunkyo.lg.jp/b014/p005250.html"
+  },
+  {
+   "date": "1947-03-15",
+   "title": "大田区の成立",
+   "text": "大森区と蒲田区が合併し、1字ずつを取った大田区が発足した。",
+   "areas": [
+    "大森",
+    "馬込",
+    "蒲田",
+    "洗足（南千束）",
+    "田園調布"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "大田区「大田区のプロフィール」",
+   "url": "https://www.city.ota.tokyo.jp/kuseijoho/info/oota_profile.html"
+  },
+  {
+   "date": "1947-03-15",
+   "title": "新宿区の成立",
+   "text": "四谷・牛込・淀橋の3区が合併し、新宿区が発足した。",
+   "areas": [
+    "牛込・早稲田",
+    "四谷",
+    "大久保",
+    "新宿",
+    "落合",
+    "柏木"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "新宿区「新宿区について」",
+   "url": "https://www.city.shinjuku.lg.jp/kanko/file02_00002.html"
   },
   {
    "date": "1948",
@@ -4476,6 +4869,20 @@
    "url": "https://smtrc.jp/town-archives/city/chitosekarasuyama/p04.html"
   },
   {
+   "date": "1954",
+   "title": "阿佐谷七夕まつりの開始",
+   "text": "阿佐ケ谷駅前の商店街で、毎年8月に行われる七夕まつりが始まった。",
+   "areas": [
+    "成田東",
+    "天沼"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/ogikubo/p03.html"
+  },
+  {
    "date": "1955",
    "title": "和敬塾の創設",
    "text": "関口台の細川家の屋敷跡の一部に、地方出身の学生のための寮の和敬塾が設けられた。",
@@ -4541,6 +4948,20 @@
    "url": "https://kotobank.jp/word/%E7%94%BA%E7%94%B0%E5%B8%82-136410"
   },
   {
+   "date": "1958",
+   "title": "国立競技場の完成",
+   "text": "明治神宮外苑競技場の跡地に国立競技場が完成し、アジア競技大会の会場となった。",
+   "areas": [
+    "赤坂",
+    "四谷"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/yotsuya/p09.html"
+  },
+  {
    "date": "1958-12",
    "title": "東京タワーの完成",
    "text": "芝公園に、関東の広域へ電波を送る高さ333メートルの東京タワーが完成した。",
@@ -4594,6 +5015,22 @@
    "url": "https://smtrc.jp/town-archives/city/shiba/p08.html"
   },
   {
+   "date": "1964",
+   "title": "駒沢オリンピック公園の開園",
+   "text": "東京オリンピックの第二会場の跡地に、駒沢オリンピック公園が開園した。",
+   "areas": [
+    "世田谷新町",
+    "経堂",
+    "目黒",
+    "上野毛"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/sangenjaya/p03.html"
+  },
+  {
    "date": "1965",
    "title": "仙川の白百合女子大学の開校",
    "text": "仙川の薬用植物園の跡地の一部に、白百合女子大学が開校した。",
@@ -4620,6 +5057,22 @@
    "countries": [],
    "src": "三井住友トラスト不動産「このまちアーカイブス」",
    "url": "https://smtrc.jp/town-archives/city/shibuya/p05.html"
+  },
+  {
+   "date": "1969",
+   "title": "玉電の廃止",
+   "text": "渋谷と二子玉川を結ぶ玉電の本線が廃止され、支線は世田谷線として残った。",
+   "areas": [
+    "世田谷",
+    "経堂",
+    "世田谷新町",
+    "上野毛"
+   ],
+   "place_names": [],
+   "prefs": [],
+   "countries": [],
+   "src": "三井住友トラスト不動産「このまちアーカイブス」",
+   "url": "https://smtrc.jp/town-archives/city/setagaya/p03.html"
   },
   {
    "date": "1970",
