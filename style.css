@@ -160,4 +160,4 @@ details.when summary{cursor:pointer;color:var(--sub);width:max-content;max-width
 .net a:hover text:not(.k){text-decoration:underline}.net a:focus-visible{outline:2px solid var(--mark)}.net .dim line:not(.h){opacity:.12}.net .dim line.o.h{stroke:#1f4e79;stroke-width:1.6}.net .dim a:not(.h){opacity:.3}
 @media(max-width:860px){.net svg.nw{display:none}.net svg.nn{display:block}.net .nn text{font-size:11.5px}.net .nn text.k{font-size:10.5px}}
 .pt.q::before{border-radius:50%;border:2px dashed #4a5561;background:#ffffffb0;transform:none}.pt.q.on::before{background:#1f4e79b8;border-color:var(--mark)}.pt.q.pv::before{background:#b4cde2b0;border-color:#1f4e79}
-.rp i{position:absolute;left:-32px;top:-32px;width:64px;height:64px;box-sizing:border-box;border:4px solid #1f4e79;border-radius:50%;opacity:0}
+.hop{position:absolute;left:0;top:0;overflow:visible}.ah .hop path{fill:none;stroke:#1f4e79;stroke-width:3}

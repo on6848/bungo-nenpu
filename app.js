@@ -8,38 +8,46 @@ const maps = [...document.querySelectorAll('.map')].map(el => {
   const fit = () => el.offsetWidth && m.fitBounds([[b[0], b[1]], [b[2], b[3]]], {paddingTopLeft: [26, 60], paddingBottomRight: [26, 18], maxZoom: D.m[+el.dataset.m][2].length > 1 ? 5 : 14, animate: false}); fit(); new ResizeObserver(() => { m.invalidateSize(); fit(); }).observe(el);
   L.polyline(D.p.filter(p => p.n).map(p => p.g), {color: '#4a5561', weight: 1.2, opacity: .55, interactive: false}).addTo(m);
   const mk = {};
-  for (const p of D.p) { const s = p.q ? 30 : p.n ? 20 : 13, h = s * (p.q ? .5 : 1.2);   // 町まで分からない場所は、点線の丸で「このあたり」を示す
+  for (const p of D.p) { if (p.m != null) { mk[p.i] = mk[p.m]; continue; } const s = p.q ? 30 : p.n ? 20 : 13, h = s * (p.q ? .5 : 1.2);   // 町まで分からない場所は、点線の丸で「このあたり」を示す
     mk[p.i] = L.marker(p.g, {icon: L.divIcon({className: 'pt' + (p.n ? '' : ' t') + (p.q ? ' q' : ''), html: p.n || '', iconSize: [s, s], iconAnchor: [s / 2, h], tooltipAnchor: [0, -h]}), title: p.t + '（' + p.y + '）', alt: p.t}).addTo(m).on('click', () => { const t = document.querySelector(`[data-s="${p.i}"]`); if (t) scrollBy({top: t.getBoundingClientRect().top - line() + 20}); }); }
   return {m, mk, fit, w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), tk: D.m[+el.dataset.m][0] === '東京'};
 });
-// 移動の矢印。その項目を初めて表示したときだけ、前の住まいから今の場所まで伸びる。最後まで見せた項目では、次から止まった矢印を出す
-const seen = new Set(), calm = matchMedia('(prefers-reduced-motion:reduce)');
-function arrow(m, v, a, b, i) {
-  const l = L.polyline([a, b], {color: '#1f4e79', weight: 3, interactive: false}).addTo(v), p = m.latLngToLayerPoint(a), q = m.latLngToLayerPoint(b), x = p.x - q.x, y = p.y - q.y;
-  if (!m.getContainer().offsetWidth || Math.hypot(x, y) < 14) return false;
-  const h = L.marker(b, {interactive: false, keyboard: false, zIndexOffset: 5000, icon: L.divIcon({className: 'ah', iconSize: [0, 0], html: `<i><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="rotate:${Math.atan2(-y, -x)}rad"><path d="M1 2 17 9 1 16 5 9z"/></svg></i>`})}).addTo(v);
+// 移動の矢印。その項目を初めて読んだときだけ、前の住まいから今の場所まで飛ぶ。最後まで見せた項目では、次から止まった矢印を出す
+const seen = new Set(), calm = matchMedia('(prefers-reduced-motion:reduce)'), HEAD = 'M1 2 17 9 1 16 5 9z';
+const head_ = (r, s = '') => `<i style="${s}"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="rotate:${r}rad"><path d="${HEAD}"/></svg></i>`;
+const mark = (v, g, html) => L.marker(g, {interactive: false, keyboard: false, zIndexOffset: 5000, icon: L.divIcon({className: 'ah', iconSize: [0, 0], html})}).addTo(v).getElement();
+function arrow(m, v, a, b, i, last) {
+  const l = L.polyline([a, b], {color: '#1f4e79', weight: 3, interactive: false}).addTo(v), z = m.getSize();
+  const c = z.x && L.LineUtil.clipSegment(m.latLngToContainerPoint(a), m.latLngToContainerPoint(b), L.bounds([0, 0], z)); if (!c) return false;   // 地図の外から来るときは、地図の端から飛ばす
+  const [p, q] = c, x = p.x - q.x, y = p.y - q.y, d = Math.hypot(x, y); if (d < 14) return false;
+  const h = mark(v, m.containerPointToLatLng(q), head_(Math.atan2(-y, -x))); if (d < 40) return false;
   if (seen.has(i) || calm.matches) return true;
-  const o = {duration: 1100, easing: 'ease-in-out'}, e = l.getElement(), n = e.getTotalLength(); if (!n) return true;
-  e.animate([{strokeDasharray: `${n} ${n}`, strokeDashoffset: n}, {strokeDasharray: `${n} ${n}`, strokeDashoffset: 0}], o);
-  h.getElement().firstChild.animate([{translate: `${x}px ${y}px`}, {translate: '0 0'}], o).onfinish = () => seen.add(i);
+  const o = {duration: 1100, easing: 'ease-in-out'}, e = l.getElement(), n = e.getTotalLength();
+  if (n) e.animate([{strokeDasharray: `${n} ${n}`, strokeDashoffset: n}, {strokeDasharray: `${n} ${n}`, strokeDashoffset: 0}], o);
+  h.firstChild.animate([{translate: `${x}px ${y}px`}, {translate: '0 0'}], o).onfinish = () => last && seen.add(i);
   return true;
 }
-// 近すぎて矢印を描けない移動では、今の場所から輪を 1 回広げて、移ったことを示す
-function ring(v, g, i) {
+// 近い移動では、まっすぐだと短くて見えないので、前の住まいから弧を描いて飛ばす。飛び終えたら消す
+function hop(m, v, a, b, i, last) {
   if (seen.has(i) || calm.matches) return;
-  const h = L.marker(g, {interactive: false, keyboard: false, zIndexOffset: -500, icon: L.divIcon({className: 'rp', iconSize: [0, 0], html: '<i></i>'})}).addTo(v);
-  h.getElement().firstChild.animate([{scale: .3, opacity: 1}, {scale: 1, opacity: 0}], {duration: 1100, easing: 'ease-out'}).onfinish = () => { seen.add(i); h.remove(); };
+  const p = m.latLngToContainerPoint(a), q = m.latLngToContainerPoint(b), x = p.x - q.x, y = p.y - q.y, up = q.y > 90 ? -1 : 1, d = `M${x} ${y}C${x - 60} ${y + up * 85} 60 ${up * 85} 0 0`;
+  const h = mark(v, b, `<svg class="hop" width="1" height="1" aria-hidden="true"><path d="${d}" pathLength="1"/></svg>` + head_(0, `left:0;top:0;offset-path:path('${d}');offset-anchor:center`)), o = {duration: 1100, easing: 'ease-in-out'};
+  h.firstChild.firstChild.animate([{strokeDasharray: '1 1', strokeDashoffset: 1}, {strokeDasharray: '1 1', strokeDashoffset: 0}], o);
+  h.lastChild.animate([{offsetDistance: '0%'}, {offsetDistance: '100%'}], o).onfinish = () => { if (last) seen.add(i); h.remove(); };
 }
-// 1 つ前の住まいのピンを薄く塗り、そこから今の場所までを濃い線で結ぶ
-let pv = null;
+// 1 区間を、見えている全ての地図に描く
+function leg(a, b, i, last) {
+  let far = false, near; for (const {m, v} of maps) { if (!m.getContainer().offsetWidth) continue; const on = arrow(m, v, a, b, i, last); if (!m.getBounds().contains(b)) continue; if (on) far = true; else near = [m, v]; }   // 移った先が見えている地図だけで判定する
+  if (!far && near) hop(...near, a, b, i, last);
+}
+// 来た元（p.f）のピンを薄く塗り、今の場所まで矢印を飛ばす。帰りがある旅（p.b）では、続けて帰りの矢印を飛ばす。通り過ぎただけの項目で飛び終わらないよう、少し留まってから始める
+let pv = null, wait;
 function before(i) {
-  const k = D.p.findIndex(p => p.i === i), b = D.p.slice(0, k).filter(p => p.n).pop();
-  let far = false, near;
-  for (const {m, mk, v} of maps) { if (pv) mk[pv.i].getElement()?.classList.remove('pv'); v.clearLayers(); if (!b) continue;
-    mk[b.i].getElement()?.classList.add('pv'); const on = arrow(m, v, b.g, D.p[k].g, i); if (!m.getContainer().offsetWidth || !m.getBounds().contains(D.p[k].g)) continue;   // 移った先が見えている地図だけで判定する
-    if (on) far = true; else near = v; }
-  if (!far && near) ring(near, D.p[k].g, i);
-  pv = b;
+  const at = j => D.p.find(p => p.i === j), c = at(i), a = at(c.f), z = at(c.b), still = seen.has(i) || calm.matches;
+  for (const {mk, v} of maps) { if (pv) mk[pv.i].getElement()?.classList.remove('pv'); v.clearLayers(); if (a) mk[a.i].getElement()?.classList.add('pv'); }
+  pv = a; clearTimeout(wait);
+  const back = () => z && leg(c.g, z.g, i, true), go = () => { if (a) leg(a.g, c.g, i, !z); if (still) back(); else if (z) wait = setTimeout(back, a ? 1500 : 0); };
+  if (still) go(); else wait = setTimeout(go, 300);
 }
 // 当時の区（実線）と今の区（破線）を東京の地図に重ね、名前を下に書く
 function ward(w) {

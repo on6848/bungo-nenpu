@@ -82,6 +82,44 @@ def spot(s):
     for t in [q] + re.split('[・、（）]', q):
         t = re.sub('一周$|各地$', '', t); g = [CITY[t]] if t in CITY else sorted(KNOWN.get(t, []))
         if g: return g[len(g) // 2], True
+def legs(S):
+    """それぞれの滞在へどこから来て、どこへ帰ったか {番号: (来た元, 帰り先)}。旅先から次の土地へ続けて移ったときは、旅先を元にし、帰りを付けない"""
+    O = sorted(range(len(S)), key=lambda i: (S[i]['start'], S[i]['kind'] != '居住')); T = [i for i in O if S[i]['kind'] != '居住']; at = {}; out = {}
+    end = lambda i: S[i]['end'] or S[i]['start']
+    def joined(j, i):   # j の終わりに i へ直接移ったか。日まで分かるときは 4 日以内、ほかは値が同じときだけ
+        d = abs(S[i]['start'] - end(j)); p = {S[j].get('end_precision'), S[i].get('start_precision')}
+        return S[j]['start'] < S[i]['start'] and d <= (.012 if p == {'日'} else .0005 if '年' not in p else -1)
+    def home(t, i): return next((k for k in reversed(O) if S[k]['kind'] == '居住' and k != i and S[k]['start'] <= t and spot(S[k])), None)
+    for i in O:
+        trip = S[i]['kind'] != '居住'; o = next((j for j in reversed(T) if j != i and joined(j, i)), None)
+        base = next((j for j in reversed(T) if trip and j != i and spot(S[j]) and S[j]['start'] < S[i]['start'] and end(i) < end(j) < S[j]['start'] + .34 and {S[j].get('start_precision'), S[j].get('end_precision')} == {'日'}), None)   # 避暑地などに滞在している間の小旅行
+        f = at.get(o) if o is not None else base if base is not None else home(S[i]['start'], i)
+        at[i] = i if spot(S[i]) else f; back = None
+        if trip and end(i) < max(map(end, O)) - .02 and not any(joined(i, k) for k in O if k != i): back = base if base is not None else home(end(i), i)
+        out[i] = (f, back)
+    return out
+RET = 10000   # 旅行から戻る項目の番号は、その旅行の番号にこれを足す
+def came(t, h):
+    """滞在の終わりの注記 t が、住まい h へ戻った日を表しているか。日付だけのときは、旅の最後の日＝戻った日とみなす"""
+    x = re.sub(r'（?W のみ）?|(?:\d{4}|(?:明治|大正|昭和|平成)(?:\d+|元))年|\d{1,2}月|\d{1,2}日|翌年|上旬|初旬|中旬|下旬|月?末|[に、。の夜朝夕方午前後ごろ頃 　（）()]', '', t or ''); q = place(h); tk = h['area'] != '東京外'
+    if re.search('最後|記載|まで|いた日|一杯|手術|予定|絶つ|確認|推定|置|途中|乗船|見込み', t or ''): return False
+    if not x or re.search('帰国|帰宅|帰朝|退院|羽田着|自宅へ|粕谷に帰|粕谷帰|渓鬼荘|上野着|上野着く|行脚より帰|^帰る', x): return True
+    if '帰京' in x or '東京' in x or '羽田' in x: return tk and bool(re.search('帰|戻|着', x))
+    return bool(re.search('帰|戻|着', x)) and (q[:2] in x or '家' in x or x in ('帰る', '戻る', '帰', '戻', '帰着', '帰途'))
+def returns(n):
+    """旅行から戻った日が月か日まで分かるものを、別の項目にする [(旅行の番号, 帰り先の番号, 日付, 見出し, 本文)]。日付が分からない・その日に戻ったと言えないものは、旅行の項目で帰りの矢印を出す"""
+    o = []; L = legs(P[n])
+    for i, s in enumerate(P[n]):
+        h = L[i][1]; t = s.get('end_note') or ''
+        if h is None or not s['end'] or s.get('end_precision') not in ('日', '月') or not came(t, P[n][h]): continue
+        a, d = stay_dt(s, 'start'), stay_dt(s, 'end')
+        if not d[1] or d[:2] == a[:2] and (not d[2] or not a[2] or d[2] <= a[2]): continue
+        w = place(P[n][h]); x = f'{w}に戻る'
+        if '退院' in t and '入院' in (s.get('detail') or ''): o.append((i, h, d, '退院', x))
+        elif re.search('発つ|発$|途に|発）', t): o.append((i, h, d, f'{place(s)}を発つ', x))
+        elif re.search('帰国|帰朝|羽田着', t): o.append((i, h, d, '帰国', x))
+        else: o.append((i, h, d, x if w != place(s) else '自宅に戻る', ''))
+    return [(i, h, d, t, FACTS.get(f'戻|{n}|{P[n][i]["start"]}', {}).get('text', x)) for i, h, d, t, x in o]   # facts.json で本文を差し替える
 def years(U):
     """滞在の年を、続いている年はまとめて「1888〜1894年」の形にする"""
     o = []
@@ -160,6 +198,7 @@ def events(n):
             det = FACTS.get(f'住|{n}|{s["start"]}', {}).get('text') or noschool(n, det); det = moved(n, s, h0, det)
             if re.search('入学|卒業|転校|編入|採用|退職', a) and '推薦' not in a and any(abs(fy(z) - s['start']) < .35 for _, m in member(n) for z in (m['from'], m.get('to')) if z): a = ''   # 学校・勤め先の項目に書いてある
         ev.append((d, '住' if s['kind'] == '居住' else '旅', h_, f'<p>{e(det)}{flag}</p>{P_(a) if a and a not in det and a not in ('この頃', 'この年', '頃', 'ころ', place(s) + '着', h_, h0) else ""}{x}', src(s) if not flag else '', i))
+    for i, h, d, t, x in returns(n): ev.append((d, '旅', t, P_(x), src(P[n][i]), RET + i))   # 旅行から戻った日
     def mem(g, gk, k, verb, close, lab):
         for o in g:
             for m in o['members']:
@@ -214,7 +253,7 @@ def events(n):
         k = key(x[0])
         if nx and nx[0] == k[0] and nx[1] < 13 and k > nx: k = (nx[0], nx[1], nx[2] - .5)   # 季節しか分からない住まいも同じ
         if not x[0][1] and P[n][x[5]]['start'] % 1 > .001:   # 月は分からなくても、同じ年の旅行との前後が分かる住まいは、その旅行の前に置く
-            k = min([k] + [(q[0], q[1], q[2] - .5) for y in ev if y[1] == '旅' and y[0][0] == x[0][0] and y[0][1] and P[n][y[5]]['start'] >= P[n][x[5]]['end'] - .01 for q in [key(y[0])]])
+            k = min([k] + [(q[0], q[1], q[2] - .5) for y in ev if y[1] == '旅' and y[0][0] == x[0][0] and y[0][1] and y[5] < RET and P[n][y[5]]['start'] >= P[n][x[5]]['end'] - .01 for q in [key(y[0])]])
         at[x[5]] = nx = k
     for x in ev:   # 始まりの月が分からず終わりの月が分かる旅行は、その後の住まいの直前に置く
         if x[1] == '旅' and not x[0][1] and x[5] is not None and P[n][x[5]].get('end') and stay_dt(P[n][x[5]], 'end')[1]:
@@ -459,7 +498,7 @@ def person(n):
         for d, k, h, body, s, i in ys[y]:
             nd = f'<i class="nd">{num[i] if i in num else {"生": "生", "没": "没", "小": ""}.get(k) if k in "生没小" else ico(i[1] if isinstance(i, tuple) else k)}</i>'
             if isinstance(i, tuple): i = None
-            it = f'<li class="it k{k}"' + (f' data-s="{i}"' if i is not None and spot(S[i]) else '') + f'><time>{e('' if d[3] in ('この年', 'この頃') else d[3])}</time>{nd}<div><h3>{e(h)}{read(n, h)}</h3>{body}{s}</div></li>'
+            it = f'<li class="it k{k}"' + (f' data-s="{i}"' if i is not None and spot(S[i % RET]) else '') + f'><time>{e('' if d[3] in ('この年', 'この頃') else d[3])}</time>{nd}<div><h3>{e(h)}{read(n, h)}</h3>{body}{s}</div></li>'
             if k == '小': minor.append((len(li), it))
             li += it
         if len(minor) > 8:   # 多作の年（全集の書誌が数百件ある人がいる）は、主要でない作品を年の末尾に畳む
@@ -467,10 +506,13 @@ def person(n):
             li += f'<li class="more"><details><summary>ほかの作品 {len(minor)} 件</summary><script type="text/html">{kuten("".join(t for _, t in minor))}</script></details></li>'
         fg = ''.join(map(figure, ph.get(y, [])))
         tl += f'<section class="yr{" after" if y > int(b) else ""}" id="y{y}"><h2><b>{y}</b><span>{wareki(y)}</span>' + (f'<span>{y - y0}歳</span>' if y <= int(b) else '') + f'</h2><div>{era(n, y, y in has)}<ol>{li}</ol></div>{fg}</section>'
-    tl, used = gloss(tl); pts = []; no = 0
+    tl, used = gloss(tl); pts = []; no = 0; LG = legs(S)
     for i, s in enumerate(S):
         if not spot(s): continue
-        g, q = spot(s); no += s['kind'] == '居住'; pts.append({'i': i, 'g': g, **({'q': 1} if q else {}), 'n': no if s['kind'] == '居住' else 0, 'r': region(g), 'w': ward(s), 't': place(s), 'y': span(s['start'], s['end'] or s['start'])})
+        g, q = spot(s); no += s['kind'] == '居住'; pts.append({'i': i, 'g': g, **({'q': 1} if q else {}), **{k: v for k, v in zip('fb', LG[i]) if v is not None}, 'n': no if s['kind'] == '居住' else 0, 'r': region(g), 'w': ward(s), 't': place(s), 'y': span(s['start'], s['end'] or s['start'])})
+    back = {i: (h, d) for i, h, d, *_ in returns(n)}
+    for p in [p for p in pts if p['i'] in back]:   # 戻る項目では、旅先から帰り先へ矢印を引く。ピンは帰り先のものを使う
+        h, d = back[p['i']]; z = next(q for q in pts if q['i'] == h); p.pop('b'); pts.append({'i': RET + p['i'], 'm': h, 'g': z['g'], 'n': 0, 'r': z['r'] or p['r'], 'w': z['w'], 't': z['t'], 'y': f'{d[0]}年{d[3]}', 'f': p['i']})
     G = [p['g'] for p in pts]; tk = [g for g in G if inb(g, TOKYO)]; jp = [g for g in G if inb(g, JP)]; maps = []
     asia = all(90 < g[1] < 150 and g[0] > 15 for g in G)   # 読んでいる項目が国内なら日本・東京、海外なら世界とその地域の地図を出す
     if len(jp) < len(G): maps.append(('東アジア' if asia else '世界', G, 'w'))
@@ -566,6 +608,8 @@ def wardmap():
         return f'<figure{" class=sm" if small else ""}><figcaption>{t}</figcaption><svg viewBox="-6 -6 712 {ht + 12:.0f}" role="img" aria-label="{t}の昔の区と今の区"><g class="o">{"".join(f"<path d=\"{path(O[k]["g"])}\"/>" for k in ks)}</g><g class="w">{"".join(f"<path d=\"{path(v["g"])}\"/>" for v in N.values())}</g>{box}{lb}</svg></figure>'
     return '<h2>昔の区と今の区</h2><p class="wk"><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="o"/></svg>1932〜1947年の35区</span><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="w"/></svg>今の23区</span><span class="n">灰色の文字：名前が変わった区の今の名前</span></p><div class="wards">' + fig([k + '区' for k in C15], '中心部（1878年からの15区）', False) + fig(list(O), '全体（1932年に20区を加えた範囲）', True) + '</div>' if WARDS else ''
 def test():
+    g = lambda k, a, z, p='日': {'kind': k, 'start': a, 'end': z, 'start_precision': p, 'end_precision': p, 'town_lat': 35, 'town_lon': 139}
+    assert legs([g('居住', 0, 9), g('旅行・滞在', 1, 2), g('旅行・滞在', 2, 3), g('旅行・滞在', 5, 5.1), g('居住', 9, 20), g('旅行・滞在', 19, 20)]) == {0: (None, None), 1: (0, None), 2: (1, 0), 3: (0, 0), 4: (0, None), 5: (4, None)}
     W_ = lambda t, v, k, to=None: work({'title': t, 'venue': v, 'venue_kind': k, 'from': '1917', 'to': to})[0]
     assert W_('病める薔薇', '黒潮', '雑誌') == '『黒潮』に『病める薔薇』を発表' and W_('三四郎', '東京朝日新聞・大阪朝日新聞', '新聞', '1918') == '『東京朝日新聞』『大阪朝日新聞』に『三四郎』を連載' and W_('学生時代', '新潮社', '単行本') == '『学生時代』を刊行'
     assert wareki(1868) == '明治元年' and wareki(1905) == '明治38年' and wareki(1867) == '慶応3年' and wareki(1926) == '昭和元年'
