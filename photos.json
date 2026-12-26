@@ -4818,5 +4818,73 @@
    "lic": "CC BY 2.0",
    "licurl": "https://creativecommons.org/licenses/by/2.0"
   }
+ ],
+ "岸田國士": [
+  {
+   "file": "kishida-shikan.jpg",
+   "cap": "岸田が1912年に卒業した陸軍士官学校。写真は1907年の撮影",
+   "year": 1912,
+   "w": 960,
+   "h": 658,
+   "page": "https://commons.wikimedia.org/wiki/File:Rikugun_Shikan_Gakko_1907.jpg",
+   "by": "作者不詳、『The Century Album of Tokyo Views』（1909年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kishida-colombier.jpg",
+   "cap": "パリのヴィユー・コロンビエ座。岸田は1921年から約2年、ジャック・コポーが率いるこの劇場で稽古を見学した（2018年撮影）",
+   "year": 1921,
+   "w": 960,
+   "h": 706,
+   "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_du_Vieux-Colombier,_21_rue_du_Vieux-Colombier,_Paris_6e.jpg",
+   "by": "Celette",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "kishida-bunroku.jpg",
+   "cap": "著書『麺麭屋文六の思案』（改造社、1926年）の表紙",
+   "year": 1926,
+   "w": 552,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/1229620",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kishida-okujo.jpg",
+   "cap": "沢田正二郎の一座が演じた岸田の戯曲「屋上庭園」の舞台。岸田は1927年1月14日にこの一座の上演を観て、感想を雑誌に書いた",
+   "year": 1927,
+   "w": 960,
+   "h": 767,
+   "page": "https://commons.wikimedia.org/wiki/File:CNTS-00047734476_%E5%B2%B8%E7%94%B0%E5%9C%8B%E5%A3%AB%E7%AF%87._%E7%AC%AC16%E8%BC%AF.pdf",
+   "by": "作者不詳、『日本戯曲全集』第48巻（春陽堂、1928年）所収、国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kishida-tirol.jpg",
+   "cap": "戯曲集『チロルの秋 外三篇』（春陽堂文庫、1932年）の表紙",
+   "year": 1932,
+   "w": 524,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/1109641",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kishida-kitakaruizawa.jpg",
+   "cap": "旧北軽井沢駅の駅舎。岸田は1949年に、一年の大部分を北軽井沢で暮らしていると書いた（2018年撮影）",
+   "year": 1949,
+   "w": 960,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Kita-Karuizawa_Station.jpg",
+   "by": "Qurren",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
  ]
 }
