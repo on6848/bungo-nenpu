@@ -4739,5 +4739,84 @@
    "lic": "CC0",
    "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
+ ],
+ "中村草田男": [
+  {
+   "file": "kusatao-chugaku.jpg",
+   "cap": "1914年に入学した愛媛県立松山中学校（1922年の写真帖に掲載）",
+   "year": 1914,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%84%9B%E5%AA%9B%E7%9C%8C%E7%AB%8B%E6%9D%BE%E5%B1%B1%E4%B8%AD%E5%AD%A6%E6%A0%A1.jpg",
+   "by": "作者不詳、愛媛県『皇太子殿下行啓記念写真帖』（1922年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kusatao-koko.jpg",
+   "cap": "入学した1922年の松山高等学校",
+   "year": 1922,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Matsuyama_Higher_School.jpg",
+   "by": "作者不詳、愛媛県『皇太子殿下行啓記念写真帖』（1922年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kusatao-teidai.jpg",
+   "cap": "入学した1925年の東京帝国大学の大講堂",
+   "year": 1925,
+   "w": 840,
+   "h": 657,
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Imperial_University%EF%BC%8C1925.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "kusatao-seinan.jpg",
+   "cap": "「降る雪や」の句のもとになった母校、港区立青南小学校（2011年撮影）。1931年の作で、1977年に校内へ句碑が建った",
+   "year": 1931,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Seinain_Elementary_School_Tokyo.JPG",
+   "by": "Harani0403",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "kusatao-seikei.jpg",
+   "cap": "1933年から教えた成蹊学園の本館（2018年撮影）。建物は1924年に完成した",
+   "year": 1933,
+   "w": 840,
+   "h": 614,
+   "page": "https://commons.wikimedia.org/wiki/File:Seikei_Gakuen_Main_Building.jpg",
+   "by": "Kakidai",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "kusatao-shinonome.jpg",
+   "cap": "松山市の東雲公園（2013年公開の写真）。1934年に帰郷して詠んだ、松山城の石崖の句の碑がある",
+   "year": 1934,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Shinonome_Park_-_panoramio_(4).jpg",
+   "by": "DVMG",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+   "file": "kusatao-keyaki.jpg",
+   "cap": "1967年まで勤めた成蹊学園の欅並木（2015年以前の撮影）。並木沿いに2011年、句碑が建った",
+   "year": 1967,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Seikei_University_Zelkova_trees_1.jpg",
+   "by": "Dick Thomas Johnson",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0"
+  }
  ]
 }
