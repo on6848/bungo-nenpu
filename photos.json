@@ -5180,5 +5180,62 @@
    "lic": "CC BY 3.0",
    "licurl": "https://creativecommons.org/licenses/by/3.0/"
   }
+ ],
+ "筒井康隆": [
+  {
+   "file": "yasutaka-osaka-1945.jpg",
+   "cap": "空襲を受けた1945年の大阪市街（アメリカ陸軍航空軍撮影）。筒井は10歳で敗戦を迎えた",
+   "year": 1945,
+   "w": 840,
+   "h": 675,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Osaka,_Japan_after_firebombing.jpg",
+   "by": "アメリカ陸軍航空軍",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "yasutaka-doshisha.jpg",
+   "cap": "文学部で美学を専攻した同志社大学。写真は今出川キャンパスのクラーク記念館（2008年撮影）",
+   "year": 1954,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Doshisha01.JPG",
+   "by": "Yukke123",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "yasutaka-umeda-1955.jpg",
+   "cap": "1955年頃の大阪駅前の夜景。筒井は敗戦の直後、梅田の阪神百貨店で、空襲で家を失った一家を見た",
+   "year": 1955,
+   "w": 840,
+   "h": 274,
+   "page": "https://commons.wikimedia.org/wiki/File:In_front_of_Osaka_Station_at_night_1950s.jpg",
+   "by": "大阪市北区役所編『北区誌』（1955年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "yasutaka-rampotei.jpg",
+   "cap": "1960年の夏に訪ねた、池袋の江戸川乱歩邸（2023年撮影）。乱歩は同人誌『NULL』の短編「お助け」に目を留めた",
+   "year": 1960,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Edogawa_Rampo_Memorial_Center_for_Popular_Culture_Studies_entrance_2023-01-30.jpg",
+   "by": "Asanagi",
+   "lic": "CC0",
+   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "file": "yasutaka-setabun.jpg",
+   "cap": "2018年10月から12月に「筒井康隆展」を開いた世田谷文学館（2023年撮影）",
+   "year": 2018,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Setagaya_bungakukan_230113a.jpg",
+   "by": "江戸村のとくぞう",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
  ]
 }
