@@ -15,6 +15,81 @@
    "year_approx": true
   },
   {
+   "file": "shoyo-age-1889.jpg",
+   "year": 1889,
+   "age": 30,
+   "cap": "30歳の坪内逍遥",
+   "page": "https://dl.ndl.go.jp/pid/1883243/1/6",
+   "by": "『逍遥選集』第8巻（1926年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "全身の写真から上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明「明治二十二年撮影」。",
+   "w": 440,
+   "h": 560
+  },
+  {
+   "file": "shoyo-age-1897.jpg",
+   "year": 1897,
+   "age": 38,
+   "cap": "38歳の坪内逍遥の横顔",
+   "page": "https://dl.ndl.go.jp/pid/1883280/1/6",
+   "by": "『逍遥選集』第11巻（1927年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "周囲を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明「明治三十年撮影」。月は書かれていない。",
+   "w": 440,
+   "h": 560
+  },
+  {
+   "file": "shoyo-age-1907.jpg",
+   "year": 1907,
+   "age": 47,
+   "cap": "1907年春の坪内逍遥",
+   "page": "https://dl.ndl.go.jp/pid/1883218/1/6",
+   "by": "『逍遥選集』第6巻（1926年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "横向きに刷られた2枚のうち「明治四十年春」の写真を、起こして切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明「明治四十年春」。誕生日（6月22日）の前として数えた。",
+   "w": 440,
+   "h": 560
+  },
+  {
+   "file": "shoyo-age-1913.jpg",
+   "year": 1913,
+   "age": 53,
+   "cap": "庭木の前で",
+   "page": "https://dl.ndl.go.jp/pid/1883218/1/8",
+   "by": "『逍遥選集』第6巻（1926年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "2枚の写真のうち、右上の和服の写真を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明「大正二年春撮影」。誕生日（6月22日）の前として数えた。",
+   "w": 440,
+   "h": 560
+  },
+  {
+   "file": "shoyo-age-1921.jpg",
+   "year": 1921,
+   "age": 62,
+   "cap": "「逍遥楼」の額の前で",
+   "page": "https://dl.ndl.go.jp/pid/1883193/1/6",
+   "by": "『逍遥選集』第4巻（1926年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "縦長の写真から上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明「大正十年冬撮影」。",
+   "w": 440,
+   "h": 560
+  },
+  {
    "file": "shoyo-age-1927.jpg",
    "year": 1927,
    "age": 68,
@@ -43,6 +118,22 @@
   }
  ],
  "森鷗外": [
+  {
+   "file": "ogai-age-1881.jpg",
+   "year": 1881,
+   "age": 19,
+   "cap": "末の弟の潤三郎と",
+   "page": "https://dl.ndl.go.jp/pid/1208932/1/6",
+   "by": "『鴎外遺珠と思ひ出』（昭和書房、1933年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "座る鷗外の上半身を切り抜いた。左下の幼い子どもは弟の潤三郎で、鷗外の体に重なるため残した",
+   "year_approx": false,
+   "basis": "『鴎外遺珠と思ひ出』（1933年、国立国会図書館デジタルコレクション）の口絵の説明に「森先生と潤三郎氏　明治十四年五月二十三日撮影」とある",
+   "date": "1881-05-23"
+  },
   {
    "file": "ogai-age-1888.jpg",
    "year": 1888,
@@ -309,16 +400,18 @@
   },
   {
    "file": "shiki-age-1889.jpg",
-   "year": 1889,
-   "age": 21,
+   "year": 1890,
+   "age": 22,
    "cap": "野球のユニフォーム姿",
-   "page": "https://commons.wikimedia.org/wiki/File:Masaoka_Shiki1889.jpg",
-   "by": "作者不詳",
+   "page": "https://dl.ndl.go.jp/pid/978844/1/5",
+   "by": "『子規全集』（アルス）口絵、国立国会図書館デジタルコレクション",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 220,
    "h": 280,
-   "crop_note": ""
+   "crop_note": "",
+   "date": "1890-03",
+   "basis": "口絵の前の薄紙（コマ4）に「明治廿三年三月（廿四歳）」とある（数え年）。Commons の1889年は誤り"
   },
   {
    "file": "shiki-age-1890.jpg",
@@ -473,6 +566,21 @@
    "year_approx": true
   },
   {
+   "file": "toson-age-1920.jpg",
+   "year": 1920,
+   "age": 48,
+   "cap": "麻布飯倉で",
+   "page": "https://dl.ndl.go.jp/pid/969865/1/3",
+   "by": "作者不詳、『藤村全集』第11巻（藤村全集刊行会、1922年）の口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "横向きに綴じられた口絵を正しい向きに直し、本人のまわりを切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵に付く薄紙に「麻布飯倉にて（大正九年）」とある（『藤村全集』第11巻、藤村全集刊行会、1922年、3〜4コマ）。撮影の月日は書かれていないため、誕生日（3月25日）を過ぎたものとして数えた。国立国会図書館デジタルコレクションで保護期間満了として公開。"
+  },
+  {
    "file": "toson-age-1935.jpg",
    "year": 1935,
    "age": 63,
@@ -506,7 +614,7 @@
    "file": "kafu-age-1885.jpg",
    "year": 1885,
    "age": 6,
-   "cap": "6歳の荷風",
+   "cap": "永井荷風",
    "page": "https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai1.JPG",
    "by": "永井家",
    "lic": "パブリックドメイン",
@@ -514,6 +622,21 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "kafu-age-1912.jpg",
+   "year": 1912,
+   "age": 33,
+   "cap": "33歳ごろの永井荷風",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai2.JPG",
+   "by": "『新潮日本文学アルバム 永井荷風』",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた",
+   "year_approx": true,
+   "basis": "Commons の日付欄「1912年頃」。月日は不明"
   },
   {
    "file": "kafu-age-1927.jpg",
@@ -570,6 +693,21 @@
  ],
  "金田一京助": [
   {
+   "file": "kyosuke-age-1905.jpg",
+   "year": 1905,
+   "age": 23,
+   "cap": "東京帝国大学の言語学科で",
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_Linguistics_Tokyo_Imperial_University_in_1905.jpg",
+   "by": "東京帝国大学言語学科の集合写真、撮影者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "後列の左端が金田一。Commons の説明の並び順（後列右から橋本進吉、徳沢、後藤朝太郎、金田一京助）による。下の両端に中列の人物の一部が入る。",
+   "year_approx": true,
+   "basis": "Commons の説明に「1905」とある。同じ集合写真からの切り抜きとされる File:Katsuji Fujioka.jpg は撮影日を1906年7月31日としており、1年食い違う。"
+  },
+  {
    "file": "kyosuke-age-1908.jpg",
    "year": 1908,
    "age": 26,
@@ -607,6 +745,21 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "kyosuke-age-1952.jpg",
+   "year": 1952,
+   "age": 70,
+   "cap": "書斎で地図を読む",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyosuke_Kindaichi,_1952.jpg",
+   "by": "濱谷浩",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "横長の写真の右側にいる本人を切り抜いた。",
+   "year_approx": true,
+   "basis": "Commons の題名と撮影日の欄が1952年（日付は1月1日で、年だけを表す仮の値とみられる）。出典は濱谷浩『福縁随処の人びと』。5月5日の誕生日より前なら69歳。"
   }
  ],
  "志賀直哉": [
@@ -854,6 +1007,36 @@
  ],
  "室生犀星": [
   {
+   "file": "saisei-age-1930.jpg",
+   "year": 1930,
+   "age": 41,
+   "cap": "41歳ごろの室生犀星",
+   "page": "https://dl.ndl.go.jp/pid/1883382/1/4",
+   "by": "『室生犀星全集』別冊（1937年、非凡閣）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "周囲を切り抜いた。",
+   "year_approx": true,
+   "basis": "全集の説明は「著者肖像」のみ。同じ写真が新潮文庫『生ひ立ちの記』（1930年、https://dl.ndl.go.jp/pid/1259829/1/6）の扉に載るため、1930年かその少し前の撮影とした。",
+   "w": 440,
+   "h": 560
+  },
+  {
+   "file": "saisei-age-1937.jpg",
+   "year": 1937,
+   "age": 48,
+   "cap": "「著者の近況」として本に載った写真",
+   "page": "https://dl.ndl.go.jp/pid/1261947/1/5",
+   "by": "『現代長篇小説全集』第4巻（1937年、三笠書房）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "4人が写る写真から、説明文に「左より二人目著者」とある人物を切り抜いた。",
+   "year_approx": true,
+   "basis": "口絵の説明「著者の近況スナップ（左より二人目著者）」。撮影年の記載はなく、刊行年の1937年を目安にした。",
+   "w": 308,
+   "h": 392
+  },
+  {
    "file": "saisei-age-1948.jpg",
    "year": 1948,
    "age": 59,
@@ -869,6 +1052,22 @@
  ],
  "芥川龍之介": [
   {
+   "file": "ryunosuke-age-1896.jpg",
+   "year": 1896,
+   "age": 4,
+   "cap": "袴着の祝いで",
+   "page": "https://dl.ndl.go.jp/pid/1223321/1/5",
+   "by": "作者不詳、『芥川龍之介全集』第9巻（岩波書店、1935年）の口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身の写真から、上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の下に「袴着（明治二十九年十一月）」とある（『芥川龍之介全集』第9巻、岩波書店、1935年、5コマ）。国立国会図書館デジタルコレクションで保護期間満了として公開。",
+   "date": "1896-11"
+  },
+  {
    "file": "ryunosuke-age-1919.jpg",
    "year": 1919,
    "age": 27,
@@ -880,6 +1079,22 @@
    "w": 220,
    "h": 280,
    "crop_note": "左から2人目（Commons の説明による）"
+  },
+  {
+   "file": "ryunosuke-age-1921.jpg",
+   "year": 1921,
+   "age": 29,
+   "cap": "上海の里見病院で",
+   "page": "https://dl.ndl.go.jp/pid/1223291/1/6",
+   "by": "作者不詳、『芥川龍之介全集』第7巻（岩波書店、1935年）の口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 297,
+   "h": 378,
+   "crop_note": "上半身の写真から、顔と肩のまわりを切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の下に「大正十年四月撮影（上海里見病院にて）」とある（『芥川龍之介全集』第7巻、岩波書店、1935年、6コマ）。国立国会図書館デジタルコレクションで保護期間満了として公開。",
+   "date": "1921-04"
   },
   {
    "file": "ryunosuke-age-1926.jpg",
@@ -913,7 +1128,7 @@
    "file": "kenji-age-1902.jpg",
    "year": 1902,
    "age": 6,
-   "cap": "6歳の賢治。妹のトシと",
+   "cap": "妹のトシと",
    "page": "https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji_and_Toshi.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
@@ -921,6 +1136,21 @@
    "w": 264,
    "h": 336,
    "crop_note": "右の少年が賢治。左は妹のトシ"
+  },
+  {
+   "file": "kenji-age-1916.jpg",
+   "year": 1916,
+   "age": 20,
+   "cap": "盛岡高等農林学校の学生のころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji_as_a_student_of_Morioka_Agricultural_and_Forestry_College.jpg",
+   "by": "森荘已池『宮沢賢治』（小学館、1943年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "胸から上を切り抜いた",
+   "year_approx": true,
+   "basis": "Wikimedia Commons の説明に盛岡高等農林学校の学生時代とある。撮影年の記載はなく、在学期間（1915年4月〜1918年3月）の中ほどの1916年とした"
   },
   {
    "file": "kenji-age-1924.jpg",
@@ -963,6 +1193,21 @@
    "w": 268,
    "h": 341,
    "crop_note": "左から4人目（Commons の説明による）"
+  },
+  {
+   "file": "dazai-age-1928.jpg",
+   "year": 1928,
+   "age": 19,
+   "cap": "弘前で",
+   "page": "https://commons.wikimedia.org/wiki/File:Osamu_Dazai1928.jpg",
+   "by": "藤田本太郎（1928年ごろ）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "座る写真から上半身を切り抜いた",
+   "year_approx": true,
+   "basis": "Wikimedia Commons の説明に「1928年頃撮影」、撮影者は藤田本太郎（弘前の下宿先の藤田家）とある"
   },
   {
    "file": "dazai-age-1932.jpg",
@@ -1173,9 +1418,55 @@
    "w": 220,
    "h": 280,
    "crop_note": ""
+  },
+  {
+   "file": "mishima-age-1970.jpg",
+   "year": 1970,
+   "age": 45,
+   "cap": "市ヶ谷の自衛隊駐屯地のバルコニーで演説する",
+   "page": "https://commons.wikimedia.org/wiki/File:Mishima_Yukio_1970.jpg",
+   "by": "ANP（オランダ国立公文書館）",
+   "lic": "CC BY-SA 3.0 nl",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "crop_note": "縦長の写真から上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "Commons の撮影日「1970-11-25」と説明（自衛隊の建物のバルコニーで演説）。",
+   "w": 440,
+   "h": 560,
+   "date": "1970-11-25"
   }
  ],
  "井伏鱒二": [
+  {
+   "file": "ibuse-age-1930.jpg",
+   "year": 1930,
+   "age": 32,
+   "cap": "最初の作品集『夜ふけと梅の花』の口絵",
+   "page": "https://www.ndl.go.jp/portrait/datas/6088",
+   "by": "『夜ふけと梅の花』（1930年、新潮社）所収、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "crop_note": "左上の蔵書印を外して切り抜いた。",
+   "year_approx": true,
+   "basis": "撮影年の記載はない。本人の新刊『夜ふけと梅の花』（1930年4月）に載った肖像で、刊行年を撮影年の目安にした。「近代日本人の肖像」の3枚目（pid 1179049、4コマ）。顔写真（1枚目）とは別の写真。",
+   "w": 440,
+   "h": 560
+  },
+  {
+   "file": "ibuse-age-1940.jpg",
+   "year": 1940,
+   "age": 42,
+   "cap": "草むらに座って",
+   "page": "https://www.ndl.go.jp/portrait/datas/6088",
+   "by": "『丹下氏邸 他四篇』（1940年、新潮社）所収、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "crop_note": "全身の写真から上半身を切り抜いた。",
+   "year_approx": true,
+   "basis": "撮影年の記載はない。『丹下氏邸』（昭和名作選集11、1940年）に載った肖像で、刊行年を撮影年の目安にした。「近代日本人の肖像」の2枚目（pid 1685807、5コマ）。顔写真（1枚目）とは別の写真。",
+   "w": 440,
+   "h": 560
+  },
   {
    "file": "ibuse-age-1952.jpg",
    "year": 1952,
@@ -1465,6 +1756,22 @@
    "w": 220,
    "h": 280,
    "crop_note": "中央（Commons の説明による）"
+  },
+  {
+   "file": "kawabata-age-1968.jpg",
+   "year": 1968,
+   "age": 69,
+   "cap": "ノーベル文学賞が決まったころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawabata_Yasunari_1968.jpg",
+   "by": "UPI",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "座った全身の写真から、上半身を切り抜いた。",
+   "year_approx": true,
+   "basis": "Wikimedia Commons の説明に「1968 Wire Photo」、日付1968年10月17日とある。UPI の配信写真で、撮影日が配信日より前の可能性はある。1899年6月14日生まれのため69歳。",
+   "date": "1968-10-17"
   }
  ],
  "谷崎潤一郎": [
@@ -1508,6 +1815,37 @@
    "crop_note": "前列左から5人目（Commons の説明による）"
   },
   {
+   "file": "tanizaki-age-1924.jpg",
+   "year": 1924,
+   "age": 38,
+   "cap": "苦楽園の六甲ホテルで",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%B0%B7%E5%B4%8E%E6%BD%A4%E4%B8%80%E9%83%8E%EF%BC%88%E8%8B%A6%E6%A5%BD%E5%9C%92%E3%83%BB%E5%85%AD%E7%94%B2%E3%83%9B%E3%83%86%E3%83%AB%E3%81%AB%E3%81%A6_%E5%A4%A7%E6%AD%A313%E5%B9%B4%EF%BC%89.png",
+   "by": "『阪神間モダニズム』（1997年）158頁に掲載、撮影者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身の写真から上半身を切り抜いた。",
+   "year_approx": true,
+   "basis": "Commons の説明に「苦楽園・六甲ホテルにて 大正13年」とある。月は不明で、7月24日の誕生日より前なら37歳。"
+  },
+  {
+   "file": "tanizaki-age-1929.jpg",
+   "year": 1929,
+   "age": 42,
+   "cap": "42歳の谷崎潤一郎",
+   "page": "https://dl.ndl.go.jp/pid/1226496/1/4",
+   "by": "『谷崎潤一郎全集』第10巻（改造社、1930年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "余白を切り落とし、胸から上を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明に「昭和四年六月」とある。7月24日の誕生日より前なので42歳。",
+   "date": "1929-06"
+  },
+  {
    "file": "tanizaki-age-1938.jpg",
    "year": 1938,
    "age": 52,
@@ -1548,6 +1886,21 @@
   }
  ],
  "正宗白鳥": [
+  {
+   "file": "hakucho-age-1925.jpg",
+   "year": 1925,
+   "age": 46,
+   "cap": "障子のそばの机で",
+   "page": "https://www.ndl.go.jp/portrait/datas/330",
+   "by": "作者不詳、国立国会図書館「近代日本人の肖像」（原掲載は『現代小説全集』第14巻、新潮社、1925年の口絵）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "机に向かう写真から上半身を切り抜き",
+   "year_approx": true,
+   "basis": "撮影年の記載はない。生前の刊行物『現代小説全集』第14巻（正宗白鳥集、1925年、https://dl.ndl.go.jp/pid/978981 の4コマ目）の口絵で、刊行年を目安とした。撮影は刊行より前で、数年さかのぼる可能性がある"
+  },
   {
    "file": "hakucho-age-1950.jpg",
    "year": 1950,
@@ -1779,6 +2132,22 @@
    "w": 220,
    "h": 280,
    "crop_note": "座っている列の左端（Commons の説明による）"
+  },
+  {
+   "file": "endo-age-1966.jpg",
+   "year": 1966,
+   "age": 43,
+   "cap": "町田市玉川学園の自宅で",
+   "page": "https://commons.wikimedia.org/wiki/File:Shusaku-Endo-1.jpg",
+   "by": "作者不詳（『われらの文学 10』講談社、1967年に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 430,
+   "h": 547,
+   "crop_note": "下の部分と左右の端を切り落とした。",
+   "year_approx": false,
+   "basis": "Wikimedia Commons の説明に「1966年10月21日、町田市玉川学園の自宅で撮影」とある。1923年3月27日生まれのため43歳。",
+   "date": "1966-10-21"
   }
  ],
  "吉行淳之介": [
@@ -1807,6 +2176,21 @@
    "w": 220,
    "h": 280,
    "crop_note": ""
+  },
+  {
+   "file": "yoshiyuki-age-1964.jpg",
+   "year": 1964,
+   "age": 40,
+   "cap": "映画『砂の上の植物群』の撮影現場で",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunanoueno-shkubutsugun-2.png",
+   "by": "映画評論社（『映画評論』1964年10月号に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 230,
+   "h": 293,
+   "crop_note": "3人の写真から、左端の吉行を切り抜いた。説明の並び順は、左から吉行淳之介、中平康、西尾三枝子。右端に中平の一部が写る。",
+   "year_approx": true,
+   "basis": "Wikimedia Commons の説明に「『砂の上の植物群』（1964年）の撮影現場」、日付1964年とあり、同年10月号の雑誌に載った。1924年4月13日生まれ。撮影の月日は不明で、年齢は1964年−1924年とした。"
   }
  ],
  "吉川英治": [
@@ -1875,6 +2259,36 @@
    "w": 440,
    "h": 560,
    "crop_note": "右（Commons の説明にある、子を抱く吉川英治）"
+  },
+  {
+   "file": "yoshikawa-age-1948.jpg",
+   "year": 1948,
+   "age": 56,
+   "cap": "書棚の前で、たばこを手に",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikawa_Eiji.JPG",
+   "by": "朝日新聞社（『アサヒグラフ』1948年11月3日号）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 390,
+   "h": 496,
+   "crop_note": "上半身を切り抜き",
+   "year_approx": true,
+   "basis": "Commons の説明の出典が『アサヒグラフ』1948年11月3日号。撮影日の記載はなく、掲載号の発行年による"
+  },
+  {
+   "file": "yoshikawa-age-1952.jpg",
+   "year": 1952,
+   "age": 60,
+   "cap": "縁側に座って",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiji_Yoshikawa_01.jpg",
+   "by": "作者不詳（『昭和文学全集』第26巻、角川書店、1953年12月）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身の写真から上半身を切り抜き",
+   "year_approx": true,
+   "basis": "Commons の日付欄に1952年とあり、出典は1953年12月刊の『昭和文学全集』第26巻。撮影の月日は不明で、誕生日（8月11日）より前なら59歳"
   }
  ],
  "小林秀雄": [
@@ -1992,6 +2406,21 @@
  ],
  "幸田露伴": [
   {
+   "file": "rohan-age-1900.jpg",
+   "year": 1900,
+   "age": 33,
+   "cap": "33歳ごろの幸田露伴",
+   "page": "https://commons.wikimedia.org/wiki/File:Rohan_K%C5%8Dda_circa_1900.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 330,
+   "h": 420,
+   "crop_note": "上下の余白を切り落とした。",
+   "year_approx": true,
+   "basis": "Commons の撮影日の欄に「明治33年頃」とある。元の掲載サイト（z-plaza.com）の記載は未確認である。"
+  },
+  {
    "file": "rohan-age-1937.jpg",
    "year": 1937,
    "age": 69,
@@ -2003,6 +2432,21 @@
    "w": 250,
    "h": 318,
    "crop_note": ""
+  },
+  {
+   "file": "rohan-age-1941.jpg",
+   "year": 1941,
+   "age": 74,
+   "cap": "74歳の幸田露伴",
+   "page": "https://commons.wikimedia.org/wiki/File:Rohan_K%C5%8Dda_1941.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 284,
+   "h": 361,
+   "crop_note": "上下左右の端を切り落とした。",
+   "year_approx": false,
+   "basis": "Commons の撮影日の欄に「昭和16年」とある。元の出典はまとめサイト（matome.naver.jp）であり、原資料は未確認である。"
   }
  ],
  "石川達三": [
@@ -2034,6 +2478,21 @@
   }
  ],
  "梶井基次郎": [
+  {
+   "file": "kajii-age-1921.jpg",
+   "year": 1921,
+   "age": 20,
+   "cap": "第三高等学校の学生だったころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Motojir%C5%8D_Kajii_while_a_student_at_Third_Higher_School.jpg",
+   "by": "『梶井基次郎小説全集』上巻（1936年、作品社）所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "crop_note": "楕円形の写真の内側を切り抜いた。",
+   "year_approx": true,
+   "basis": "Commons の説明「第三高等学校在学中に撮影」。在学は1919年9月〜1924年3月で、中ごろの1921年を置いた（幅は18〜23歳）。画像は国立国会図書館「近代日本人の肖像」（https://www.ndl.go.jp/portrait/datas/6239 の1枚目）から取った。",
+   "w": 440,
+   "h": 560
+  },
   {
    "file": "kajii-age-1925.jpg",
    "year": 1925,
@@ -2074,6 +2533,21 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "hori-age-1934.jpg",
+   "year": 1934,
+   "age": 29,
+   "cap": "信州の追分で",
+   "page": "https://dl.ndl.go.jp/pid/1218580/1/5",
+   "by": "『狐の手套』（野田書房、1936年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "余白を切り落とし、上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "口絵の説明に「信州追分にて 一九三四年」とある。誕生日は12月28日なので29歳とした。"
   },
   {
    "file": "hori-age-1935.jpg",
@@ -2126,9 +2600,39 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "hori-age-1952.jpg",
+   "year": 1952,
+   "age": 47,
+   "cap": "亡くなる前の年の春",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo-Hori_Tatuo_and_Tae_in_1952.png",
+   "by": "『新潮日本文学アルバム17 堀辰雄』（1984年）に掲載、撮影者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "2人の写真の右が堀。左の妻 多恵を外して切り抜いた。",
+   "year_approx": false,
+   "basis": "Commons の撮影日の欄に「Spring in 1952」とある。"
   }
  ],
  "中原中也": [
+  {
+   "file": "chuya-age-1910.jpg",
+   "year": 1910,
+   "age": 3,
+   "cap": "両親と",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakahara_Tyuuya_and_Parents.jpg",
+   "by": "中原家旧蔵、作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "crop_note": "両親との3人の写真から、手前の子ども（中也）を切り抜いた。",
+   "year_approx": true,
+   "basis": "Commons の説明の撮影日「1910頃」（出典は『新潮日本文学アルバム』）。年に幅がある。",
+   "w": 400,
+   "h": 509
+  },
   {
    "file": "chuya-age-1925.jpg",
    "year": 1925,
@@ -2141,9 +2645,72 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "chuya-age-1933.jpg",
+   "year": 1933,
+   "age": 26,
+   "cap": "上野孝子との結婚の記念に",
+   "page": "https://commons.wikimedia.org/wiki/File:Chuya1933.jpg",
+   "by": "中原思郎",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "crop_note": "夫婦の写真から、右の男性（中也）を切り抜いた。",
+   "year_approx": false,
+   "basis": "Commons の撮影日「1933-12-01」と説明「1933年に結婚した中原中也と上野孝子」（出典は中原中也記念館）。",
+   "w": 240,
+   "h": 305,
+   "date": "1933-12"
+  },
+  {
+   "file": "chuya-age-1936.jpg",
+   "year": 1936,
+   "age": 29,
+   "cap": "29歳の中原中也",
+   "page": "https://commons.wikimedia.org/wiki/File:Chuya1936.jpg",
+   "by": "中原家旧蔵、作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "crop_note": "周囲を切り抜いた。",
+   "year_approx": false,
+   "basis": "Commons の撮影日と説明「Nakahara Chūya, 1936」（出典は中原中也記念館）。月は書かれていない。",
+   "w": 390,
+   "h": 496
   }
  ],
  "泉鏡花": [
+  {
+   "file": "kyoka-age-1910.jpg",
+   "year": 1910,
+   "age": 36,
+   "cap": "紋付の羽織で",
+   "page": "https://dl.ndl.go.jp/pid/979013/1/6",
+   "by": "『鏡花全集』巻七（春陽堂、1926年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "余白を切り落とし、上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "『鏡花全集』巻七の口絵の前の薄紙（コマ5）に「明治四十三年三月」とある。",
+   "date": "1910-03"
+  },
+  {
+   "file": "kyoka-age-1913.jpg",
+   "year": 1913,
+   "age": 39,
+   "cap": "39歳の泉鏡花",
+   "page": "https://dl.ndl.go.jp/pid/988576/1/7",
+   "by": "『鏡花全集』巻十二（春陽堂、1926年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "立ち姿の写真から上半身を切り抜いた。画像は国立国会図書館「近代日本人の肖像」（datas/230）の1枚目で、口絵と同じ写真。",
+   "year_approx": false,
+   "basis": "『鏡花全集』巻十二の口絵の前の薄紙（コマ6）に「大正二年十月」とある。11月4日の誕生日より前なので39歳。",
+   "date": "1913-10"
+  },
   {
    "file": "kyoka-age-1938.jpg",
    "year": 1938,
@@ -2178,7 +2745,7 @@
    "file": "yokomitsu-age-1928.jpg",
    "year": 1928,
    "age": 30,
-   "cap": "30歳になる年の横光",
+   "cap": "横光利一",
    "page": "https://commons.wikimedia.org/wiki/File:Yokomitsu_Riichi.JPG",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
@@ -2188,20 +2755,83 @@
    "crop_note": ""
   },
   {
+   "file": "yokomitsu-age-1934.jpg",
+   "year": 1934,
+   "age": 36,
+   "cap": "本を積んだ書斎で",
+   "page": "https://www.ndl.go.jp/portrait/datas/6087",
+   "by": "撮影者不詳、『書物展望』4巻6号（1934年6月）所載、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "書斎で火鉢の前に座る横長の写真から、中央の本人を切り抜いた。",
+   "year_approx": true,
+   "basis": "国立国会図書館「近代日本人の肖像」横光利一の4枚目。掲載資料は『書物展望』4巻6号（1934年6月、pid 3555436）。撮影年の記載はなく、掲載誌の発行年月による。"
+  },
+  {
    "file": "yokomitsu-age-1937.jpg",
    "year": 1937,
    "age": 38,
-   "cap": "38歳の横光。1937年2月の撮影",
+   "cap": "横光利一",
    "page": "https://commons.wikimedia.org/wiki/File:Riichi_Yokomitsu_01.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": ""
+   "crop_note": "",
+   "date": "1937-02"
+  },
+  {
+   "file": "yokomitsu-age-1939.jpg",
+   "year": 1939,
+   "age": 41,
+   "cap": "菊池寛、火野葦平、久米正雄との会食で",
+   "page": "https://commons.wikimedia.org/wiki/File:HinoAshihei-Nov_1939.png",
+   "by": "撮影者不詳、『1億人の昭和史 2』（毎日新聞社、1975年）80頁所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 352,
+   "h": 448,
+   "crop_note": "4人が並ぶ写真の左から3人目を切り抜いた。",
+   "year_approx": false,
+   "basis": "Commons の撮影日の欄に1939年11月とある。並び順は説明文の「左から順に菊池寛、火野葦平、横光利一、久米正雄」による。",
+   "date": "1939-11"
   }
  ],
  "斎藤茂吉": [
+  {
+   "file": "mokichi-age-1892.jpg",
+   "year": 1892,
+   "age": 10,
+   "cap": "父の守谷伝右衛門と",
+   "page": "https://commons.wikimedia.org/wiki/File:Mokichi_Saito.1892.jpg",
+   "by": "『日本現代文学全集』51巻（1966年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "父と2人の写真から、右の本人のみを切り抜いた",
+   "year_approx": true,
+   "basis": "Commons の説明文「斎藤茂吉（右）と実父・守谷伝右衛門（1892年）」。日付欄は「1892年頃」"
+  },
+  {
+   "file": "mokichi-age-1920.jpg",
+   "year": 1920,
+   "age": 38,
+   "cap": "長崎で、島木赤彦たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Saito_Mokichi_and_Ajahiko_Shimagi_etc.jpg",
+   "by": "『日本現代文学全集』51巻（1966年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 242,
+   "h": 308,
+   "crop_note": "4人の写真から、左端の本人のみを切り抜いた",
+   "year_approx": false,
+   "basis": "Commons の説明文「左から、歌人・斎藤茂吉、斎藤の妻・輝子、歌人・島木赤彦、俳人・土橋青村（長崎にて、1920年7月）」",
+   "date": "1920-07"
+  },
   {
    "file": "mokichi-age-1923.jpg",
    "year": 1923,
@@ -2214,6 +2844,37 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "mokichi-age-1933.jpg",
+   "year": 1933,
+   "age": 51,
+   "cap": "書斎で",
+   "page": "https://www.ndl.go.jp/portrait/datas/6255",
+   "by": "『書物展望』3巻7号（1933年7月）の口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "w": 440,
+   "h": 560,
+   "crop_note": "書斎全体の写真から、本人の上半身を切り抜いた",
+   "year_approx": true,
+   "basis": "国立国会図書館「近代日本人の肖像」斎藤茂吉の7枚目。出典は同サイトのデータで『書物展望』3巻7号（1933年7月、pid 3555424）6コマ、目次に「口絵 書斎に於ける斎藤茂吉氏」とある。撮影年の記載は確認できず、掲載誌の発行年を採った"
+  },
+  {
+   "file": "mokichi-age-1950.jpg",
+   "year": 1950,
+   "age": 68,
+   "cap": "68歳の斎藤茂吉",
+   "page": "https://commons.wikimedia.org/wiki/File:Mokichi_Saito.1950.jpg",
+   "by": "田村茂（『斎藤茂吉秀歌』中央公論社、1951年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "顔が画面の大半を占める写真のため、頭を切らない範囲を優先した。顔の中心は上から約半分の位置",
+   "year_approx": false,
+   "basis": "Commons の説明文「歌人・斎藤茂吉の写真（1950年6月）」",
+   "date": "1950-06"
   }
  ],
  "中島敦": [
@@ -2221,14 +2882,15 @@
    "file": "atsushi-age-1934.jpg",
    "year": 1934,
    "age": 24,
-   "cap": "1934年2月の記念写真",
+   "cap": "記念写真",
    "page": "https://commons.wikimedia.org/wiki/File:Nakajima_Atsushi_1934-02_(1)_sa.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "机に向かう写真から、上半身を切り抜いた。"
+   "crop_note": "机に向かう写真から、上半身を切り抜いた。",
+   "date": "1934-02"
   },
   {
    "file": "atsushi-age-1937.jpg",
@@ -2249,27 +2911,29 @@
    "file": "kotaro-age-1912.jpg",
    "year": 1912,
    "age": 28,
-   "cap": "1912年1月、『白樺』同人の記念写真",
+   "cap": "『白樺』同人の記念写真",
    "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "集合写真から、本人を切り抜いた。"
+   "crop_note": "集合写真から、本人を切り抜いた。",
+   "date": "1912-01"
   },
   {
    "file": "kotaro-age-1919.jpg",
    "year": 1919,
    "age": 36,
-   "cap": "1919年4月、『白樺』十周年の記念写真",
+   "cap": "『白樺』十周年の記念写真",
    "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_10th_anniversary.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "集合写真から、本人を切り抜いた。"
+   "crop_note": "集合写真から、本人を切り抜いた。",
+   "date": "1919-04"
   },
   {
    "file": "kotaro-age-1951.jpg",
@@ -2303,20 +2967,21 @@
    "file": "ton-age-1912.jpg",
    "year": 1912,
    "age": 23,
-   "cap": "1912年1月、『白樺』同人の記念写真",
+   "cap": "『白樺』同人の記念写真",
    "page": "https://commons.wikimedia.org/wiki/File:Shirakaba_members-1912.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "集合写真から、本人を切り抜いた。"
+   "crop_note": "集合写真から、本人を切り抜いた。",
+   "date": "1912-01"
   },
   {
    "file": "ton-age-1938.jpg",
    "year": 1938,
    "age": 49,
-   "cap": "1938年、泉鏡花との写真",
+   "cap": "泉鏡花との写真",
    "page": "https://commons.wikimedia.org/wiki/File:Mr.Izumi_Ky%C5%8Dka_and_Satomi-san_-_1938_-_Kimura_Ihei.png",
    "by": "木村伊兵衛",
    "lic": "パブリックドメイン",
@@ -2329,20 +2994,21 @@
    "file": "ton-age-1941.jpg",
    "year": 1941,
    "age": 53,
-   "cap": "1941年10月、小村雪岱遺作展の記念写真",
+   "cap": "小村雪岱遺作展の記念写真",
    "page": "https://commons.wikimedia.org/wiki/File:Commemorative_photo_of_the_Komura_Settai_Posthumous_Works_Exhibition.jpg",
    "by": "作者不詳（『さしゑ』3号、1956年2月に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "集合写真から、本人を切り抜いた。"
+   "crop_note": "集合写真から、本人を切り抜いた。",
+   "date": "1941-10"
   },
   {
    "file": "ton-age-1948.jpg",
    "year": 1948,
    "age": 60,
-   "cap": "1948年、高木静園の撮影",
+   "cap": "高木静園の撮影",
    "page": "https://commons.wikimedia.org/wiki/File:Satomi_Ton_01.jpg",
    "by": "高木静園",
    "lic": "パブリックドメイン",
@@ -2355,20 +3021,21 @@
    "file": "ton-age-1952.jpg",
    "year": 1952,
    "age": 64,
-   "cap": "1952年10月の写真",
+   "cap": "里見弴",
    "page": "https://commons.wikimedia.org/wiki/File:Ton_Satomi_01.jpg",
    "by": "作者不詳（角川書店『昭和文学全集』33巻、1954年に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "上半身を切り抜いた。"
+   "crop_note": "上半身を切り抜いた。",
+   "date": "1952-10"
   },
   {
    "file": "ton-age-1953.jpg",
    "year": 1953,
    "age": 65,
-   "cap": "1953年、田村茂の撮影",
+   "cap": "田村茂の撮影",
    "page": "https://commons.wikimedia.org/wiki/File:Satomi_Ton_photographed_by_Shigeru_Tamura.jpg",
    "by": "田村茂",
    "lic": "パブリックドメイン",
@@ -2379,6 +3046,21 @@
   }
  ],
  "檀一雄": [
+  {
+   "file": "dan-age-1949.jpg",
+   "year": 1949,
+   "age": 37,
+   "cap": "37歳の檀一雄",
+   "page": "https://commons.wikimedia.org/wiki/File:Dan_Kazuo_in_1949.png",
+   "by": "林忠彦（1949年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 341,
+   "h": 434,
+   "crop_note": "食卓に向かう写真から上半身を切り抜いた",
+   "year_approx": false,
+   "basis": "Wikimedia Commons の説明に「檀一雄」（昭和24年）、林忠彦撮影、『カストリの時代』所収とある"
+  },
   {
    "file": "dan-age-1955.jpg",
    "year": 1955,
@@ -2395,84 +3077,152 @@
  ],
  "若山牧水": [
   {
+   "file": "bokusui-age-1901.jpg",
+   "year": 1901,
+   "age": 15,
+   "cap": "延岡中学校のころ、学友と",
+   "page": "https://dl.ndl.go.jp/pid/1883175/1/4",
+   "by": "作者不詳（『牧水全集』第10巻、改造社、1930年に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "3人の写真から、左端の牧水を切り抜いた。",
+   "year_approx": false,
+   "basis": "『牧水全集』第10巻（国立国会図書館デジタルコレクション、コマ4）の口絵の説明に「明治三十四年二月・左端」とある。1885年8月24日生まれで、誕生日より前のため15歳。",
+   "date": "1901-02"
+  },
+  {
    "file": "bokusui-age-1907.jpg",
    "year": 1907,
    "age": 21,
-   "cap": "1907年7月、和服の写真",
+   "cap": "和服の写真",
    "page": "https://dl.ndl.go.jp/pid/1259745/1/4",
    "by": "作者不詳（『牧水全集』第11巻、改造社に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "2人が写る写真から、左の人物を切り抜いた。"
+   "crop_note": "2人が写る写真から、左の人物を切り抜いた。",
+   "date": "1907-07"
   },
   {
    "file": "bokusui-age-1909.jpg",
    "year": 1909,
    "age": 24,
-   "cap": "1909年12月、福永挽歌、佐藤緑葉との写真",
+   "cap": "福永挽歌、佐藤緑葉との写真",
    "page": "https://commons.wikimedia.org/wiki/File:Wakayama_Bokusui_and_Fukunaga_Banka_Satou_Ryokuyo.jpg",
    "by": "作者不詳（『牧水全集』第1巻、改造社に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "3人が写る写真から、左端の人物を切り抜いた。"
+   "crop_note": "3人が写る写真から、左端の人物を切り抜いた。",
+   "date": "1909-12"
   },
   {
    "file": "bokusui-age-1910.jpg",
    "year": 1910,
    "age": 24,
-   "cap": "1910年7月、麦わら帽子をかぶった牧水",
+   "cap": "麦わら帽子をかぶった牧水",
    "page": "https://dl.ndl.go.jp/pid/1883090/1/4",
    "by": "作者不詳（『牧水全集』第1巻、改造社に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "立ち姿の写真の上半身を切り抜いた。"
+   "crop_note": "立ち姿の写真の上半身を切り抜いた。",
+   "date": "1910-07"
   },
   {
    "file": "bokusui-age-1913.jpg",
    "year": 1913,
    "age": 27,
-   "cap": "1913年1月の牧水",
+   "cap": "若山牧水",
    "page": "https://dl.ndl.go.jp/pid/1259745/1/5",
    "by": "作者不詳（『牧水全集』第11巻、改造社に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "上半身の写真の周囲を切り抜いた。"
+   "crop_note": "上半身の写真の周囲を切り抜いた。",
+   "date": "1913-01"
+  },
+  {
+   "file": "bokusui-age-1919.jpg",
+   "year": 1919,
+   "age": 34,
+   "cap": "夏、林の小道で",
+   "page": "https://dl.ndl.go.jp/pid/1883098/1/4",
+   "by": "作者不詳（『牧水全集』第2巻、改造社、1930年に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身の写真から、上半身を切り抜いた。",
+   "year_approx": true,
+   "basis": "『牧水全集』第2巻（同、コマ4）の口絵の説明に「大正八年夏」とある。撮影が誕生日（8月24日）の前か後かは不明で、年齢は1919年−1885年とした。"
+  },
+  {
+   "file": "bokusui-age-1923.jpg",
+   "year": 1923,
+   "age": 37,
+   "cap": "書斎で",
+   "page": "https://dl.ndl.go.jp/pid/1883157/1/4",
+   "by": "作者不詳（『牧水全集』第8巻、改造社、1929年に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "書斎の写真から、机に向かう上半身を切り抜いた。",
+   "year_approx": false,
+   "basis": "『牧水全集』第8巻（同、コマ4）の口絵の説明に「書斎にて（大正十二年三月）」とある。誕生日より前のため37歳。",
+   "date": "1923-03"
   },
   {
    "file": "bokusui-age-1928.jpg",
    "year": 1928,
    "age": 42,
-   "cap": "1928年1月の牧水",
+   "cap": "若山牧水",
    "page": "https://dl.ndl.go.jp/pid/1883120/1/4",
    "by": "作者不詳（『牧水全集』第4巻、改造社に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "上半身の写真の周囲を切り抜いた。"
+   "crop_note": "上半身の写真の周囲を切り抜いた。",
+   "date": "1928-01"
   }
  ],
  "与謝野鉄幹": [
   {
+   "file": "tekkan-age-1912.jpg",
+   "year": 1912,
+   "age": 39,
+   "cap": "フィレンツェで、宿の主人夫婦と",
+   "page": "https://dl.ndl.go.jp/pid/951380/1/252",
+   "by": "与謝野寛・晶子『巴里より』（金尾文淵堂、1914年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 308,
+   "h": 392,
+   "crop_note": "3人の写真の左端が本人。説明「ホテル・コツテイニイの主人夫婦と予」の右からの並び順と、ただ1人の日本人であることで位置を決めた。右端に主人の妻の髪と肩がわずかに残る",
+   "year_approx": true,
+   "basis": "『巴里より』の「フィレンチェ」の章（454ページ）の写真。写真に撮影年の記載はない。「予」（寛）が欧州にいたのは1911年11月の出発から後で、フィレンツェの章は「妻を送りて」の章より後、イタリアから戻って書いた次の章の日付は12月10日。このため1912年の秋から12月初めまでの撮影とした"
+  },
+  {
    "file": "tekkan-age-1931.jpg",
    "year": 1931,
    "age": 58,
-   "cap": "1931年5月22日、函館での記念写真",
+   "cap": "函館での記念写真",
    "page": "https://commons.wikimedia.org/wiki/File:Miyazaki_Ikuu1931.jpg",
    "by": "作者不詳（宮崎郁雨『函館の砂』、1960年に掲載）",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 250,
    "h": 318,
-   "crop_note": "集合写真から、前列左の人物を切り抜いた。"
+   "crop_note": "集合写真から、前列左の人物を切り抜いた。",
+   "date": "1931-05-22"
   }
  ],
  "高浜虚子": [
@@ -2506,7 +3256,7 @@
    "file": "kyoshi-age-1953.jpg",
    "year": 1953,
    "age": 79,
-   "cap": "1953年の虚子。『昭和文学全集』43巻（1954年）所収",
+   "cap": "『昭和文学全集』43巻（1954年）所収",
    "page": "https://commons.wikimedia.org/wiki/File:Kyoshi_Takahama_02.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
@@ -2518,23 +3268,69 @@
  ],
  "小泉八雲": [
   {
+   "file": "yakumo-age-1858.jpg",
+   "year": 1858,
+   "age": 8,
+   "cap": "大叔母のブレナン夫人と",
+   "page": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn_-_age_8.jpg",
+   "by": "George M. Gould『Concerning Lafcadio Hearn』（1908年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "2人の写真の左に立つ少年が八雲。右に座る大叔母を除いて切り抜いた。右端に大叔母の襟がわずかに残る",
+   "year_approx": true,
+   "basis": "Gould『Concerning Lafcadio Hearn』（1908年）の図版一覧に「HEARN AT ABOUT THE AGE OF EIGHT, FROM A PHOTOGRAPH」とある。撮影年の記載はなく、8歳ごろから1858年とした"
+  },
+  {
+   "file": "yakumo-age-1866.jpg",
+   "year": 1866,
+   "age": 16,
+   "cap": "16歳ごろの小泉八雲",
+   "page": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn_-_age_16.jpg",
+   "by": "Elizabeth Bisland 編『The Japanese Letters of Lafcadio Hearn』（1910年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "椅子に座る全身の写真から上半身を切り抜いた",
+   "year_approx": true,
+   "basis": "Wikimedia Commons の説明に「circa 1866 (after his eye injury)」とある"
+  },
+  {
+   "file": "yakumo-age-1873.jpg",
+   "year": 1873,
+   "age": 23,
+   "cap": "23歳ごろの小泉八雲",
+   "page": "https://www.gutenberg.org/cache/epub/42312/pg42312-images.html",
+   "by": "Elizabeth Bisland『The Life and Letters of Lafcadio Hearn』第1巻（1906年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 396,
+   "h": 504,
+   "crop_note": "楕円形の写真。11:14 に収めたため、四隅に楕円の外の白地と縁の線が残る",
+   "year_approx": true,
+   "basis": "『The Life and Letters of Lafcadio Hearn』第1巻（1906年）50ページ対向の図版。図版一覧に「From a photograph taken about 1873」とある"
+  },
+  {
    "file": "yakumo-age-1888.jpg",
    "year": 1888,
    "age": 38,
-   "cap": "1888年8月24日にマルティニーク島で撮った八雲",
+   "cap": "マルティニーク島で",
    "page": "https://commons.wikimedia.org/wiki/File:Picture_of_Lafcadio_Hearn.jpg",
    "by": "作者不詳、George M. Gould『Concerning Lafcadio Hearn』（1908年）所収",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "胸から上の写真の周囲を切り抜いた。"
+   "crop_note": "胸から上の写真の周囲を切り抜いた。",
+   "date": "1888-08-24"
   },
   {
    "file": "yakumo-age-1889.jpg",
    "year": 1889,
    "age": 39,
-   "cap": "1889年にフィラデルフィアで撮った八雲",
+   "cap": "フィラデルフィアで",
    "page": "https://commons.wikimedia.org/wiki/File:Lafcadio_Hearn_in_1889.jpg",
    "by": "F. グーテクンスト、George M. Gould『Concerning Lafcadio Hearn』（1908年）所収",
    "lic": "パブリックドメイン",
@@ -2547,14 +3343,15 @@
    "file": "yakumo-age-1894.jpg",
    "year": 1894,
    "age": 44,
-   "cap": "1894年7月、熊本の第五高等中学校の卒業写真に写る八雲",
+   "cap": "熊本の第五高等中学校の卒業写真に写る八雲",
    "page": "https://commons.wikimedia.org/wiki/File:5th_Higher_School_Graduate_July_1894.jpg",
    "by": "撮影者不詳、田部隆次訳註『Diaries & Letters』（北星堂書店、1920年）所収",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 200,
    "h": 255,
-   "crop_note": "集合写真から、最前列の右から2人目を切り抜いた。位置は本の説明文による。"
+   "crop_note": "集合写真から、最前列の右から2人目を切り抜いた。位置は本の説明文による。",
+   "date": "1894-07"
   }
  ],
  "大江健三郎": [
@@ -2616,7 +3413,7 @@
    "file": "roka-age-1899.jpg",
    "year": 1899,
    "age": 30,
-   "cap": "1899年の夏、逗子で本を読む蘆花",
+   "cap": "夏、逗子で本を読む",
    "page": "https://dl.ndl.go.jp/pid/1883446",
    "by": "作者不詳、『蘆花全集』第6巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
    "lic": "パブリックドメイン",
@@ -2629,68 +3426,103 @@
    "file": "roka-age-1901.jpg",
    "year": 1901,
    "age": 32,
-   "cap": "1901年1月、東京で写した蘆花",
+   "cap": "東京で写した蘆花",
    "page": "https://dl.ndl.go.jp/pid/1883446",
    "by": "作者不詳、『蘆花全集』第6巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "夫婦の写真から、蘆花を切り抜いた。"
+   "crop_note": "夫婦の写真から、蘆花を切り抜いた。",
+   "date": "1901-01"
+  },
+  {
+   "file": "roka-age-1909.jpg",
+   "year": 1909,
+   "age": 40,
+   "cap": "粕谷の家の庭で、家族と夕食の卓を囲む",
+   "page": "https://dl.ndl.go.jp/pid/1883475/1/5",
+   "by": "作者不詳、『蘆花全集』第9巻（1928年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "横向きに刷られた3人の写真を起こし、左の人物（ただ1人の成人男性）を切り抜いた。",
+   "year_approx": true,
+   "basis": "口絵の説明「明治の四十二、（村居第二年の夏）緑蔭深き草屋の庭前に手作の玉蜀黍を興じつつ夕餉の卓を囲みて」。粕谷への転居は1907年2月で、村居第二年を1908年と読む余地があるため、年は約とした。",
+   "w": 440,
+   "h": 560
   },
   {
    "file": "roka-age-1918.jpg",
    "year": 1918,
    "age": 49,
-   "cap": "1918年2月、書斎の蘆花",
+   "cap": "書斎の蘆花",
    "page": "https://dl.ndl.go.jp/pid/1883483",
    "by": "作者不詳、『蘆花全集』第10巻（1928〜1930年）所収、国立国会図書館デジタルコレクション",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "周囲を切り抜いた。"
+   "crop_note": "周囲を切り抜いた。",
+   "date": "1918-02"
   },
   {
    "file": "roka-age-1920.jpg",
    "year": 1920,
    "age": 51,
-   "cap": "1920年2月10日、世界一周の旅で訪れたニューヨークの蘆花",
+   "cap": "世界一周の旅で訪れたニューヨークの蘆花",
    "page": "https://www.ndl.go.jp/portrait/datas/297",
    "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
    "lic": "パブリックドメイン",
    "licurl": "https://www.ndl.go.jp/portrait/about",
    "w": 440,
    "h": 560,
-   "crop_note": "周囲を切り抜いた。"
+   "crop_note": "周囲を切り抜いた。",
+   "date": "1920-02-10"
   }
  ],
  "小川未明": [
   {
+   "file": "mimei-age-1934.jpg",
+   "year": 1934,
+   "age": 52,
+   "cap": "『童話と随筆』の口絵",
+   "page": "https://dl.ndl.go.jp/pid/1225193/1/6",
+   "by": "『童話と随筆』（1934年、日本童話協会出版部）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "crop_note": "署名の入った下の部分を外して切り抜いた。",
+   "year_approx": true,
+   "basis": "口絵の説明は「著者」のみ。本人の新刊（1934年）に載った肖像で、刊行年を撮影年の目安にした。",
+   "w": 440,
+   "h": 560
+  },
+  {
    "file": "mimei-age-1937.jpg",
    "year": 1937,
    "age": 54,
-   "cap": "1937年2月、児童文学者の集まりで",
+   "cap": "児童文学者の集まりで",
    "page": "https://commons.wikimedia.org/wiki/File:Children%27s_literature_authors_in_Japan.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "12人が写る写真から、後列左から2人目を切り抜いた。"
+   "crop_note": "12人が写る写真から、後列左から2人目を切り抜いた。",
+   "date": "1937-02"
   },
   {
    "file": "mimei-age-1942.jpg",
    "year": 1942,
    "age": 60,
-   "cap": "1942年9月2日、坪田譲治らと",
+   "cap": "坪田譲治らと",
    "page": "https://commons.wikimedia.org/wiki/File:Children%27s_literature_authors_2_in_Japan.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "4人が写る写真から、左から2人目を切り抜いた。"
+   "crop_note": "4人が写る写真から、左から2人目を切り抜いた。",
+   "date": "1942-09-02"
   },
   {
    "file": "mimei-age-1948.jpg",
@@ -2737,14 +3569,15 @@
    "file": "arishima-age-1915.jpg",
    "year": 1915,
    "age": 37,
-   "cap": "1915年3月の武郎。農科大学の退職の手続きで札幌を訪れた月",
+   "cap": "農科大学の退職の手続きで訪れた札幌で",
    "page": "https://commons.wikimedia.org/wiki/File:Arishima_Takeo.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 264,
    "h": 336,
-   "crop_note": "立ち姿の写真から上半身を切り抜いた。"
+   "crop_note": "立ち姿の写真から上半身を切り抜いた。",
+   "date": "1915-03"
   }
  ],
  "二葉亭四迷": [
@@ -2752,17 +3585,34 @@
    "file": "futabatei-age-1908.jpg",
    "year": 1908,
    "age": 44,
-   "cap": "1908年11月、ペテルブルグで冬帽と外套を着けて撮った二葉亭",
+   "cap": "ペテルブルグで冬帽と外套を着けて撮った二葉亭",
    "page": "https://www.ndl.go.jp/portrait/datas/322",
    "by": "作者不詳、『うき草 ルーヂン』（改造社、1940年）所収、国立国会図書館「近代日本人の肖像」",
    "lic": "パブリックドメイン",
    "licurl": "https://www.ndl.go.jp/portrait/about",
    "w": 440,
    "h": 560,
-   "crop_note": "肖像写真の周囲を切り抜いた。"
+   "crop_note": "肖像写真の周囲を切り抜いた。",
+   "date": "1908-11"
   }
  ],
  "三木露風": [
+  {
+   "file": "rofu-age-1940.jpg",
+   "year": 1940,
+   "age": 51,
+   "cap": "「ふるさとの」の詩碑の除幕式で",
+   "page": "https://commons.wikimedia.org/wiki/File:Miki_rofu_kahi.jpg",
+   "by": "大塚徹、八木好美（詩集『花と獏と』に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "5人の集合写真から、前列中央の露風を切り抜いた。説明の並び順は、前列左から吉川則比古、三木露風、三木なか。左右に隣の人の一部が写る。",
+   "year_approx": false,
+   "basis": "Wikimedia Commons の説明に「三木露風ふるさとの詩碑除幕式での記念撮影」、日付1940年11月11日とある。作者名は同じ説明の記載に従った。1889年6月23日生まれのため51歳。",
+   "date": "1940-11-11"
+  },
   {
    "file": "rofu-age-1948.jpg",
    "year": 1948,
@@ -2792,6 +3642,21 @@
  ],
  "堀口大學": [
   {
+   "file": "daigaku-age-1924.jpg",
+   "year": 1924,
+   "age": 32,
+   "cap": "ルーマニアの英国大使館の仮装舞踏会で",
+   "page": "https://commons.wikimedia.org/wiki/File:Horiguchi_Daigaku.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 231,
+   "h": 294,
+   "crop_note": "上半身の写真の、下と左右の端を切り落とした。",
+   "year_approx": false,
+   "basis": "Wikimedia Commons の説明文に「大正13年（1924年）ルーマニア、英国大使館仮装舞踏会」、日付欄に「1924」とある。撮影の月日は書かれていないため、誕生日（1月8日）を過ぎたものとして数えた。"
+  },
+  {
    "file": "daigaku-age-1948.jpg",
    "year": 1948,
    "age": 56,
@@ -2806,6 +3671,21 @@
   }
  ],
  "徳田秋声": [
+  {
+   "file": "shusei-age-1928.jpg",
+   "year": 1928,
+   "age": 56,
+   "cap": "56歳ごろの徳田秋声",
+   "page": "https://dl.ndl.go.jp/pid/2627925/1/4",
+   "by": "『現代日本文学全集』第18篇（改造社、1928年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "余白を切り落とし、胸から上を切り抜いた。",
+   "year_approx": true,
+   "basis": "口絵の説明は「最近の徳田秋聲氏」で、撮影年の記載はない。本の刊行年（1928年）を year とした。"
+  },
   {
    "file": "shusei-age-1938.jpg",
    "year": 1938,
@@ -2823,7 +3703,7 @@
    "file": "shusei-age-1939.jpg",
    "year": 1939,
    "age": 67,
-   "cap": "1939年の秋声。『昭和文学全集』11巻（1953年）所収",
+   "cap": "『昭和文学全集』11巻（1953年）所収",
    "page": "https://commons.wikimedia.org/wiki/File:Shusei_Tokuda_01.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
@@ -2838,7 +3718,7 @@
    "file": "yukichi-age-1860.jpg",
    "year": 1860,
    "age": 25,
-   "cap": "1860年、咸臨丸で渡ったサンフランシスコの写真館で写した福沢",
+   "cap": "咸臨丸で渡ったサンフランシスコの写真館で写した福沢",
    "page": "https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi_with_the_girl_of_the_photo_studio.jpg",
    "by": "ウィリアム・シュー",
    "lic": "パブリックドメイン",
@@ -2851,7 +3731,7 @@
    "file": "yukichi-age-1862-paris.jpg",
    "year": 1862,
    "age": 27,
-   "cap": "1862年、幕府の遣欧使節の随員として訪れたパリで写した福沢",
+   "cap": "幕府の遣欧使節の随員として訪れたパリで写した福沢",
    "page": "https://commons.wikimedia.org/wiki/File:FukuzawaYukichi.jpg",
    "by": "フィリップ＝ジャック・ポトー",
    "lic": "パブリックドメイン",
@@ -2864,7 +3744,7 @@
    "file": "yukichi-age-1862-berlin.jpg",
    "year": 1862,
    "age": 27,
-   "cap": "1862年、遣欧使節の随員として訪れたベルリンで写した福沢",
+   "cap": "遣欧使節の随員として訪れたベルリンで写した福沢",
    "page": "https://commons.wikimedia.org/wiki/File:Yukichi_Fukuzawa_Berlin2.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
@@ -2877,7 +3757,7 @@
    "file": "yukichi-age-1874.jpg",
    "year": 1874,
    "age": 39,
-   "cap": "1874年、乗馬服を着た福沢。『続福沢全集』第2巻（1933年）所収",
+   "cap": "乗馬服を着た福沢。『続福沢全集』第2巻（1933年）所収",
    "page": "https://www.ndl.go.jp/portrait/datas/185",
    "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
    "lic": "パブリックドメイン",
@@ -2890,7 +3770,7 @@
    "file": "yukichi-age-1887.jpg",
    "year": 1887,
    "age": 52,
-   "cap": "1887年の福沢。『続福沢全集』第1巻（1933年）所収",
+   "cap": "『続福沢全集』第1巻（1933年）所収",
    "page": "https://www.ndl.go.jp/portrait/datas/185",
    "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
    "lic": "パブリックドメイン",
@@ -2903,7 +3783,7 @@
    "file": "yukichi-age-1891.jpg",
    "year": 1891,
    "age": 56,
-   "cap": "1891年頃の福沢。1984年に発行された一万円札の肖像の原画になった写真",
+   "cap": "1984年に発行された一万円札の肖像の原画になった写真",
    "page": "https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi_1891.jpg",
    "by": "作者不詳",
    "lic": "パブリックドメイン",
@@ -2916,7 +3796,7 @@
    "file": "yukichi-age-1900.jpg",
    "year": 1900,
    "age": 65,
-   "cap": "1900年、病後の福沢。『続福沢全集』第5巻所収",
+   "cap": "病後の福沢。『続福沢全集』第5巻所収",
    "page": "https://dl.ndl.go.jp/pid/1078087/1/4",
    "by": "作者不詳、国立国会図書館デジタルコレクション",
    "lic": "パブリックドメイン",
@@ -2958,6 +3838,22 @@
  ],
  "与謝野晶子": [
   {
+   "file": "akiko-age-1912.jpg",
+   "year": 1912,
+   "age": 33,
+   "cap": "パリの住まいの室内で",
+   "page": "https://www.ndl.go.jp/portrait/datas/347",
+   "by": "作者不詳、国立国会図書館「近代日本人の肖像」（原掲載は『日本文学アルバム』第16、筑摩書房、1955年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身の写真から上半身を切り抜き",
+   "year_approx": false,
+   "basis": "菊地英之「与謝野晶子の直感力とフランス女性観」（『日本文學誌要』104号、2021年、https://doi.org/10.15002/00026056）の写真12「B組写真 晶子立ち姿の別カット」と同じ写真（姿勢・長椅子・額の配置が一致）。同論文は、B組の撮影を、寛の喪章から明治天皇の崩御（1912年7月30日）以降とし、同じ組の写真が『ル・ミロワール』1912年8月25日号に載ったとする。誕生日（12月7日）より前",
+   "date": "1912-08"
+  },
+  {
    "file": "akiko-age-1928.jpg",
    "year": 1928,
    "age": 49,
@@ -2969,6 +3865,37 @@
    "w": 200,
    "h": 255,
    "crop_note": "3人が写る写真から、右端の人物を切り抜いた。"
+  },
+  {
+   "file": "akiko-age-1931.jpg",
+   "year": 1931,
+   "age": 52,
+   "cap": "函館で、宮崎郁雨たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Miyazaki_Ikuu1931.jpg",
+   "by": "作者不詳（宮崎郁雨『函館の砂 啄木の歌と私と』1960年の巻頭）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 344,
+   "h": 438,
+   "crop_note": "7人の集合写真の前列中央から切り抜き",
+   "year_approx": false,
+   "basis": "Commons の説明文に「昭和6年5月22日撮影。函館市にて与謝野晶子（前列中央）と与謝野鉄幹（前列左）を囲んで」とある。誕生日（12月7日）より前",
+   "date": "1931-05-22"
+  },
+  {
+   "file": "akiko-age-1934.jpg",
+   "year": 1934,
+   "age": 55,
+   "cap": "自宅で、夫の寛と",
+   "page": "https://commons.wikimedia.org/wiki/File:Akiko_and_Tekkan_Yosano_1934.jpg",
+   "by": "作者不詳（鞍馬寺蔵）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "2人の写真の右側から切り抜き。左下に寛の袖が入る",
+   "year_approx": true,
+   "basis": "Commons の説明文に「与謝野晶子夫妻 自宅にて（晶子55歳頃、寛60歳頃）。鞍馬寺蔵」、日付に「circa 1934」とある。年齢は説明文の「55歳頃」に合わせた"
   }
  ],
  "伊藤整": [
@@ -2989,14 +3916,15 @@
    "file": "sei-age-1952.jpg",
    "year": 1952,
    "age": 47,
-   "cap": "1952年1月18日、チャタレイ裁判の第一審判決の後の伊藤整",
+   "cap": "チャタレイ裁判の第一審判決の後の伊藤整",
    "page": "https://commons.wikimedia.org/wiki/File:Ito_Sei_after_the_1st_Chatterley_trial.jpg",
    "by": "朝日新聞社、『アサヒグラフ』1952年2月6日号所収",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "写真の左右を切り抜いた。"
+   "crop_note": "写真の左右を切り抜いた。",
+   "date": "1952-01-18"
   },
   {
    "file": "sei-age-1953.jpg",
@@ -3043,7 +3971,7 @@
    "file": "kishida-age-1937.jpg",
    "year": 1937,
    "age": 46,
-   "cap": "1937年秋の中国北部への旅行で、北京の城壁に立つ岸田。『現代長篇小説全集』第5巻（1938年1月）の口絵",
+   "cap": "中国北部への旅行で、北京の城壁に立つ。『現代長篇小説全集』第5巻（1938年1月）の口絵",
    "page": "https://commons.wikimedia.org/wiki/File:CNTS-00047730963_%E7%8F%BE%E4%BB%A3%E9%95%B7%E7%AF%87%E5%B0%8F%E8%AA%AA%E5%85%A8%E9%9B%86._%E7%AC%AC5%E5%8D%B7,_%E5%B2%B8%E7%94%B0%E5%9C%8B%E5%A3%AB%E7%AF%87.pdf",
    "by": "作者不詳、国立国会図書館（画像化）",
    "lic": "パブリックドメイン",
@@ -3073,30 +4001,62 @@
    "file": "naoki-age-1932a.jpg",
    "year": 1932,
    "age": 41,
-   "cap": "1932年5月、上海へ飛行機で向かったときの直木。『直木三十五全集』第8巻（1933年）所収",
+   "cap": "上海へ飛行機で向かったときの直木。『直木三十五全集』第8巻（1933年）所収",
    "page": "https://commons.wikimedia.org/wiki/File:Sanjugo_Naoki,_1932.jpg",
    "by": "撮影者不詳、『直木三十五全集』第8巻（改造社、1933年）所収",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "写真の周囲を切り抜いた。"
+   "crop_note": "写真の周囲を切り抜いた。",
+   "date": "1932-05"
   },
   {
    "file": "naoki-age-1932b.jpg",
    "year": 1932,
    "age": 41,
-   "cap": "1932年7月、自宅で碁を打つ直木。日本棋院から初段の免状を受けた",
+   "cap": "自宅で碁を打つ。日本棋院から初段の免状を受けた",
    "page": "https://commons.wikimedia.org/wiki/File:Sanjugo_Naoki_playing_go,_1932.jpg",
    "by": "撮影者不詳、初出は『読売新聞』1932年8月5日、『現代国民文学全集』第28巻（角川書店、1958年）所収",
    "lic": "パブリックドメイン",
    "licurl": "",
    "w": 440,
    "h": 560,
-   "crop_note": "碁盤と免状が写る写真から、人物を切り抜いた。"
+   "crop_note": "碁盤と免状が写る写真から、人物を切り抜いた。",
+   "date": "1932-07"
   }
  ],
  "北原白秋": [
+  {
+   "file": "hakushu-age-1927.jpg",
+   "year": 1927,
+   "age": 42,
+   "cap": "大森馬込の家の庭で",
+   "page": "https://dl.ndl.go.jp/pid/1169014/1/5",
+   "by": "北原白秋『白秋童謡読本 尋4』（采文閣、1931年）",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。画像は国立国会図書館「近代日本人の肖像」北原白秋の3枚目を使用",
+   "year_approx": true,
+   "basis": "同書8コマに「写真 大森馬込にて」とある。白秋が馬込に住んだのは1927年3月頃〜1928年4〜6月（年譜データ v2/北原白秋.json）のため、撮影は1927〜1928年。夏の服装から1927年とした（1928年初夏の可能性が残る）"
+  },
+  {
+   "file": "hakushu-age-1931.jpg",
+   "year": 1931,
+   "age": 46,
+   "cap": "砧村の書斎で",
+   "page": "https://dl.ndl.go.jp/pid/1169015/1/5",
+   "by": "北原白秋『白秋童謡読本 尋6』（采文閣、1931年）",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。画像は国立国会図書館「近代日本人の肖像」北原白秋の6枚目を使用",
+   "year_approx": false,
+   "basis": "同書8コマに「写真 書斎にて（砧村）」とある。白秋が砧村へ移ったのは1931年5月（年譜データ v2/北原白秋.json）、同書の刊行は1931年（昭和6年）のため、撮影は1931年に限られる"
+  },
   {
    "file": "hakushu-age-1935.jpg",
    "year": 1935,
@@ -3200,6 +4160,21 @@
    "h": 544,
    "crop_note": "",
    "year_approx": true
+  },
+  {
+   "file": "abe-age-1967.jpg",
+   "year": 1967,
+   "age": 42,
+   "cap": "42歳ごろの安部公房",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinema-Junpo-1967-January-Special-3.jpg",
+   "by": "『キネマ旬報』1967年1月正月特別号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "下端を切り、11:14 に切り抜いた。",
+   "year_approx": true,
+   "basis": "撮影年の記載はない。掲載誌の発行（1967年1月）を year とした。3月7日の誕生日より前なので42歳。"
   }
  ],
  "井上靖": [
@@ -3247,6 +4222,152 @@
    "crop_note": "3人が写る写真から、左の人物を切り抜いた。口絵の説明に、左から「左千夫」「憲（後）」「節（前）」とある。",
    "year_approx": true,
    "basis": "同書23ページの註に、1905年6月の訪問のとき神崎神社の境内で記念写真を撮ったとある。口絵の説明には年がなく、写る3人が一致することから、口絵をその記念写真と判断した。"
+  }
+ ],
+ "鈴木三重吉": [
+  {
+   "file": "miekichi-age-1927.jpg",
+   "year": 1927,
+   "age": 45,
+   "cap": "馬に乗って",
+   "page": "https://commons.wikimedia.org/wiki/File:CNTS-00047728481_%E9%88%B4%E6%9C%A8%E4%B8%89%E9%87%8D%E5%90%89%E7%AF%87._%E7%AC%AC28%E5%8D%B7.pdf",
+   "by": "『明治大正文学全集』第28巻（春陽堂、1927年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 220,
+   "h": 280,
+   "crop_note": "馬上の全身写真から上半身を切り抜いた。PDF の3ページ目。",
+   "year_approx": true,
+   "basis": "口絵の説明は「最近の鈴木三重吉」で、撮影年の記載はない。本の刊行年（1927年）を year とした。"
+  },
+  {
+   "file": "miekichi-age-1930.jpg",
+   "year": 1930,
+   "age": 47,
+   "cap": "騎道少年団の正装で",
+   "page": "https://dl.ndl.go.jp/pid/1119804/1/4",
+   "by": "『現代日本文学全集』第42篇（改造社、1930年）口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 396,
+   "h": 504,
+   "crop_note": "左上の写真から三重吉の上半身を切り抜いた。右下の弓を持つ人物は森田草平。",
+   "year_approx": false,
+   "basis": "口絵の説明に「騎道少年團正裝の鈴木氏と安土の前に立てる森田氏（昭和五年五月撮影）」とある。",
+   "date": "1930-05"
+  }
+ ],
+ "三好達治": [
+  {
+   "file": "miyoshi-age-1949.jpg",
+   "year": 1949,
+   "age": 49,
+   "cap": "原稿に向かう三好達治",
+   "page": "https://www.ndl.go.jp/portrait/datas/6241",
+   "by": "『小説新潮』3巻13号（1949年11月）の写真口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "w": 440,
+   "h": 560,
+   "crop_note": "上半身を切り抜いた。右下の名札は範囲の外",
+   "year_approx": true,
+   "basis": "国立国会図書館「近代日本人の肖像」三好達治の4枚目。出典は同サイトのデータで『小説新潮』3巻13号（1949年11月、pid 6074646）2コマ、目次に「写真口絵 三好達治」とある。撮影年の記載は確認できず、掲載誌の発行年を採った"
+  }
+ ],
+ "江戸川乱歩": [
+  {
+   "file": "ranpo-age-1939.jpg",
+   "year": 1939,
+   "age": 44,
+   "cap": "書斎の机で",
+   "page": "https://www.ndl.go.jp/portrait/datas/4128",
+   "by": "撮影者不詳、『書物展望』9巻4号（1939年4月）所載、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "書棚の前で机に向かう横長の写真から、中央の本人を切り抜いた。",
+   "year_approx": true,
+   "basis": "国立国会図書館「近代日本人の肖像」江戸川乱歩の2枚目。掲載資料は『書物展望』9巻4号（1939年4月、pid 3555504）。撮影年の記載はなく、掲載誌の発行年月による。"
+  },
+  {
+   "file": "ranpo-age-1950.jpg",
+   "year": 1950,
+   "age": 55,
+   "cap": "55歳ごろの江戸川乱歩",
+   "page": "https://commons.wikimedia.org/wiki/File:Rampo_Edogawa_01.jpg",
+   "by": "撮影者不詳、『毎日グラフ』1950年4月10日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 300,
+   "h": 382,
+   "crop_note": "花の置かれた机で頬に手を当てる写真から、本人の上半身を切り抜いた。",
+   "year_approx": true,
+   "basis": "Commons の説明文に『毎日グラフ』1950年4月10日号とある。撮影年の記載はなく、掲載誌の発行日による。"
+  },
+  {
+   "file": "ranpo-age-1954.jpg",
+   "year": 1954,
+   "age": 59,
+   "cap": "59歳ごろの江戸川乱歩",
+   "page": "https://commons.wikimedia.org/wiki/File:Rampo_Edogawa_02.jpg",
+   "by": "撮影者不詳、『毎日グラフ』1954年10月13日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 300,
+   "h": 382,
+   "crop_note": "卓に向かって座る写真から、本人の上半身を切り抜いた。",
+   "year_approx": true,
+   "basis": "Commons の説明文に『毎日グラフ』1954年10月13日号とある。撮影年の記載はなく、掲載誌の発行日による。発行日は誕生日（10月21日）より前である。"
+  }
+ ],
+ "吉井勇": [
+  {
+   "file": "isamu-age-1929.jpg",
+   "year": 1929,
+   "age": 42,
+   "cap": "42歳ごろの吉井勇",
+   "page": "https://dl.ndl.go.jp/pid/1223913/1/3",
+   "by": "『現代長篇小説全集』第15（吉井勇篇、新潮社、1929年）の扉",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "扉の中央の写真から上半身を切り抜き。下部の印影と写真の外枠は除いた",
+   "year_approx": true,
+   "basis": "撮影年の記載はない。生前の刊行物の扉に載った写真で、同じ扉に昭和4年9月5日の内務省の交付印があるため、刊行年の1929年を目安とした。撮影は1929年9月より前で、数年さかのぼる可能性がある。年齢は誕生日（10月8日）より前として計算"
+  },
+  {
+   "file": "isamu-age-1936.jpg",
+   "year": 1936,
+   "age": 49,
+   "cap": "長崎の崇福寺の門前で",
+   "page": "https://dl.ndl.go.jp/pid/1130715/1/3",
+   "by": "吉井勇『歌境心境』（湯川弘文社、1943年）の口絵",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "全身に近い縦長の写真の左下から、上半身を切り抜き",
+   "year_approx": true,
+   "basis": "口絵の説明文は「長崎崇福寺門前に於ける著者」で、撮影年の記載はない。同じ本の「長崎の雨」（83〜84ページ、52〜53コマ目）に、昭和11年の初夏に長崎に17日間滞在し、友人と崇福寺の門の前に出たとあるため、1936年と推定した。誕生日（10月8日）より前"
+  }
+ ],
+ "山田美妙": [
+  {
+   "file": "bimyo-age-1910.jpg",
+   "year": 1910,
+   "age": 42,
+   "cap": "晩年の山田美妙",
+   "page": "https://commons.wikimedia.org/wiki/File:YamadaBimyo1910.jpg",
+   "by": "作者不詳（『現代日本文学全集 第53篇 小杉天外集・山田美妙集』改造社に掲載）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 300,
+   "h": 382,
+   "crop_note": "楕円形の肖像写真から、顔と肩を切り抜いた。",
+   "year_approx": true,
+   "basis": "Wikimedia Commons の説明に「晩年の山田美妙」「1910年頃」とある。元の本の写真説明は未確認。月日は不明で、年齢は1910年−1868年とした。"
   }
  ]
 }

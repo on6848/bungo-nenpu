@@ -187,6 +187,16 @@ def parts(note):   # 「初出欄」の収録作を (年, 月, 日, 掲載誌) �
         if ti: o[(int(q[2]), int(q[3] or 0) or None, int(q[4] or 0) or None, q[1])].append(ti)
     return o
 key = lambda d: (d[0], d[1] or 13, d[2] or next((v for k, v in (('中', 11), ('下旬', 21), ('末', 28)) if k in d[3]), 0))   # 日が分からないときは「下旬」などの言葉で並べる
+def mourn(c, n):
+    """葬儀・弔問の見出し。亡くなった人が people に入っている記録は「同席」としない"""
+    y = iso_dt(c['from'])
+    def dead(m):
+        l = max((s for s in P[m] if s['end']), key=lambda s: s['end']); d = stay_dt(l, 'end')
+        return m not in ALIVE and d[0] in (y[0], y[0] - 1) and key(d)[:2 if y[1] and not y[2] else 3] <= key(y)[:2 if y[1] and not y[2] else 3]
+    g = [m for m in c['people'] if m in P and dead(m)]
+    if len(g) != 1: return ''
+    v = 'を弔問' if '弔問' in c['detail'] or not re.search('葬儀|告別式|弔辞', c['detail']) else 'の葬儀に参列'
+    return '・'.join(m for m in c['people'] if m != n) + v.replace('を', 'が').replace('の', 'が') if g[0] == n else g[0] + v
 def events(n):
     """年譜の 1 項目 = (日付 (年, 月, 日, 表示), 種類, 見出し, 本文 HTML, 出典 HTML, 滞在の番号)"""
     ev = []; end = life(n)[1]; told = {place(min(P[n], key=lambda s: s['start']))}; met_ = set()   # 都道府県名は、その土地が初めて出る項目にだけ付ける
@@ -226,10 +236,11 @@ def events(n):
     for c in C['events']:
         if n in c['people'] and not c.get('unverified') and c.get('from'):
             o = [m for m in c['people'] if m != n]; z = c.get('to'); q = [x if isinstance(x, str) else x.get('name', '') for x in c.get('others') or []]
-            if o: ev.append((iso_dt(c['from']), '交', '・'.join(o) + {'書簡（期間）': 'との書簡', '書簡': 'との書簡', '誌上': 'と誌上で交流', '葬儀': 'と葬儀で同席', '同居': 'と同居', '絶交': 'と絶交', '旅行': 'と旅行', '訪問': 'と会う', '会合': 'と同席'}.get(c['kind'], 'との交流'), P_(clean(c['detail'], SAID)) + (f'<p class="stage"><b>{"掲載" if c["kind"] == "誌上" else PIN}</b><span>{e(clean(c["place"]))}</span></p>' if c.get('place') and clean(c['place']) else '') + (f'<p class="stage"><b>{"ほかに" if c["kind"] in ("書簡", "書簡（期間）", "誌上") else "同席"}</b><span>{e("、".join(q))}</span></p>' if any(q) else '') + f'<p class="same">{"".join(link(m) for m in o)}</p>', src(c), ('kind', '書簡') if '書簡' in c['kind'] else None))
+            f = mourn(c, n) if c['kind'] == '葬儀' else ''
+            if o: ev.append((iso_dt(c['from']), '交', f or '・'.join(o) + {'書簡（期間）': 'との書簡', '書簡': 'との書簡', '誌上': 'と誌上で交流', '葬儀': 'と葬儀で同席', '同居': 'と同居', '絶交': 'と絶交', '旅行': 'と旅行', '訪問': 'と会う', '会合': 'と同席'}.get(c['kind'], 'との交流'), P_(clean(c['detail'], SAID)) + (f'<p class="stage"><b>{"掲載" if c["kind"] == "誌上" else PIN}</b><span>{e(clean(c["place"]))}</span></p>' if c.get('place') and clean(c['place']) else '') + (f'<p class="stage"><b>{"ほかに" if c["kind"] in ("書簡", "書簡（期間）", "誌上") else "同席"}</b><span>{e("、".join(q))}</span></p>' if any(q) else '') + f'<p class="same">{"".join(link(m) for m in o)}</p>', src(c), ('kind', '書簡') if '書簡' in c['kind'] else None))
     seen = {p['page'] for p in PHOTO.get(n, [])}   # 年譜の写真と同じ原画の切り抜きは載せない
     for p in AGES.get(n, []):
-        if p['page'] not in seen: ev.append(((int(p['year']), None, None, 'この年'), '写', f'{p["age"]}歳{"頃" if p.get("year_approx") else ""}の{n}', f'<img src="../img/{e(p["file"])}" alt="{p["age"]}歳の{e(n)}" width="{p["w"]}" height="{p["h"]}" loading="lazy">' + (f'<p>{e(p["cap"])}</p>' if n not in p['cap'] else ''), f'<small class="lic"><a href="{e(p["page"])}" target="_blank" rel="noopener">{e(p.get("by") or "作者不詳")}／{e(p["lic"])}</a></small>', None))
+        if p['page'] not in seen: ev.append((iso_dt(p.get('date') or p['year']), '写', f'{p["age"]}歳{"頃" if p.get("year_approx") else ""}の{n}', f'<img src="../img/{e(p["file"])}" alt="{p["age"]}歳の{e(n)}" width="{p["w"]}" height="{p["h"]}" loading="lazy">' + (f'<p>{e(p["cap"])}</p>' if n not in p['cap'] else ''), f'<small class="lic"><a href="{e(p["page"])}" target="_blank" rel="noopener">{e(p.get("by") or "作者不詳")}／{e(p["lic"])}</a></small>', None))
     for x in LIKES.get(n, []):   # 好物・趣味・人柄は、出典で分かる時期の項目として載せる
         if x.get('year') and x['kind'] in ICON:
             ev.append(((int(x['year']), None, None, 'この頃'), '好', x['title'], f'<p>{e(x["text"])}</p>', f'<details class="src"><summary>出典</summary><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["src"])}</a>{f'<p>時期の根拠：{e(x["year_basis"])}</p>' if x.get("year_basis") else ""}</details>', ('kind', '酒' if x['kind'] == '飲み物' and re.search('お酒|晩酌|ワイン', x['title']) and '代わり' not in x['title'] else x['kind'])))
@@ -527,7 +538,8 @@ def person(n):
     ev = events(n); a, b = life(n); S = P[n]; y0 = int(a); ys = collections.defaultdict(list); ph = collections.defaultdict(list)
     f = min(S, key=lambda s: s['start']); l = max((s for s in S if s['end']), key=lambda s: s['end']); q = extra(l.get('end_note'))
     dd = stay_dt(l, 'end'); bi = S.index(f); home = next(x for x in ev if x[5] == bi); born = (home[0], '生', f'{BIRTH.get(n) or ("東京の" if inb(geo(f), TOKYO) else pref(f)) + place(f)}に生まれる', (f'<p class="to">{BORN[n]}</p>' if n in BORN else '') + home[3], home[4], bi); ev = [x for x in ev if x is not home]; died = (dd, '没', '死去', f'<p>{e(q)}</p>' if q and q not in ('没', '死去', '自宅で没') else '', '', None)
-    ev = [born] + [x for x in ev if key(x[0]) <= key(dd) or x[0][0] == dd[0] and not x[0][1]] + [died] * (n not in ALIVE) + [x for x in ev if key(x[0]) > key(dd) and not (x[0][0] == dd[0] and not x[0][1])]
+    late = lambda x: x[2].endswith(('が弔問', 'が葬儀に参列')) or key(x[0]) > key(dd) and not (x[0][0] == dd[0] and not x[0][1])
+    ev = [born] + [x for x in ev if not late(x)] + [died] * (n not in ALIVE) + [x for x in ev if late(x)]
     for x in ev: ys[x[0][0]].append(x)
     for p in PHOTO.get(n, []): ph[p['year']].append(p)
     for y in set(ph) - set(ys): ys[y] = []
