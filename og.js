@@ -1,8 +1,8 @@
 // 共有用の画像 og.png（1200×630）を作る。人数と顔写真は index.html から読む。実行: NODE_PATH=... node og.js
 const {chromium} = require('playwright'), fs = require('fs');
-(async () => { const S = [...new Set([...fs.readFileSync('index.html', 'utf8').matchAll(/p\/(\w+)\.html/g)].map(m => m[1]))], n = S.length;
-  const H = 442, G = 4; let r = 1; while ((1200 / Math.ceil(n / r)) * 14 / 11 * r < H) r++;   // 写真の縦横比がほぼ保たれる行数
-  const rows = Array.from({length: r}, (_, i) => S.slice(Math.round(i * n / r), Math.round((i + 1) * n / r)));   // 人数を均等に分け、どの行も幅いっぱいにする
+(async () => { const S = [...new Set([...fs.readFileSync('index.html', 'utf8').matchAll(/p\/(\w+)\.html/g)].map(m => m[1]))], n = S.length, F = S.filter(s => !JSON.parse(fs.readFileSync('tiles.json')).includes(s)), m = F.length;   // tiles.json：写真がなく、名前の字の画像を使う人
+  const H = 442, G = 4; let r = 1; while ((1200 / Math.ceil(m / r)) * 14 / 11 * r < H) r++;   // 写真の縦横比がほぼ保たれる行数
+  const rows = Array.from({length: r}, (_, i) => F.slice(Math.round(i * m / r), Math.round((i + 1) * m / r)));   // 人数を均等に分け、どの行も幅いっぱいにする
   const im = s => `<img src="data:image/jpeg;base64,${fs.readFileSync(`img/${s}.jpg`).toString('base64')}">`;
   const b = await chromium.launch(), p = await b.newPage({viewport: {width: 1200, height: 630}});
   await p.setContent(`<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet"><style>body{margin:0;width:1200px;height:630px;background:#fff;font-family:"Shippori Mincho",serif;color:#1f2328;display:flex;flex-direction:column}header{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}h1{font-size:98px;font-weight:700;letter-spacing:.12em;margin:0 -.12em 0 0;line-height:1.15}p{font-size:34px;font-weight:600;letter-spacing:.06em;margin:6px 0 0}main{height:${H}px;display:flex;flex-direction:column;gap:${G}px}main div{flex:1;min-height:0;display:flex;gap:${G}px}img{flex:1;min-width:0;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1)}</style><header><h1>日本近現代文豪年譜</h1><p>文豪${n}人の一生を、地図と写真でたどる</p></header><main>${rows.map(q => `<div>${q.map(im).join('')}</div>`).join('')}</main>`, {waitUntil: 'networkidle'});

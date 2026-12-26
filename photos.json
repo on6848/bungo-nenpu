@@ -4581,5 +4581,73 @@
    "lic": "パブリックドメイン",
    "licurl": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
+ ],
+ "立原道造": [
+  {
+   "file": "michizo-spring.jpg",
+   "cap": "1929年4月23日に描いたパステル画「すぷりんぐ」。14歳のときの作品",
+   "year": 1929,
+   "w": 580,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:TachiharaMichizō-1929-Spring.png",
+   "by": "立原道造",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "michizo-teidai.jpg",
+   "cap": "建築学科の教室があった東京帝国大学の建物（現・東京大学工学部1号館、2010年撮影）。1935年から3年続けて、学科の辰野賞を受けた",
+   "year": 1935,
+   "w": 840,
+   "h": 660,
+   "page": "https://commons.wikimedia.org/wiki/File:Faculty_of_Engineering_Bldg.1_Tokyo_University_2010.jpg",
+   "by": "Wiiii",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "michizo-ringo.jpg",
+   "cap": "初めての著書となった翻訳、シュトルム『林檎みのる頃』（1936年、山本文庫）の表紙",
+   "year": 1936,
+   "w": 455,
+   "h": 820,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1121986_林檎みのる頃.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "michizo-akatsuki.jpg",
+   "cap": "第二詩集『暁と夕の詩』（1937年12月）の表紙。装丁も自分で手がけた",
+   "year": 1937,
+   "w": 606,
+   "h": 826,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL1900127_曉と夕の詩_-_詩集.pdf",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "michizo-bessho.jpg",
+   "cap": "ほとりに自分の家「ヒアシンスハウス」を建てようとした浦和の別所沼（2011年撮影）。残した図面をもとに、2004年に市民が建てた",
+   "year": 1938,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:別所沼公園_-_panoramio_(1).jpg",
+   "by": "kcomiida",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "file": "michizo-asama.jpg",
+   "cap": "1938年の晩夏に信濃追分で描いた油彩の風景画",
+   "year": 1938,
+   "w": 840,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:TachiharaMichizō-1938-Landscape_of_Asama.png",
+   "by": "立原道造",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  }
  ]
 }
