@@ -2,14 +2,14 @@
 
 [![日本近現代文豪年譜のカバー画像](og.jpg)](https://on6848.github.io/bungo-nenpu/)
 
-仮名垣魯文から大江健三郎まで、<!--n-->91<!--/n--> 人の文豪の一生を、地図と写真でたどるサイトです。掲載する人は順に追加しています。
-
 **公開ページとリンク**
 
 <!-- readme-links:start -->
 - サイト：[日本近現代文豪年譜](https://on6848.github.io/bungo-nenpu/)
 - サイト：[https://on6848.github.io/bungo-nenpu/](https://on6848.github.io/bungo-nenpu/)
 <!-- readme-links:end -->
+
+仮名垣魯文から大江健三郎まで、<!--n-->91<!--/n--> 人の文豪の一生を、地図と写真でたどるサイトです。掲載する人は順に追加しています。
 
 **サイト：https://on6848.github.io/bungo-nenpu/**
 
