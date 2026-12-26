@@ -3529,5 +3529,90 @@
    "basis": "門人の評伝と、国文学研究資料館『仮名垣魯文百覧会 展示目録』。座標は両国橋の東側に置いた概略の位置",
    "title": "「中村楼」で会を開く"
   }
+ ],
+ "島村抱月": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1902,
+   "date": "1902-03-09",
+   "year_basis": "日記の日付。",
+   "shop": "船場館",
+   "kind": "その他",
+   "place": "大阪市南本町一丁目（現在の大阪市中央区）",
+   "g": [
+    34.6835,
+    135.5095
+   ],
+   "text": "留学の船が神戸に寄った日に大阪へ行き、朝日座で芝居を観たあと泊まった。薄田泣菫も宿に来た。",
+   "still_open": null,
+   "site": "",
+   "src": "島村抱月「滞欧日記」1902年",
+   "url": "https://commons.wikimedia.org/wiki/File:WUL-i04_02236_%E5%B3%B6%E6%9D%91%E6%8A%B1%E6%9C%88%E6%BB%9E%E6%AC%A7%E6%97%A5%E8%A8%98_1.pdf",
+   "basis": "本人の日記。座標は町の概略の位置",
+   "title": "旅館「船場館」に泊まる"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1902,
+   "date": "1902-03-10",
+   "year_basis": "日記の日付。",
+   "shop": "中村楼",
+   "kind": "料亭",
+   "place": "京都市東山区祇園町南側509",
+   "g": [
+    35.003,
+    135.7784
+   ],
+   "text": "留学に発つ途中、京都の知人4人と飲んだ。",
+   "still_open": true,
+   "site": "https://www.gion-nakamurarou.com/gion-nakamurarou/",
+   "src": "島村抱月「滞欧日記」1902年",
+   "url": "https://commons.wikimedia.org/wiki/File:WUL-i04_02236_%E5%B3%B6%E6%9D%91%E6%8A%B1%E6%9C%88%E6%BB%9E%E6%AC%A7%E6%97%A5%E8%A8%98_1.pdf",
+   "basis": "本人の日記"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1910,
+   "date": null,
+   "year_basis": "1916年12月の随筆に、5、6年前に京都で過ごしたとある。",
+   "shop": "信楽",
+   "kind": "その他",
+   "place": "京都市上京区・三本木（荒神橋と丸太町橋の間、鴨川の西岸）",
+   "g": [
+    35.019,
+    135.77
+   ],
+   "text": "秋から冬にかけて長く泊まった。上田敏や与謝野晶子も使った宿だった。",
+   "still_open": false,
+   "site": "",
+   "src": "薄田泣菫「茶話」大正七年",
+   "url": "https://www.aozora.gr.jp/cards/000150/card46617.html",
+   "basis": "同時代の作家の随筆。座標は概略の位置",
+   "title": "旅館「信楽」に泊まる"
+  }
  ]
 }

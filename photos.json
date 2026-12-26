@@ -4164,5 +4164,84 @@
    "lic": "CC0",
    "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
+ ],
+ "島村抱月": [
+  {
+   "file": "hogetsu-senmongakko.jpg",
+   "cap": "1890年頃の東京専門学校（現在の早稲田大学）。抱月は、1890年に開かれた文学科の初期の学生だった",
+   "year": 1890,
+   "w": 960,
+   "h": 367,
+   "page": "https://commons.wikimedia.org/wiki/File:T%C5%8Dky%C5%8D_Senmon_Gakk%C5%8D_circa_1890.png",
+   "by": "作者不詳、『早稲田』（1909年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hogetsu-nikki.jpg",
+   "cap": "留学に出発した1902年3月8日から書き始めた日記",
+   "year": 1902,
+   "w": 840,
+   "h": 676,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-i04_02236_%E5%B3%B6%E6%9D%91%E6%8A%B1%E6%9C%88%E6%BB%9E%E6%AC%A7%E6%97%A5%E8%A8%98_1.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hogetsu-resurrection.jpg",
+   "cap": "ロンドンで1903年に観た劇『復活』の一場面。著書『滞欧文談』（1906年）に載せた写真",
+   "year": 1903,
+   "w": 596,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-tomon_05316_%E6%BB%9E%E6%AC%A7%E6%96%87%E8%AB%87.pdf",
+   "by": "作者不詳、早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hogetsu-wasedabungaku.jpg",
+   "cap": "『早稲田文学』1906年8月号の表紙。抱月は、この年に再び刊行された同誌を主宰した",
+   "year": 1906,
+   "w": 574,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Literatuur_uit_Waseda,_RP-P-2005-547.jpg",
+   "by": "Rijksmuseum",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "hogetsu-ningyonoie.jpg",
+   "cap": "抱月が訳したイプセン『人形の家』（1913年4月）の外箱",
+   "year": 1913,
+   "w": 597,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-tomon_19215_%E4%BA%BA%E5%BD%A2%E3%81%AE%E5%AE%B6.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hogetsu-fukkatsu.jpg",
+   "cap": "芸術座の公演に合わせて出した脚本『復活』（1914年3月）の表紙",
+   "year": 1914,
+   "w": 576,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-tomon_16036_%E5%BE%A9%E6%B4%BB.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hogetsu-haka.jpg",
+   "cap": "東京・雑司ヶ谷霊園の墓（2011年撮影）",
+   "year": 1918,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:ShimamuraHogetsu20110802.jpg",
+   "by": "三人日",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
  ]
 }
