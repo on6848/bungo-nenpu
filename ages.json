@@ -2705,5 +2705,20 @@
    "h": 560,
    "crop_note": "口絵の写真の周囲を切り抜いた。"
   }
+ ],
+ "河東碧梧桐": [
+  {
+   "file": "hekigoto-age-1915.jpg",
+   "year": 1915,
+   "age": 42,
+   "cap": "『日本の山水 山岳編』（1915年）の口絵に載った、旅装の碧梧桐",
+   "page": "https://www.ndl.go.jp/portrait/datas/6393",
+   "by": "作者不詳、国立国会図書館「近代日本人の肖像」",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "2人が写る口絵から碧梧桐を切り出した同館の画像の、周囲を切り抜いた。"
+  }
  ]
 }

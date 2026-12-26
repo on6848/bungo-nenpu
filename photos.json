@@ -3995,5 +3995,84 @@
    "lic": "パブリックドメイン",
    "licurl": ""
   }
+ ],
+ "河東碧梧桐": [
+  {
+   "file": "hekigoto-ryuminjo.jpg",
+   "cap": "碧梧桐が編んだ書の本『龍眠帖』（1908年）の巻頭。中村不折が書いた",
+   "year": 1908,
+   "w": 613,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/1086985",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hekigoto-dairenji.jpg",
+   "cap": "1910年8月に8日間滞在した松山市の大蓮寺。碧梧桐の書を拡大した碑は1978年に建った（2010年撮影）",
+   "year": 1910,
+   "w": 558,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Seiganzan_Dairenji_02.JPG",
+   "by": "Reggaeman",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "file": "hekigoto-sanzenri.jpg",
+   "cap": "全国を巡った旅の紀行『三千里』（1910年）の扉",
+   "year": 1910,
+   "w": 512,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/889062",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hekigoto-kushu.jpg",
+   "cap": "大須賀乙字が選んだ『碧梧桐句集』（1916年）の扉",
+   "year": 1916,
+   "w": 475,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/954229",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hekigoto-shina.jpg",
+   "cap": "1918年の中国旅行をまとめた『支那に遊びて』（1919年）の扉",
+   "year": 1919,
+   "w": 510,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/960908",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hekigoto-bonbai.jpg",
+   "cap": "「盆梅の前正月の草臥れを坐る」の句を書いた、1930年代の碧梧桐の書。ホノルル美術館所蔵",
+   "year": 1930,
+   "w": 223,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Potted_plum_haiku_by_Kawahigashi_Hekigot%C3%B4,_1930s,_Honolulu_Museum_of_Art,_13208.1.JPG",
+   "by": "河東碧梧桐",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "hekigoto-nikutarete.jpg",
+   "cap": "自筆のまま印刷した、随筆集『煮くたれて』の序。1935年10月の日付がある",
+   "year": 1935,
+   "w": 495,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/1225274",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  }
  ]
 }

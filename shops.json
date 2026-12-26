@@ -3387,5 +3387,62 @@
    "basis": "慶應義塾の記事と宿の公式サイト。福住楼は創業を1890年とし、1910年の水害の後に今の場所へ移ったと説明する",
    "title": "塔之沢の「福住」に泊まる"
   }
+ ],
+ "河東碧梧桐": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1906,
+   "date": "1906-06-19",
+   "year_basis": "虚子の句の注の日付。",
+   "shop": "星ヶ岡茶寮",
+   "kind": "料亭",
+   "place": "東京都千代田区永田町（日枝神社の境内）",
+   "g": [
+    35.6749,
+    139.7398
+   ],
+   "text": "「三千里」の旅に出る碧梧桐のために、俳句の仲間が送別の句会を開いた。",
+   "still_open": null,
+   "site": "",
+   "src": "高浜虚子『五百句』",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "basis": "同席した高浜虚子の句集の注。座標は日枝神社の位置"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1909,
+   "date": null,
+   "year_basis": "宮津市の資料に、1909年に訪れて泊まったとある。",
+   "shop": "清輝楼",
+   "kind": "その他",
+   "place": "京都府宮津市魚屋937",
+   "g": [
+    35.5379,
+    135.195
+   ],
+   "text": "「続三千里」の旅で宮津を訪れ、旅館の清輝楼に泊まった。成相寺や大内峠から天橋立を眺めた。",
+   "still_open": true,
+   "site": "https://www.seikirou.co.jp/",
+   "src": "宮津市「宮津を訪れた人々」",
+   "url": "https://www.city.miyazu.kyoto.jp/site/journey-hist/30931.html",
+   "basis": "宮津市の公式サイト",
+   "title": "旅館「清輝楼」に泊まる"
+  }
  ]
 }
