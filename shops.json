@@ -3756,5 +3756,46 @@
    "basis": "市の公式サイト。座標は概略の位置",
    "title": "旅館「対橋楼」に泊まる"
   }
+ ],
+ "島木赤彦": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-nunohan.jpg",
+     "cap": "現在のぬのはん（2025年撮影）",
+     "w": 700,
+     "h": 525,
+     "page": "https://commons.wikimedia.org/wiki/File:Nunohan_202508.JPG",
+     "by": "Wakuwaku99",
+     "lic": "パブリックドメイン",
+     "licurl": ""
+    }
+   ],
+   "year": 1904,
+   "date": "1904-11-26",
+   "year_basis": "年譜の明治37年11月の項に、26日に布半旅館で歌会を開いたとある。",
+   "shop": "布半（ぬのはん）",
+   "kind": "その他",
+   "place": "長野県諏訪市湖岸通り3-2-9",
+   "g": [
+    36.0496,
+    138.1141
+   ],
+   "text": "伊藤左千夫を諏訪に迎え、布半旅館で歌会を開いた。大正時代には、赤彦らアララギの歌人の定宿になった。湖畔の今の場所での営業は1920年に始まった。",
+   "still_open": true,
+   "site": "https://www.nunohan.co.jp/",
+   "src": "「年譜」（『島木赤彦』1937年）、ぬのはん「ぬのはんの歴史」",
+   "url": "https://www.nunohan.co.jp/history.html",
+   "basis": "1937年の本の年譜と店の公式サイト。座標は今の建物の位置",
+   "title": "旅館「布半」で歌会を開く"
+  }
  ]
 }

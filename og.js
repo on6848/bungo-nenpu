@@ -1,8 +1,9 @@
-// 共有用の画像 og.png（1200×630）を作る。実行: NODE_PATH=... node og.js
-const {chromium} = require('playwright'), fs = require('fs'), path = require('path');
+// 共有用の画像 og.png（1200×630）を作る。人数と顔写真は index.html から読む。実行: NODE_PATH=... node og.js
+const {chromium} = require('playwright'), fs = require('fs');
 (async () => { const S = [...new Set([...fs.readFileSync('index.html', 'utf8').matchAll(/p\/(\w+)\.html/g)].map(m => m[1]))], n = S.length;
-  let c = 8; while (Math.ceil(n / c) * ((1120 / c - 6) * 14 / 11 + 6) > 360) c++;   // 高さに収まる最も大きい並べ方
-  const im = S.map(s => `<img src="data:image/jpeg;base64,${fs.readFileSync(`img/${s}.jpg`).toString('base64')}">`).join('');
+  const H = 442, G = 4; let r = 1; while ((1200 / Math.ceil(n / r)) * 14 / 11 * r < H) r++;   // 写真の縦横比がほぼ保たれる行数
+  const rows = Array.from({length: r}, (_, i) => S.slice(Math.round(i * n / r), Math.round((i + 1) * n / r)));   // 人数を均等に分け、どの行も幅いっぱいにする
+  const im = s => `<img src="data:image/jpeg;base64,${fs.readFileSync(`img/${s}.jpg`).toString('base64')}">`;
   const b = await chromium.launch(), p = await b.newPage({viewport: {width: 1200, height: 630}});
-  await p.setContent(`<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet"><style>body{margin:0;background:#fff;font-family:"Shippori Mincho",serif;color:#1f2328}h1{font-size:100px;letter-spacing:.1em;margin:32px 0 26px 40px;line-height:1.2}div{display:grid;grid-template-columns:repeat(${c},1fr);gap:6px;padding:0 40px}img{width:100%;aspect-ratio:11/14;object-fit:cover;filter:grayscale(1)}p{font-size:30px;margin:22px 40px}</style><h1>日本近現代文豪年譜</h1><div>${im}</div><p>${n}人の一生を、地図と写真でたどる</p>`, {waitUntil: 'networkidle'});
-  await p.evaluate(() => document.fonts.ready); await p.screenshot({path: 'og.png'}); await b.close(); })();
+  await p.setContent(`<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet"><style>body{margin:0;width:1200px;height:630px;background:#fff;font-family:"Shippori Mincho",serif;color:#1f2328;display:flex;flex-direction:column}header{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}h1{font-size:98px;font-weight:700;letter-spacing:.12em;margin:0 -.12em 0 0;line-height:1.15}p{font-size:34px;font-weight:600;letter-spacing:.06em;margin:6px 0 0}main{height:${H}px;display:flex;flex-direction:column;gap:${G}px}main div{flex:1;min-height:0;display:flex;gap:${G}px}img{flex:1;min-width:0;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1)}</style><header><h1>日本近現代文豪年譜</h1><p>文豪${n}人の一生を、地図と写真でたどる</p></header><main>${rows.map(q => `<div>${q.map(im).join('')}</div>`).join('')}</main>`, {waitUntil: 'networkidle'});
+  await p.evaluate(() => document.fonts.ready); await p.screenshot({path: 'og.png'}); await b.close(); console.log(n + '人', r + '行'); })();

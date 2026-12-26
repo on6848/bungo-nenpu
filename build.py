@@ -2,17 +2,20 @@
 import json, os, re, sys, math, glob, collections, itertools, html, learn, net
 H = os.path.dirname(os.path.abspath(__file__)); D = os.path.expanduser(os.environ.get('BUNGO_DATA', '~/bungo-relations-data'))
 J = lambda f: json.load(open(f'{D}/{f}', encoding='utf-8')); e = lambda s: html.escape(str(s or ''))
-SLUG = dict(zip('坪内逍遥 森鷗外 夏目漱石 正岡子規 尾崎紅葉 国木田独歩 田山花袋 島崎藤村 樋口一葉 永井荷風 金田一京助 志賀直哉 北原白秋 石川啄木 萩原朔太郎 菊池寛 室生犀星 芥川龍之介 宮沢賢治 小林多喜二 太宰治 三島由紀夫 佐藤春夫 井伏鱒二 武者小路実篤 川端康成 谷崎潤一郎 正宗白鳥 徳富蘇峰 徳永直 坂口安吾 大岡昇平 安部公房 遠藤周作 大江健三郎 吉行淳之介 小林秀雄 久米正雄 井上靖 吉川英治 三好達治 幸田露伴 梶井基次郎 堀辰雄 中原中也 石川達三 泉鏡花 織田作之助 横光利一 斎藤茂吉 中島敦 高村光太郎 鈴木三重吉 里見弴 檀一雄 江戸川乱歩 若山牧水 与謝野鉄幹 高浜虚子 草野心平 小泉八雲 徳富蘆花 吉井勇 小川未明 松岡譲 新美南吉 有島武郎 山田美妙 葉山嘉樹 二葉亭四迷 三木露風 堀口大學 種田山頭火 徳田秋声 福沢諭吉 河東碧梧桐 仮名垣魯文 島村抱月 山村暮鳥 横溝正史 与謝野晶子'.split(),
-    'shoyo ogai soseki shiki koyo doppo katai toson ichiyo kafu kyosuke naoya hakushu takuboku sakutaro kan saisei ryunosuke kenji takiji dazai mishima sato ibuse saneatsu kawabata tanizaki hakucho soho tokunaga ango ooka abe endo oe yoshiyuki hideo kume inoue yoshikawa miyoshi rohan kajii hori chuya tatsuzo kyoka odasaku yokomitsu mokichi atsushi kotaro miekichi ton dan ranpo bokusui tekkan kyoshi shinpei yakumo roka isamu mimei matsuoka nankichi arishima bimyo hayama futabatei rofu daigaku santoka shusei yukichi hekigoto robun hogetsu bocho seishi akiko'.split()))
-KANA = dict(zip(SLUG, 'つぼうち しょうよう,もり おうがい,なつめ そうせき,まさおか しき,おざき こうよう,くにきだ どっぽ,たやま かたい,しまざき とうそん,ひぐち いちよう,ながい かふう,きんだいち きょうすけ,しが なおや,きたはら はくしゅう,いしかわ たくぼく,はぎわら さくたろう,きくち かん,むろう さいせい,あくたがわ りゅうのすけ,みやざわ けんじ,こばやし たきじ,だざい おさむ,みしま ゆきお,さとう はるお,いぶせ ますじ,むしゃのこうじ さねあつ,かわばた やすなり,たにざき じゅんいちろう,まさむね はくちょう,とくとみ そほう,とくなが すなお,さかぐち あんご,おおおか しょうへい,あべ こうぼう,えんどう しゅうさく,おおえ けんざぶろう,よしゆき じゅんのすけ,こばやし ひでお,くめ まさお,いのうえ やすし,よしかわ えいじ,みよし たつじ,こうだ ろはん,かじい もとじろう,ほり たつお,なかはら ちゅうや,いしかわ たつぞう,いずみ きょうか,おだ さくのすけ,よこみつ りいち,さいとう もきち,なかじま あつし,たかむら こうたろう,すずき みえきち,さとみ とん,だん かずお,えどがわ らんぽ,わかやま ぼくすい,よさの てっかん,たかはま きょし,くさの しんぺい,こいずみ やくも,とくとみ ろか,よしい いさむ,おがわ みめい,まつおか ゆずる,にいみ なんきち,ありしまたけお,やまだ びみょう,はやま よしき,ふたばてい しめい,みき ろふう,ほりぐち だいがく,たねだ さんとうか,とくだ しゅうせい,ふくざわ ゆきち,かわひがし へきごとう,かながき ろぶん,しまむら ほうげつ,やまむら ぼちょう,よこみぞ せいし,よさの あきこ'.split(',')))
+SLUG = dict(zip('坪内逍遥 森鷗外 夏目漱石 正岡子規 尾崎紅葉 国木田独歩 田山花袋 島崎藤村 樋口一葉 永井荷風 金田一京助 志賀直哉 北原白秋 石川啄木 萩原朔太郎 菊池寛 室生犀星 芥川龍之介 宮沢賢治 小林多喜二 太宰治 三島由紀夫 佐藤春夫 井伏鱒二 武者小路実篤 川端康成 谷崎潤一郎 正宗白鳥 徳富蘇峰 徳永直 坂口安吾 大岡昇平 安部公房 遠藤周作 大江健三郎 吉行淳之介 小林秀雄 久米正雄 井上靖 吉川英治 三好達治 幸田露伴 梶井基次郎 堀辰雄 中原中也 石川達三 泉鏡花 織田作之助 横光利一 斎藤茂吉 中島敦 高村光太郎 鈴木三重吉 里見弴 檀一雄 江戸川乱歩 若山牧水 与謝野鉄幹 高浜虚子 草野心平 小泉八雲 徳富蘆花 吉井勇 小川未明 松岡譲 新美南吉 有島武郎 山田美妙 葉山嘉樹 二葉亭四迷 三木露風 堀口大學 種田山頭火 徳田秋声 福沢諭吉 河東碧梧桐 仮名垣魯文 島村抱月 山村暮鳥 横溝正史 与謝野晶子 島木赤彦'.split(),
+    'shoyo ogai soseki shiki koyo doppo katai toson ichiyo kafu kyosuke naoya hakushu takuboku sakutaro kan saisei ryunosuke kenji takiji dazai mishima sato ibuse saneatsu kawabata tanizaki hakucho soho tokunaga ango ooka abe endo oe yoshiyuki hideo kume inoue yoshikawa miyoshi rohan kajii hori chuya tatsuzo kyoka odasaku yokomitsu mokichi atsushi kotaro miekichi ton dan ranpo bokusui tekkan kyoshi shinpei yakumo roka isamu mimei matsuoka nankichi arishima bimyo hayama futabatei rofu daigaku santoka shusei yukichi hekigoto robun hogetsu bocho seishi akiko akahiko'.split()))
+KANA = dict(zip(SLUG, 'つぼうち しょうよう,もり おうがい,なつめ そうせき,まさおか しき,おざき こうよう,くにきだ どっぽ,たやま かたい,しまざき とうそん,ひぐち いちよう,ながい かふう,きんだいち きょうすけ,しが なおや,きたはら はくしゅう,いしかわ たくぼく,はぎわら さくたろう,きくち かん,むろう さいせい,あくたがわ りゅうのすけ,みやざわ けんじ,こばやし たきじ,だざい おさむ,みしま ゆきお,さとう はるお,いぶせ ますじ,むしゃのこうじ さねあつ,かわばた やすなり,たにざき じゅんいちろう,まさむね はくちょう,とくとみ そほう,とくなが すなお,さかぐち あんご,おおおか しょうへい,あべ こうぼう,えんどう しゅうさく,おおえ けんざぶろう,よしゆき じゅんのすけ,こばやし ひでお,くめ まさお,いのうえ やすし,よしかわ えいじ,みよし たつじ,こうだ ろはん,かじい もとじろう,ほり たつお,なかはら ちゅうや,いしかわ たつぞう,いずみ きょうか,おだ さくのすけ,よこみつ りいち,さいとう もきち,なかじま あつし,たかむら こうたろう,すずき みえきち,さとみ とん,だん かずお,えどがわ らんぽ,わかやま ぼくすい,よさの てっかん,たかはま きょし,くさの しんぺい,こいずみ やくも,とくとみ ろか,よしい いさむ,おがわ みめい,まつおか ゆずる,にいみ なんきち,ありしまたけお,やまだ びみょう,はやま よしき,ふたばてい しめい,みき ろふう,ほりぐち だいがく,たねだ さんとうか,とくだ しゅうせい,ふくざわ ゆきち,かわひがし へきごとう,かながき ろぶん,しまむら ほうげつ,やまむら ぼちょう,よこみぞ せいし,よさの あきこ,しまき あかひこ'.split(',')))
 R = J('bungo-residences-v2.json'); P = {p['name']: [s for s in p['stays'] if s['start'] is not None] for p in R['people']}; NAMES = list(P)
 NAMES = [n for n in NAMES if n in SLUG]; P = {n: P[n] for n in NAMES}   # データにあっても、ページの材料がまだそろわない人は出さない
 A, B, C, DD, E_, HH = (J(f'relations/{k}.json') for k in 'ABCDEH')
 W = [w for f in sorted(glob.glob(f'{D}/relations/F-*.json')) for w in json.load(open(f, encoding='utf-8'))['works']]
 PHOTO = json.load(open(f'{H}/photos.json', encoding='utf-8')) if os.path.exists(f'{H}/photos.json') else {}
 ERA = [(2019, '令和'), (1989, '平成'), (1926, '昭和'), (1912, '大正'), (1868, '明治'), (1865, '慶応'), (1864, '元治'), (1861, '文久'), (1860, '万延'), (1854, '安政'), (1848, '嘉永'), (1844, '弘化'), (1830, '天保'), (1818, '文政')]
-OLD = {'徳田秋声': '明治4年', '福沢諭吉': '天保5年'}   # 旧暦の生年の元号。旧暦の年末の生まれは、西暦の年から求めた元号の年と1年ずれる
-def wareki(y): a, n = next((a, n) for a, n in ERA if y >= a); return n + ('元' if y == a else str(y - a + 1)) + '年'
+OLD = {'徳田秋声': '明治4年', '福沢諭吉': '天保5年', '尾崎紅葉': '慶応3年'}   # 旧暦の生年の元号。旧暦の年末の生まれは、西暦の年から求めた元号の年と1年ずれる
+CHANGE = {1868: 1868.066, 1912: 1912.578, 1926: 1926.98, 1989: 1989.02, 2019: 2019.33}   # 改元の日（明治は、さかのぼって適用された慶応4年1月1日）
+def wareki(y):
+    """小数の時点（1926.24 など）は、改元の日の前後を分ける。整数の年は、その年に始まった元号"""
+    a, n = next((a, n) for a, n in ERA if y >= (CHANGE.get(a, a) if isinstance(y, float) else a)); y = int(y); return n + ('元' if y == a else str(y - a + 1)) + '年'
 def ym(s):   # '1905-01-15' → (1905, '1月15日')
     p = str(s).split('-'); return int(p[0]), (f'{int(p[1])}月' if len(p) > 1 else '') + (f'{int(p[2])}日' if len(p) > 2 else '')
 def fy(s): return float(p[0]) + ((int(p[1]) - 1) / 12 if len(p) > 1 else .5) + (int(p[2]) / 366 if len(p) > 2 else 0) if (p := str(s).split('-')) else 0
@@ -332,7 +335,7 @@ def moved(n, s, h, t):
     if u['area'] == '東京（町名不明）': return t   # 前の住所が分からない
     if not (h.endswith('内で転居') or u.get('end') and s['start'] - u['end'] < .2): return t   # 前の住まいから続けて移ったときだけ「どこから」を書く
     fr = place(u) if place(u) != p else town_name(u) if not h.endswith('内で転居') and town_name(u) else addr(u)
-    if not NOUN(fr) or f'{fr}から' in t: return t
+    if not NOUN(fr) or re.search(re.escape(fr) + '[村町区市]?から', t): return t
     a, _, b = t.partition('。'); w = v[1] or 'へ'
     if re.search('から.+へ(?:転居|移住)$', re.sub('（[^（）]*）', '', a)): return t   # 元の文に移る前の場所が書いてある
     if a.endswith('に戻る') and '、' not in a: return f'{fr}から{t}'
@@ -545,7 +548,7 @@ def person(n):
             for pos, it in reversed(minor): li = li[:pos] + li[pos + len(it):]
             li += f'<li class="more"><details><summary>ほかの作品 {len(minor)} 件</summary><script type="text/html">{kuten("".join(t for _, t in minor))}</script></details></li>'
         fg = ''.join(map(figure, ph.get(y, [])))
-        tl += f'<section class="yr{" after" if y > int(b) else ""}" id="y{y}"><h2><b>{y}</b><span>{wareki(y)}</span>' + (f'<span>{y - y0}歳</span>' if y <= int(b) else '') + f'</h2><div>{era(n, y, y in has)}<ol>{li}</ol></div>{fg}</section>'
+        tl += f'<section class="yr{" after" if y > int(b) else ""}" id="y{y}"><h2><b>{y}</b><span>{"・</span><span>".join(dict.fromkeys((wareki(float(y)), wareki(y))))}</span>' + (f'<span>{y - y0}歳</span>' if y <= int(b) else '') + f'</h2><div>{era(n, y, y in has)}<ol>{li}</ol></div>{fg}</section>'
     tl, used = gloss(tl); pts = []; no = 0; LG = legs(S)
     for i, s in enumerate(S):
         if not spot(s): continue
@@ -565,14 +568,14 @@ def person(n):
     i = NAMES.index(n); nav = lambda j, c, t: f'<a class="{c}" href="{SLUG[NAMES[j]]}.html"><small>{t}</small>{e(NAMES[j])}</a>' if 0 <= j < len(NAMES) else '<span></span>'
     data = json.dumps({'g': {k: [NOTE[k]['text'], NOTE[k]['src'], NOTE[k]['url']] for k in sorted(used)}, 'a': [[p["year"], p["age"], p["file"]] for p in AGES.get(n, [])], 'y': y0, 'e': int(b), 'n': n, 'f': SLUG[n] + '.jpg', 'p': pts, 'b': {i: BD['g'][i] for i in sorted({x for p in pts if p['w'] for x in (p['w'][0], p['w'][2]) if x is not None})}, 'l': near, 'm': [[t, [min(g[0] for g in q), min(g[1] for g in q), max(g[0] for g in q), max(g[1] for g in q)], v] for t, q, v in maps]}, ensure_ascii=False)
     return (HEAD.format(t=f'{n}の年譜', d=f'{n}（{span(a, b)}）が、いつ、どこに住み、何を書き、誰と会ったかを、地図と写真でたどる年譜', x='<link rel="stylesheet" href="../vendor/leaflet.css">', r='../')
-        + f'<body class="person"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol><symbol id="ao" viewBox="0 0 28 24"><path d="M9 12a4.200 4.200 0 0 1-.5-8.300A5.800 5.800 0 0 1 19.500 3a4.600 4.600 0 0 1 .5 9z" fill="#cfe0ee"/><path d="M14 12.500C11.500 10.500 7.500 10 3 10.400V21c4.500-.4 8.500 0 11 2 2.500-2 6.500-2.400 11-2V10.400c-4.500-.4-8.500.1-11 2.100zM14 12.500V23" fill="#fff"/></symbol></svg><header class="top"><a href="../index.html">日本近現代文豪年譜</a><p class="here" hidden></p></header><main><div class="hero"><img class="face" src="../img/{SLUG[n]}.jpg" alt="{e(n)}の肖像" width="220" height="280"><div><p class="kana">{KANA[n]}</p><h1>{e(n)}</h1><p class="yrs">{span(a, b)}<span>{OLD.get(n) or wareki(y0)}〜{wareki(int(b))}</span></p>'
+        + f'<body class="person"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></symbol><symbol id="ao" viewBox="0 0 28 24"><path d="M9 12a4.200 4.200 0 0 1-.5-8.300A5.800 5.800 0 0 1 19.500 3a4.600 4.600 0 0 1 .5 9z" fill="#cfe0ee"/><path d="M14 12.500C11.500 10.500 7.500 10 3 10.400V21c4.500-.4 8.500 0 11 2 2.500-2 6.500-2.400 11-2V10.400c-4.500-.4-8.500.1-11 2.100zM14 12.500V23" fill="#fff"/></symbol></svg><header class="top"><a href="../index.html">日本近現代文豪年譜</a><p class="here" hidden></p></header><main><div class="hero"><img class="face" src="../img/{SLUG[n]}.jpg" alt="{e(n)}の肖像" width="220" height="280"><div><p class="kana">{KANA[n]}</p><h1>{e(n)}</h1><p class="yrs">{span(a, b)}<span>{OLD.get(n) or wareki(float(a))}〜{wareki(float(b))}</span></p>'
         + (f'<p class="tags">{"".join(f"<span>{e(s)}</span>" for s in schools(n))}</p>' if schools(n) else '') + '</div></div>'
         + f'<div class="lifewrap">{lifebar(n, ev)}</div>' + net.net(n, met, PAIR, SLUG, thumb)
         + ('<label class="ctx"><input type="checkbox" checked>時代と土地の出来事も表示する</label>' if CTX else '')
         + f'<div class="cols"><div class="tl">{tl}</div><aside class="maps">' + ''.join(f'<div class="mp{" w" if v == "w" and sum(m[2] in "dl" for m in maps) > 1 else ""}"{" hidden" if v not in "wdl" else ""}><b>{t}</b><div class="map" data-m="{k}"></div></div>' for k, (t, _, v) in enumerate(maps)) + '<p class="now" aria-live="polite"></p></aside></div>'
         + f'<nav class="pn">{nav(i - 1, "pv", "前の人")}{nav(i + 1, "nx", "次の人")}</nav></main>{FOOT}{tabs("../index.html")}<script id="d" type="application/json">{data}</script><script src="../vendor/leaflet.js" defer></script><script src="../app.js" defer></script></body></html>')
 FACE = {'永井荷風': 'https://commons.wikimedia.org/wiki/File:Kaf%C5%AB_Nagai_1927.jpg', '三島由紀夫': 'https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955.jpg'}   # 肖像の出所が国会図書館でない人物
-FACE.update({n: v['page'] for n, v in extra_json('faces.json').items() if 'ndl.go.jp' not in v['page']})
+FACE.update({n: v['page'] for n, v in extra_json('faces.json').items() if 'ndl.go.jp/portrait' not in v['page']})
 FOOT = '<footer><p>データ：<a href="https://github.com/on6848/bungo-relations-data">文豪の居住地と関係のデータ</a>（CC BY 4.0）。本と雲のアイコン：<a href="https://www.aozora.gr.jp/">青空文庫</a>の本文へのリンク。市区町村の境界：<a href="https://geoshape.ex.nii.ac.jp/city/">『歴史的行政区域データセットβ版』（CODH作成）</a>（<a href="https://doi.org/10.20676/00000447">doi:10.20676/00000447</a>、CC BY 4.0）と<a href="https://nlftp.mlit.go.jp/ksj/">国土交通省 国土数値情報（行政区域）</a>を加工。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院タイル</a>。年齢は満年齢（その年の誕生日を迎えた後）。</p><p>肖像：<a href="https://www.ndl.go.jp/portrait/">国立国会図書館「近代日本人の肖像」</a>。' + '、'.join(f'<a href="{u}">{n}</a>' for n, u in FACE.items()) + 'は Wikimedia Commons（パブリックドメイン）。肖像の写真がない人物は、名前の 1 字を示す。肖像は切り抜いて白黒に、年譜の写真は縮小して掲載。</p></footer>'
 WP = 'https://ja.wikipedia.org/wiki/'; KB = 'https://kotobank.jp/word/'; WH = WP + '日本の近現代文学史'
 # (名前, 淡く始まる年, 濃く始まる年, 濃く終わる年, 淡く終わる年, 掲載している人のうち出典が名を挙げる人, 時期の根拠, URL)
@@ -601,9 +604,9 @@ TREND = [
  ('無頼派', 1946, 1946, 1950, 1951, '太宰治 坂口安吾 織田作之助 檀一雄', '太平洋戦争の終結（1945年8月）後、1946年から1949〜50年にかけて', KB + '無頼派'),
  ('戦後派', 1946, 1946, 1951, 1951, '三島由紀夫 大岡昇平 安部公房', '太平洋戦争の終結（1945年8月）後、1946年から1950年頃までに登場した新人', KB + '戦後派文学'),
  ('第三の新人', 1950, 1953, 1956, 1956, '遠藤周作 吉行淳之介', '昭和20年代後半に登場。安岡章太郎・吉行淳之介ら。名は1953年1月の評論から', KB + '第三の新人')]
-GROUPS = [('啓蒙期の文学', '仮名垣魯文 福沢諭吉'), ('写実主義', '坪内逍遥 尾崎紅葉 幸田露伴'), ('言文一致運動', '二葉亭四迷 山田美妙'), ('浪漫主義', '森鷗外 樋口一葉 泉鏡花 石川啄木 与謝野鉄幹 与謝野晶子'), ('写生（俳句・短歌の革新）', '正岡子規 高浜虚子 斎藤茂吉'), ('余裕派・高踏派', '夏目漱石 鈴木三重吉'), ('自然主義', '島村抱月 国木田独歩 田山花袋 島崎藤村 徳田秋声 正宗白鳥 若山牧水'), ('新傾向・自由律俳句', '河東碧梧桐 種田山頭火'), ('耽美派', '永井荷風 谷崎潤一郎 佐藤春夫 吉井勇'),
+GROUPS = [('啓蒙期の文学', '仮名垣魯文 福沢諭吉'), ('写実主義', '坪内逍遥 尾崎紅葉 幸田露伴'), ('言文一致運動', '二葉亭四迷 山田美妙'), ('浪漫主義', '森鷗外 樋口一葉 泉鏡花 石川啄木 与謝野鉄幹 与謝野晶子'), ('写生（俳句・短歌の革新）', '正岡子規 高浜虚子 斎藤茂吉 島木赤彦'), ('余裕派・高踏派', '夏目漱石 鈴木三重吉'), ('自然主義', '島村抱月 国木田独歩 田山花袋 島崎藤村 徳田秋声 正宗白鳥 若山牧水'), ('新傾向・自由律俳句', '河東碧梧桐 種田山頭火'), ('耽美派', '永井荷風 谷崎潤一郎 佐藤春夫 吉井勇'),
           ('白露時代', '北原白秋 三木露風'), ('白樺派', '志賀直哉 武者小路実篤 有島武郎 里見弴'), ('新現実主義・新思潮派', '菊池寛 久米正雄 芥川龍之介 松岡譲'), ('口語自由詩', '高村光太郎 山村暮鳥 室生犀星 萩原朔太郎'), ('新感覚派', '川端康成 横光利一'), ('大衆文学', '江戸川乱歩 横溝正史 吉川英治'), ('芸術派', '梶井基次郎 小林秀雄'), ('新興芸術派', '井伏鱒二'), ('四季派', '三好達治 堀辰雄 中原中也'), ('プロレタリア文学', '小林多喜二 徳永直 葉山嘉樹'), ('無頼派', '太宰治 坂口安吾 織田作之助 檀一雄'), ('戦後派', '大岡昇平 三島由紀夫 安部公房'), ('第三の新人', '遠藤周作 吉行淳之介'), ('そのほか', '小泉八雲 徳富蘇峰 徳富蘆花 小川未明 新美南吉 金田一京助 宮沢賢治 堀口大學 石川達三 井上靖 中島敦 大江健三郎 草野心平')]
-ALSO = {'徳富蘆花': '人道主義', '小川未明': '新浪漫主義、のちに童話', '新美南吉': '児童文学', '徳富蘇峰': '平民主義、のちに国家主義', '石川達三': '社会派', '草野心平': '歴程派', '堀口大學': '三田派・芸術詩派', '大江健三郎': '戦後派の次の世代'}   # 年表にない分類。関係のデータ（E.json）の出典による
+ALSO = {'斎藤茂吉': 'アララギ派', '島木赤彦': 'アララギ派', '徳富蘆花': '人道主義', '小川未明': '新浪漫主義、のちに童話', '新美南吉': '児童文学', '徳富蘇峰': '平民主義、のちに国家主義', '石川達三': '社会派', '草野心平': '歴程派', '堀口大學': '三田派・芸術詩派', '大江健三郎': '戦後派の次の世代'}   # 年表にない分類。関係のデータ（E.json）の出典による
 def index():
     lo, hi = 1825, 2025; X = lambda t: (t - lo) / (hi - lo) * 100; row = ''; tr = ''
     for k, (t, a, a1, b1, b, who, why, u) in enumerate(TREND):
@@ -656,7 +659,7 @@ def test():
     W_ = lambda t, v, k, to=None: work({'title': t, 'venue': v, 'venue_kind': k, 'from': '1917', 'to': to})[0]
     assert work({'title': '三八九', 'venue': '三八九', 'venue_kind': '雑誌', 'note': '個人誌'})[0] == '雑誌『三八九』を創刊' and W_('赤い鳥', '赤い鳥', '雑誌') == '『赤い鳥』に『赤い鳥』を発表'
     assert W_('病める薔薇', '黒潮', '雑誌') == '『黒潮』に『病める薔薇』を発表' and W_('三四郎', '東京朝日新聞・大阪朝日新聞', '新聞', '1918') == '『東京朝日新聞』『大阪朝日新聞』に『三四郎』を連載' and W_('学生時代', '新潮社', '単行本') == '『学生時代』を刊行'
-    assert wareki(1868) == '明治元年' and wareki(1905) == '明治38年' and wareki(1867) == '慶応3年' and wareki(1926) == '昭和元年'
+    assert wareki(1868) == '明治元年' and wareki(1905) == '明治38年' and wareki(1867) == '慶応3年' and wareki(1926) == '昭和元年' and wareki(1926.24) == '大正15年' and wareki(1912.1) == '明治45年' and wareki(1868.02) == '慶応4年'
     assert ym('1905-01-15') == (1905, '1月15日') and set(NAMES) == set(SLUG)
     assert stay_dt({'start': 1896.283, 'start_precision': '日', 'start_note': '1896年4月13日 熊本着'}, 'start') == (1896, 4, 13, '4月13日') and extra('1896年4月13日 熊本着') == '熊本着'
     assert stay_dt({'start': 1867.105, 'start_precision': '日', 'start_note': '1867年2月9日（慶応3年1月5日）'}, 'start')[:3] == (1867, 2, 9)
