@@ -2847,5 +2847,33 @@
    "h": 560,
    "crop_note": "右と下を切り抜き、白黒にした。"
   }
+ ],
+ "直木三十五": [
+  {
+   "file": "naoki-age-1932a.jpg",
+   "year": 1932,
+   "age": 41,
+   "cap": "1932年5月、上海へ飛行機で向かったときの直木。『直木三十五全集』第8巻（1933年）所収",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanjugo_Naoki,_1932.jpg",
+   "by": "撮影者不詳、『直木三十五全集』第8巻（改造社、1933年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "naoki-age-1932b.jpg",
+   "year": 1932,
+   "age": 41,
+   "cap": "1932年7月、自宅で碁を打つ直木。日本棋院から初段の免状を受けた",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanjugo_Naoki_playing_go,_1932.jpg",
+   "by": "撮影者不詳、初出は『読売新聞』1932年8月5日、『現代国民文学全集』第28巻（角川書店、1958年）所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "碁盤と免状が写る写真から、人物を切り抜いた。"
+  }
  ]
 }
