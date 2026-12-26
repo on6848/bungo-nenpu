@@ -5959,5 +5959,115 @@
    "url": "https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/5166.pdf",
    "year_basis": "記事に時期の記載はない。"
   }
+ ],
+ "与謝野晶子": [
+  {
+   "kind": "習慣",
+   "title": "夜の帳場で古典を読む",
+   "text": "家族が寝静まった夜、生家の菓子店の帳場で『源氏物語』などを読んだ。本は父が集めたものだった。",
+   "src": "堺市「与謝野晶子のふるさと、堺で美し過ぎる装幀に出合う」",
+   "url": "https://www.city.sakai.lg.jp/shisei/koho/citypromo/a_side_b_side/yosano_akiko.html",
+   "year_basis": "娘時代の習慣で、特定の年はない。"
+  },
+  {
+   "kind": "食べ物",
+   "title": "堺の大寺餅を好む",
+   "text": "子どもの頃から食べたあんころ餅で、東京に移ってからも、土産に買ってきてほしいと知人に頼んだ。",
+   "src": "堺市「与謝野晶子のふるさと、堺で美し過ぎる装幀に出合う」",
+   "url": "https://www.city.sakai.lg.jp/shisei/koho/citypromo/a_side_b_side/yosano_akiko.html",
+   "year_basis": "堺市の記事に年はない。"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "アマリリスの花を好む",
+   "text": "堺の生家跡に立つ歌碑の上には、晶子が好んだアマリリスの花がかたどられている。",
+   "src": "堺市「与謝野晶子のふるさと、堺で美し過ぎる装幀に出合う」",
+   "url": "https://www.city.sakai.lg.jp/shisei/koho/citypromo/a_side_b_side/yosano_akiko.html",
+   "year_basis": "堺市の記事に年はない。"
+  },
+  {
+   "kind": "習慣",
+   "title": "家の表にひまわりを咲かせる",
+   "text": "渋谷の家も千駄ヶ谷の家も、表にはひまわりが咲いていた。蒲原有明は、この花を新詩社の象徴だったと振り返った。",
+   "src": "平野万里「晶子鑑賞」",
+   "url": "https://www.aozora.gr.jp/cards/000294/card1858.html",
+   "year": 1901,
+   "when": "1901年から1909年頃",
+   "year_basis": "渋谷と千駄ヶ谷に住んだ時期。1901年は渋谷に住み始めた年。"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "珍しい煙草を集める",
+   "text": "『新訳源氏物語』の再版の祝いに、12種類の煙草を贈られて喜んだ。吸うことよりも、見たことのない色の包みや小箱を持つことがうれしいと書いた。",
+   "src": "与謝野晶子「六日間」",
+   "url": "https://www.aozora.gr.jp/cards/000885/card2552.html",
+   "year": 1912,
+   "when": "1912年3月",
+   "year_basis": "3月の日記で、『文章世界』1912年4月号に載った。"
+  },
+  {
+   "kind": "身なり",
+   "title": "大きな帽子を喜ぶ",
+   "text": "パリで念願の大きな帽子をかぶった。コルセットは窮屈だが、帽子の楽しみが七分だと書いた。",
+   "src": "与謝野晶子「巴里にて」",
+   "url": "https://www.aozora.gr.jp/cards/000885/card4290.html",
+   "year": 1912,
+   "when": "1912年6月",
+   "year_basis": "文末に6月10日とある。パリにいたのは1912年。"
+  },
+  {
+   "kind": "趣味",
+   "title": "油絵を習う約束をする",
+   "text": "パリの革命記念日の祭りを見た日、画家の徳永柳洲のアトリエを訪ね、油絵の稽古に通う約束をした。",
+   "src": "与謝野晶子「巴里の独立祭」",
+   "url": "https://www.aozora.gr.jp/cards/000885/card4296.html",
+   "year": 1912,
+   "when": "1912年7月14日",
+   "year_basis": "本文は7月13日の晩から始まり、翌14日の祭りを書いている。"
+  },
+  {
+   "kind": "人柄",
+   "title": "「先生」と呼ばせない",
+   "text": "鉄幹の門人から「晶子先生」と呼ばれると、「わたしはあなたの先生ではありません」と答えた。門人とは同門の間柄だと説明した。",
+   "src": "佐藤春夫「晶子さんの煙草正月」",
+   "url": "https://www.aozora.gr.jp/cards/001763/card58823.html",
+   "year": 1912,
+   "when": "1912年頃",
+   "year_basis": "春夫が新詩社に通った頃の回想。晶子が35歳前後の頃とある。"
+  },
+  {
+   "kind": "口ぐせ・筆名",
+   "title": "「下品」の一言で叱る",
+   "text": "子どもを叱るときは、善悪を説かずに「下品」とだけ言った。",
+   "src": "佐藤春夫「晶子さんの煙草正月」",
+   "url": "https://www.aozora.gr.jp/cards/001763/card58823.html",
+   "year": 1912,
+   "when": "1912年頃",
+   "year_basis": "春夫が新詩社に通った頃の回想。晶子が35歳前後の頃とある。"
+  },
+  {
+   "kind": "身なり",
+   "title": "紫の着物を好む",
+   "text": "着るものの多くを紫に染め、晩年まで変わらなかった。",
+   "src": "平野万里「晶子鑑賞」",
+   "url": "https://www.aozora.gr.jp/cards/000294/card1858.html",
+   "year_basis": "長年の好みで、特定の年はない。"
+  },
+  {
+   "kind": "好きなもの",
+   "title": "桜の花を好む",
+   "text": "桜を好んで多くの歌に詠み、院号も自分で「白桜院」と選んだ。一方で、染井吉野は「木のお化け」だとけなした。",
+   "src": "平野万里「晶子鑑賞」",
+   "url": "https://www.aozora.gr.jp/cards/000294/card1858.html",
+   "year_basis": "万里の回想に年はない。"
+  },
+  {
+   "kind": "習慣",
+   "title": "鎌倉の円覚寺を訪ねる",
+   "text": "円覚寺を好んで訪れた。鉄幹の忌日の集まりも、多くはこの寺で開いた。",
+   "src": "平野万里「晶子鑑賞」",
+   "url": "https://www.aozora.gr.jp/cards/000294/card1858.html",
+   "year_basis": "万里の回想に年はない。"
+  }
  ]
 }

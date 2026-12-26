@@ -4412,5 +4412,95 @@
    "lic": "CC BY-SA 3.0",
    "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
+ ],
+ "与謝野晶子": [
+  {
+   "file": "akiko-seika.jpg",
+   "cap": "堺・甲斐町の生家跡に立つ碑（2013年撮影）。生家は菓子商の駿河屋",
+   "year": 1878,
+   "w": 840,
+   "h": 558,
+   "page": "https://commons.wikimedia.org/wiki/File:130202_The_Site_of_Yosano_Akiko%27s_Birthplace_Sakai_Osaka_pref_Japan01n.jpg",
+   "by": "663highland",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "akiko-myojo.jpg",
+   "cap": "『明星』第10号（1901年1月）の表紙。一条成美の画。晶子は1900年からこの雑誌に短歌を発表した",
+   "year": 1901,
+   "w": 612,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Cover_for_My%C5%8Dj%C5%8D_1901-01_by_Ichij%C5%8D_Seibi.jpg",
+   "by": "一条成美",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "akiko-midaregami.jpg",
+   "cap": "1901年8月に出た最初の歌集『みだれ髪』の表紙。藤島武二の装幀",
+   "year": 1901,
+   "w": 319,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/874453",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "akiko-koogi.jpg",
+   "cap": "1904年に出た歌集『小扇』の表紙。藤島武二の装幀",
+   "year": 1904,
+   "w": 386,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Cover_by_Fujishima_Takeji_for_Little_Fan_by_Yosano_Akiko.jpg",
+   "by": "藤島武二",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "akiko-fujimicho.jpg",
+   "cap": "1915年から1927年まで住んだ富士見町の住まいの跡に立つ碑（2020年撮影）",
+   "year": 1915,
+   "w": 630,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Yosano_tekkan_Akiko_Residence_Remains.jpg",
+   "by": "Project Kei",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "akiko-ogikubo.jpg",
+   "cap": "1927年から住んだ荻窪の家の跡。与謝野公園になっている（2015年撮影）",
+   "year": 1927,
+   "w": 840,
+   "h": 560,
+   "page": "https://commons.wikimedia.org/wiki/File:Yosano-park_-_inside_Sept_26_2015.jpg",
+   "by": "Nesnad",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "akiko-anto.jpg",
+   "cap": "1928年5月、満洲の安東（現・丹東）のホテルの前で。右から3人目が晶子、2人目が鉄幹",
+   "year": 1928,
+   "w": 600,
+   "h": 385,
+   "page": "https://www.aozora.gr.jp/cards/000320/files/43481_60203.html",
+   "by": "作者不詳（与謝野寛・晶子『満蒙遊記』大阪屋號書店、1930年に掲載。画像は青空文庫）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "akiko-amanohashidate.jpg",
+   "cap": "天橋立に立つ鉄幹と晶子の歌碑（2021年撮影）。1940年春、晶子は最後の旅でこの地を訪れた",
+   "year": 1940,
+   "w": 840,
+   "h": 473,
+   "page": "https://commons.wikimedia.org/wiki/File:Yosano_Akiko_Poetry_monument.jpg",
+   "by": "Drivephotographer",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
  ]
 }
