@@ -3996,5 +3996,113 @@
    "basis": "本人の従軍記。座標は通りの概略の位置",
    "title": "旅館「緑楊旅社」に泊まる"
   }
+ ],
+ "石川淳": [
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-lupin.jpg",
+     "cap": "現在のルパンの店内（2025年撮影）",
+     "w": 700,
+     "h": 467,
+     "page": "https://commons.wikimedia.org/wiki/File:Interior_of_bar_Lupin_Ginza.jpg",
+     "by": "Araisyohei",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "year": 1950,
+   "date": "1950-01-11",
+   "year_basis": "日記の1950年1月11日の項。",
+   "shop": "ルパン",
+   "kind": "酒場",
+   "place": "銀座（現・中央区銀座五丁目）",
+   "g": [
+    35.671,
+    139.7633
+   ],
+   "text": "「ルパン及はせ川にてのむ」と日記に書いた。5日後にも、文藝春秋社の編集者の鷲尾洋三と来た。",
+   "still_open": true,
+   "site": "http://www.lupin.co.jp/",
+   "src": "「石川淳日記」1950年（世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』）",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_all.pdf",
+   "basis": "本人の日記",
+   "title": "銀座の酒場「ルパン」で飲む"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [],
+   "year": 1952,
+   "date": "1952-01-07",
+   "year_basis": "日記の1952年1月7日の項。",
+   "shop": "よし田",
+   "kind": "そば",
+   "place": "銀座七丁目の金春通り（現在の店は中央区銀座6-4-12）",
+   "g": [
+    35.670967,
+    139.761063
+   ],
+   "text": "銀座のそば屋で、よく酒を飲んだ。客のもてなしがよいと喜び、河野通勢の梅の絵を贈った。4月には、この店で吉田健一や今日出海と飲んだ。",
+   "still_open": null,
+   "site": "",
+   "src": "「石川淳日記」1952年（世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』）、銀座公式ウェブサイト「よし田コロッケそば伝説」",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_all.pdf",
+   "basis": "本人の日記と銀座公式ウェブサイト。座標は移転後の店の位置",
+   "title": "そば屋「よし田」に絵を贈る"
+  },
+  {
+   "year_to": null,
+   "ate": [],
+   "menu": [],
+   "menu_src": {
+    "src": "",
+    "url": ""
+   },
+   "menu_now": [],
+   "photo": [
+    {
+     "file": "shop-yabu.jpg",
+     "cap": "かんだやぶそば（2005年撮影）",
+     "w": 400,
+     "h": 300,
+     "page": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E7%94%B0%E8%97%AA%E8%95%8E%E9%BA%A6.jpg",
+     "by": "Nekosuki600",
+     "lic": "CC BY-SA 3.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ],
+   "year": 1952,
+   "date": "1952-03-30",
+   "year_basis": "日記の1952年3月30日の項。",
+   "shop": "かんだやぶそば",
+   "kind": "そば",
+   "place": "東京都千代田区神田淡路町2-10",
+   "g": [
+    35.697235,
+    139.768494
+   ],
+   "text": "神田で古書の売り立てを下見した帰りに寄り、酒を飲んだ。日記には「連雀町やぶそば」と書いた。5月13日にも来た。",
+   "still_open": true,
+   "site": "https://www.yabusoba.net/",
+   "src": "「石川淳日記」1952年（世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』）",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_all.pdf",
+   "basis": "本人の日記。座標は今の店の住所の位置",
+   "title": "古書を見た帰りに「やぶそば」に寄る"
+  }
  ]
 }

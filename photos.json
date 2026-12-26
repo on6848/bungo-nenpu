@@ -4886,5 +4886,51 @@
    "lic": "CC BY-SA 4.0",
    "licurl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
+ ],
+ "石川淳": [
+  {
+   "file": "jun-asakusa-opera.jpg",
+   "cap": "浅草六区のオペラ館（1909年の写真）。中学生の石川淳は、浅草で映画や落語、講談、歌舞伎を楽しんだ",
+   "year": 1912,
+   "w": 654,
+   "h": 874,
+   "page": "https://commons.wikimedia.org/wiki/File:Opera-kwan_-_1909_-_tokyo.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "jun-gaigo.jpg",
+   "cap": "4月に仏語部へ入学した東京外国語学校。写真は入学の前、1912年1月刊の『日本写真帖』に載ったもの",
+   "year": 1917,
+   "w": 555,
+   "h": 396,
+   "page": "https://commons.wikimedia.org/wiki/File:NDL-DC_762376_0029_0018crd-TokyoGaikokugogakko.jpg",
+   "by": "『日本写真帖』（1912年）所収、国立国会図書館デジタルコレクション",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "jun-zenrinji.jpg",
+   "cap": "6月19日、太宰治をしのぶ桜桃忌に出た三鷹の禅林寺（2010年撮影）",
+   "year": 1950,
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Zennnnne01.jpg",
+   "by": "nerima99",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+   "file": "jun-sakuramochi.jpg",
+   "cap": "向島の長命寺と桜餅の店（1927年の写真）。9月7日、小山清と寺をめぐり、長命寺で桜餅をごちそうした",
+   "year": 1952,
+   "w": 840,
+   "h": 494,
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%C5%8Dmeiji_Sakuramochi_circa_1927.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  }
  ]
 }
