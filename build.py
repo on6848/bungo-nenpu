@@ -428,7 +428,7 @@ def ward(s):
     same = 1920 <= t < 1969 or tk and re.fullmatch('..?.?区', old[0]) and t < 1920   # 東京の 15 区の境界は 1920 年まで大きく変わらない
     return [old[1], f"{'当時' if same else d[:4] + '年'} {old[0]}", now[1], now[0]]
 def region(g): return '' if inb(g, JP) else 'アメリカ' if g[1] < -30 else 'ヨーロッパ' if g[0] > 34 and g[1] < 45 else '中東' if g[1] < 60 else 'アジア'   # 海外の地域。国内は空
-HEAD = '<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content="{d}"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:image" content="https://on6848.github.io/bungo-nenpu/og.png?v={v}"><meta name="twitter:card" content="summary_large_image">{x}<link rel="stylesheet" href="{r}style.css"></head>'.replace('{v}', __import__('hashlib').md5(open(f'{H}/og.png', 'rb').read()).hexdigest()[:6])   # カバー画像を変えたら URL も変え、共有先に残る古い画像を使わせない
+HEAD = '<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content="{d}"><meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:image" content="https://on6848.github.io/bungo-nenpu/og.jpg?v={v}"><meta name="twitter:card" content="summary_large_image">{x}<link rel="stylesheet" href="{r}style.css"></head>'.replace('{v}', __import__('hashlib').md5(open(f'{H}/og.jpg', 'rb').read()).hexdigest()[:6])   # カバー画像を変えたら URL も変え、共有先に残る古い画像を使わせない
 def extra_json(f):
     """調査で足すデータ。ファイルがなければ、その欄を出さない"""
     return json.load(open(f'{H}/{f}', encoding='utf-8')) if os.path.exists(f'{H}/{f}') else {}
