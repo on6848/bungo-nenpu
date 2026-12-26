@@ -2750,5 +2750,72 @@
    "h": 255,
    "crop_note": "3人が写る写真から、右端の人物を切り抜いた。"
   }
+ ],
+ "伊藤整": [
+  {
+   "file": "sei-age-1949.jpg",
+   "year": 1949,
+   "age": 44,
+   "cap": "『アサヒグラフ』1949年3月30日号に載った伊藤整",
+   "page": "https://commons.wikimedia.org/wiki/File:Ito_Sei_1949.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 275,
+   "h": 350,
+   "crop_note": "自転車を引いて立つ写真から、上半身を切り抜いた。"
+  },
+  {
+   "file": "sei-age-1952.jpg",
+   "year": 1952,
+   "age": 47,
+   "cap": "1952年1月18日、チャタレイ裁判の第一審判決の後の伊藤整",
+   "page": "https://commons.wikimedia.org/wiki/File:Ito_Sei_after_the_1st_Chatterley_trial.jpg",
+   "by": "朝日新聞社、『アサヒグラフ』1952年2月6日号所収",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "写真の左右を切り抜いた。"
+  },
+  {
+   "file": "sei-age-1953.jpg",
+   "year": 1953,
+   "age": 48,
+   "cap": "『アサヒグラフ』1953年4月8日号に載った、書斎の伊藤整",
+   "page": "https://commons.wikimedia.org/wiki/File:Ito_Sei_1953.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 280,
+   "h": 356,
+   "crop_note": "本に囲まれた書斎の写真から、人物を切り抜いた。"
+  },
+  {
+   "file": "sei-age-1954.jpg",
+   "year": 1954,
+   "age": 49,
+   "cap": "『アサヒグラフ』1954年12月22日号に載った伊藤整",
+   "page": "https://commons.wikimedia.org/wiki/File:Ito_Sei.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 330,
+   "h": 420,
+   "crop_note": "写真の周囲を切り抜いた。"
+  },
+  {
+   "file": "sei-age-1956.jpg",
+   "year": 1956,
+   "age": 51,
+   "cap": "『現代のフォトアート3 ポートレート篇』（1956年2月）に載った、書斎の伊藤整",
+   "page": "https://commons.wikimedia.org/wiki/File:Sei_It%C5%8D_in_his_study.jpg",
+   "by": "田沼武能",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "書斎の写真から、机に向かう人物を切り抜いた。"
+  }
  ]
 }
