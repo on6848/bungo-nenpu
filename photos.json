@@ -4074,5 +4074,95 @@
    "lic": "パブリックドメイン",
    "licurl": ""
   }
+ ],
+ "仮名垣魯文": [
+  {
+   "file": "robun-fuji.jpg",
+   "cap": "『滑稽富士詣』初編の見返し。富士山へ参詣する人々の騒ぎを描いた滑稽本で、挿絵は歌川芳虎",
+   "year": 1860,
+   "w": 495,
+   "h": 840,
+   "page": "https://dl.ndl.go.jp/pid/2554716/1/3",
+   "by": "国立国会図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "robun-hizakurige.jpg",
+   "cap": "『西洋道中膝栗毛』初編の口絵。弥次郎兵衛と北八の孫が、横浜からロンドンへ向かう",
+   "year": 1870,
+   "w": 840,
+   "h": 684,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko11_a0750_%E8%A5%BF%E6%B4%8B%E9%81%93%E4%B8%AD%E8%86%9D%E6%A0%97%E6%AF%9B_01.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "robun-aguranabe.jpg",
+   "cap": "『安愚楽鍋』初編の口絵。牛鍋屋の軒先に、魯文が売った薬「黒牡丹」の看板がかかる",
+   "year": 1871,
+   "w": 840,
+   "h": 714,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko11_a0751_%E5%AE%89%E6%84%9A%E6%A5%BD%E9%8D%8B_1.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "robun-aguranabe-2.jpg",
+   "cap": "『安愚楽鍋』二編の口絵。落合芳幾が、髷を落として机に向かう魯文を描いた",
+   "year": 1872,
+   "w": 508,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko11_a0751_%E5%AE%89%E6%84%9A%E6%A5%BD%E9%8D%8B_2.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "robun-ryoritsu.jpg",
+   "cap": "『西洋料理通』の口絵。河鍋暁斎が西洋の食卓を描いた",
+   "year": 1872,
+   "w": 840,
+   "h": 694,
+   "page": "https://commons.wikimedia.org/wiki/File:WUL-bunko11_a1925_%E8%A5%BF%E6%B4%8B%E6%96%99%E7%90%86%E9%80%9A_1.pdf",
+   "by": "早稲田大学図書館（画像化）",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "robun-nipponchi.jpg",
+   "cap": "河鍋暁斎と創刊した風刺画の雑誌『絵新聞日本地』第1号の表紙",
+   "year": 1874,
+   "w": 578,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:E-shimbun_Nippon-chi.jpg",
+   "by": "仮名垣魯文・河鍋暁斎",
+   "lic": "パブリックドメイン",
+   "licurl": ""
+  },
+  {
+   "file": "robun-nekozuka.jpg",
+   "cap": "谷中の永久寺にある「猫塚之碑」（2022年撮影）。1878年7月の珍猫百覧会の収益で建てたとされ、碑文は成島柳北が書いた",
+   "year": 1878,
+   "w": 630,
+   "h": 840,
+   "page": "https://commons.wikimedia.org/wiki/File:Eiky%C5%AB-ji_(Yanaka,_Taito)_08.jpg",
+   "by": "Higa4",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+   "file": "robun-haka.jpg",
+   "cap": "谷中の永久寺にある墓（2022年撮影）。墓石に、観音を刻んだ中世の板碑をはめ込んである",
+   "year": 1894,
+   "w": 840,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Eiky%C5%AB-ji_(Yanaka,_Taito)_11.jpg",
+   "by": "Higa4",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
  ]
 }
