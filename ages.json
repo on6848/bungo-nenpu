@@ -1,6 +1,20 @@
 {
  "坪内逍遥": [
   {
+   "file": "shoyo-age-1882.jpg",
+   "year": 1882,
+   "age": 23,
+   "cap": "東京専門学校の教員や学生と",
+   "page": "https://commons.wikimedia.org/wiki/File:Waseda_University_-_First_students_of_1882.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 188,
+   "h": 240,
+   "crop_note": "前列右端",
+   "year_approx": true
+  },
+  {
    "file": "shoyo-age-1927.jpg",
    "year": 1927,
    "age": 68,
@@ -12,6 +26,20 @@
    "w": 371,
    "h": 472,
    "crop_note": ""
+  },
+  {
+   "file": "shoyo-age-1929.jpg",
+   "year": 1929,
+   "age": 70,
+   "cap": "70歳ごろの坪内逍遥",
+   "page": "https://dl.ndl.go.jp/pid/2627926/1/4",
+   "by": "『現代日本文学全集』第2篇（1929年）",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/jp/use/reproduction/index.html",
+   "w": 350,
+   "h": 445,
+   "crop_note": "",
+   "year_approx": true
   }
  ],
  "森鷗外": [
@@ -431,6 +459,20 @@
  ],
  "島崎藤村": [
   {
+   "file": "toson-age-1911.jpg",
+   "year": 1911,
+   "age": 39,
+   "cap": "39歳ごろの島崎藤村",
+   "page": "https://www.ndl.go.jp/portrait/datas/276",
+   "by": "『グラヒック』1911年11月号",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 385,
+   "h": 490,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
    "file": "toson-age-1935.jpg",
    "year": 1935,
    "age": 63,
@@ -716,6 +758,20 @@
    "crop_note": ""
   },
   {
+   "file": "sakutaro-age-1924.jpg",
+   "year": 1924,
+   "age": 38,
+   "cap": "「1924」の書き込みがある写真",
+   "page": "https://www.ndl.go.jp/portrait/datas/6082",
+   "by": "『萩原朔太郎全集』（1960年）",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 440,
+   "h": 560,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
    "file": "sakutaro-age-1931.jpg",
    "year": 1931,
    "age": 45,
@@ -837,6 +893,19 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "ryunosuke-age-1927.jpg",
+   "year": 1927,
+   "age": 35,
+   "cap": "35歳の芥川龍之介",
+   "page": "https://commons.wikimedia.org/wiki/File:Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": ""
   }
  ],
  "宮沢賢治": [
@@ -852,6 +921,33 @@
    "w": 264,
    "h": 336,
    "crop_note": "右の少年が賢治。左は妹のトシ"
+  },
+  {
+   "file": "kenji-age-1924.jpg",
+   "year": 1924,
+   "age": 28,
+   "cap": "花巻農学校の近くで",
+   "page": "https://www.ndl.go.jp/portrait/datas/4318",
+   "by": "『昭和文学全集』（1953年）",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 257,
+   "h": 327,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
+   "file": "kenji-age-1925.jpg",
+   "year": 1925,
+   "age": 29,
+   "cap": "弟の清六と",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%AE%E6%B2%A2%E6%B8%85%E5%85%AD%E3%81%A8%E5%AE%AE%E6%B2%A2%E8%B3%A2%E6%B2%BB.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 296,
+   "h": 377,
+   "crop_note": "右"
   }
  ],
  "太宰治": [
@@ -1453,6 +1549,19 @@
  ],
  "正宗白鳥": [
   {
+   "file": "hakucho-age-1950.jpg",
+   "year": 1950,
+   "age": 71,
+   "cap": "文化勲章を受けた人たちと",
+   "page": "https://commons.wikimedia.org/wiki/File:Recipients_of_the_Order_of_Culture_in_1950.jpg",
+   "by": "日本與論調査研究所",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 427,
+   "h": 543,
+   "crop_note": "左から3人目"
+  },
+  {
    "file": "hakucho-age-1954.jpg",
    "year": 1954,
    "age": 74,
@@ -1562,6 +1671,20 @@
   }
  ],
  "坂口安吾": [
+  {
+   "file": "ango-age-1946.jpg",
+   "year": 1946,
+   "age": 40,
+   "cap": "自宅の仕事場で",
+   "page": "https://commons.wikimedia.org/wiki/File:Sakaguchi_ango.jpg",
+   "by": "林忠彦",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 261,
+   "h": 332,
+   "crop_note": "",
+   "year_approx": true
+  },
   {
    "file": "ango-age-1949.jpg",
    "year": 1949,
@@ -1688,6 +1811,20 @@
  ],
  "吉川英治": [
   {
+   "file": "yoshikawa-age-1922.jpg",
+   "year": 1922,
+   "age": 30,
+   "cap": "新聞記者のころ",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikawa_Eiji2.JPG",
+   "by": "吉川家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
    "file": "eiji-age-1925.jpg",
    "year": 1925,
    "age": 33,
@@ -1699,6 +1836,19 @@
    "w": 440,
    "h": 560,
    "crop_note": ""
+  },
+  {
+   "file": "yoshikawa-age-1937.jpg",
+   "year": 1937,
+   "age": 45,
+   "cap": "妻の文子と",
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshikawa_Family1.JPG",
+   "by": "吉川家",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "左"
   },
   {
    "file": "eiji-age-1939.jpg",
@@ -1729,6 +1879,20 @@
  ],
  "小林秀雄": [
   {
+   "file": "hideo-age-1949.jpg",
+   "year": 1949,
+   "age": 47,
+   "cap": "47歳ごろの小林秀雄",
+   "page": "https://www.ndl.go.jp/portrait/datas/6089",
+   "by": "『小説新潮』1949年2月号",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 257,
+   "h": 327,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
    "file": "hideo-age-1951.jpg",
    "year": 1951,
    "age": 49,
@@ -1740,9 +1904,37 @@
    "w": 280,
    "h": 356,
    "crop_note": ""
+  },
+  {
+   "file": "hideo-age-1954.jpg",
+   "year": 1954,
+   "age": 52,
+   "cap": "52歳ごろの小林秀雄",
+   "page": "https://commons.wikimedia.org/wiki/File:Kobayashi_Hideo.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 224,
+   "h": 285,
+   "crop_note": "",
+   "year_approx": true
   }
  ],
  "久米正雄": [
+  {
+   "file": "kume-age-1916.jpg",
+   "year": 1916,
+   "age": 25,
+   "cap": "松岡譲、芥川龍之介、成瀬正一と",
+   "page": "https://commons.wikimedia.org/wiki/File:Kume_Matsuoka_Akutagawa_Naruse.jpg",
+   "by": "作者不詳",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "左端",
+   "year_approx": true
+  },
   {
    "file": "kume-age-1929.jpg",
    "year": 1929,
@@ -1757,6 +1949,20 @@
    "crop_note": ""
   },
   {
+   "file": "kume-age-1936.jpg",
+   "year": 1936,
+   "age": 45,
+   "cap": "畑で",
+   "page": "https://www.ndl.go.jp/portrait/datas/4305",
+   "by": "『主婦の友』1936年12月号",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 257,
+   "h": 327,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
    "file": "kume-age-1939.jpg",
    "year": 1939,
    "age": 48,
@@ -1768,6 +1974,20 @@
    "w": 294,
    "h": 374,
    "crop_note": "右端（Commons の説明による）"
+  },
+  {
+   "file": "kume-age-1948.jpg",
+   "year": 1948,
+   "age": 57,
+   "cap": "57歳ごろの久米正雄",
+   "page": "https://www.ndl.go.jp/portrait/datas/4305",
+   "by": "『小説新潮』1948年9月号",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 233,
+   "h": 297,
+   "crop_note": "",
+   "year_approx": true
   }
  ],
  "幸田露伴": [
@@ -2874,6 +3094,142 @@
    "w": 440,
    "h": 560,
    "crop_note": "碁盤と免状が写る写真から、人物を切り抜いた。"
+  }
+ ],
+ "北原白秋": [
+  {
+   "file": "hakushu-age-1935.jpg",
+   "year": 1935,
+   "age": 50,
+   "cap": "書斎で",
+   "page": "https://www.ndl.go.jp/portrait/datas/6081",
+   "by": "『書物展望』1935年7月号",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 246,
+   "h": 314,
+   "crop_note": "",
+   "year_approx": true
+  }
+ ],
+ "小林多喜二": [
+  {
+   "file": "takiji-age-1931.jpg",
+   "year": 1931,
+   "age": 28,
+   "cap": "自宅の火鉢のそばで",
+   "page": "https://www.ndl.go.jp/portrait/datas/6232",
+   "by": "『小林多喜二全集』第3巻（1935年）",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 373,
+   "h": 475,
+   "crop_note": "",
+   "year_approx": true
+  }
+ ],
+ "佐藤春夫": [
+  {
+   "file": "sato-age-1939.jpg",
+   "year": 1939,
+   "age": 47,
+   "cap": "洋間の暖炉のそばで",
+   "page": "https://www.ndl.go.jp/portrait/datas/6085",
+   "by": "『書物展望』1939年5月号",
+   "lic": "パブリックドメイン",
+   "licurl": "https://www.ndl.go.jp/portrait/about",
+   "w": 233,
+   "h": 297,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
+   "file": "sato-age-1952.jpg",
+   "year": 1952,
+   "age": 60,
+   "cap": "60歳ごろの佐藤春夫",
+   "page": "https://commons.wikimedia.org/wiki/File:Haruo_Sato_01.jpg",
+   "by": "『毎日グラフ』1952年7月20日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 346,
+   "h": 441,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
+   "file": "sato-age-1954.jpg",
+   "year": 1954,
+   "age": 62,
+   "cap": "62歳ごろの佐藤春夫",
+   "page": "https://commons.wikimedia.org/wiki/File:Haruo_Sato_02.jpg",
+   "by": "『昭和文学全集』39巻（1954年）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 374,
+   "h": 476,
+   "crop_note": "",
+   "year_approx": true
+  }
+ ],
+ "安部公房": [
+  {
+   "file": "abe-age-1954.jpg",
+   "year": 1954,
+   "age": 30,
+   "cap": "餃子を作る",
+   "page": "https://commons.wikimedia.org/wiki/File:Abe_Kobo_cooks_jiaozi.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 304,
+   "h": 387,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
+   "file": "abe-age-1954b.jpg",
+   "year": 1954,
+   "age": 30,
+   "cap": "30歳ごろの安部公房",
+   "page": "https://commons.wikimedia.org/wiki/File:Kobo_Abe_01.jpg",
+   "by": "『毎日グラフ』1954年9月1日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 428,
+   "h": 544,
+   "crop_note": "",
+   "year_approx": true
+  }
+ ],
+ "井上靖": [
+  {
+   "file": "inoue-age-1955.jpg",
+   "year": 1955,
+   "age": 48,
+   "cap": "48歳ごろの井上靖",
+   "page": "https://commons.wikimedia.org/wiki/File:Inoue_Yasushi.JPG",
+   "by": "朝日新聞社",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 333,
+   "h": 423,
+   "crop_note": "",
+   "year_approx": true
+  },
+  {
+   "file": "inoue-age-1956.jpg",
+   "year": 1956,
+   "age": 49,
+   "cap": "49歳ごろの井上靖",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasushi_Inoue_01.jpg",
+   "by": "『毎日グラフ』1956年4月29日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 440,
+   "h": 560,
+   "crop_note": "",
+   "year_approx": true
   }
  ]
 }
