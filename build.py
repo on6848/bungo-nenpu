@@ -42,6 +42,15 @@ def stay_dt(s, k):
     return y, None, None, 'この頃' if p == '頃' else 'この年'
 def iso_dt(s):
     p = [int(x) for x in str(s).split('-')]; return p[0], p[1] if len(p) > 1 else None, p[2] if len(p) > 2 else None, ym(s)[1] or 'この年'
+def about(c):
+    """時期がおおよその交流の日付。年の幅が 3 年を超えるものは、年譜に出さない（None）"""
+    a, b = str(c['from']).split('-'), str(c.get('to') or c['from']).split('-')
+    if int(b[0]) - int(a[0]) > 3: return None
+    if a[0] != b[0]: t = f'{a[0]}〜{b[0]}年頃'
+    elif len(a) < 2: t = f'{a[0]}年頃'
+    else: t = f'{int(a[1])}月頃' if len(b) < 2 or a[1] == b[1] else f'{int(a[1])}〜{int(b[1])}月頃'
+    return int(a[0]), int(a[1]) if len(a) > 1 else None, None, t
+assert [about({'from': a, 'to': b}) and about({'from': a, 'to': b})[3] for a, b in (('1913', '1913'), ('1913', '1914'), ('1948-06', '1948-06'), ('1897-07', '1897-09'), ('1902', '1910'))] == ['1913年頃', '1913〜1914年頃', '6月頃', '7〜9月頃', None]
 CODE = r'^(?:W|WP|KS|SJ|TK\d|MB|[A-Z]{1,2}\d{1,2}|[A-Z])(?![A-Za-z])'
 DROP = r'記載|未照合|出典|Wikipedia|年譜|未確認|食い違|のみ$|補遺|貼り付け|利用者|事典|百科|ニッポニカ|ブリタニカ|マイペディア|精選版|年表|名簿|論文|監査|置い|置き値|座標|手がかり|推定|一致|確認|確かめ|代表点|ページ|旧版|解説|国立国会図書館|日本人の肖像|https?:|^終わりは|^始まりは|手塚|^[はとも][^（]{0,12}[\d]|\bto\b|\bfrom\b|with|と書[くき]|による$|要約|（[A-Z]\d?\b'
 SAID = DROP.replace('|と書[くき]', '').replace('|解説', ''); assert len(SAID) < len(DROP) - 8   # 交流では「〜と書く」「解説を書く」も出来事
@@ -234,10 +243,10 @@ def events(n):
         if n in (b['master'], b['disciple']) and not b.get('unverified') and b.get('from'):
             o = b['disciple'] if b['master'] == n else b['master']; ev.append((iso_dt(b['from']), '師', f'{o}{"を指導" if b["master"] == n else "に師事"}', P_(clean(b.get('what'))) + (f'<p class="same">{link(o)}</p>' if o in SLUG else ''), src(b), None))
     for c in C['events']:
-        if n in c['people'] and not c.get('unverified') and c.get('from'):
+        if n in c['people'] and not c.get('unverified') and c.get('from') and (d := about(c) if c.get('date_approx') else iso_dt(c['from'])):
             o = [m for m in c['people'] if m != n]; z = c.get('to'); q = [x if isinstance(x, str) else x.get('name', '') for x in c.get('others') or []]
             f = mourn(c, n) if c['kind'] == '葬儀' else ''
-            if o: ev.append((iso_dt(c['from']), '交', f or '・'.join(o) + {'書簡（期間）': 'との書簡', '書簡': 'との書簡', '誌上': 'と誌上で交流', '葬儀': 'と葬儀で同席', '同居': 'と同居', '絶交': 'と絶交', '旅行': 'と旅行', '訪問': 'と会う', '会合': 'と同席'}.get(c['kind'], 'との交流'), P_(clean(c['detail'], SAID)) + (f'<p class="stage"><b>{"掲載" if c["kind"] == "誌上" else PIN}</b><span>{e(clean(c["place"]))}</span></p>' if c.get('place') and clean(c['place']) else '') + (f'<p class="stage"><b>{"ほかに" if c["kind"] in ("書簡", "書簡（期間）", "誌上") else "同席"}</b><span>{e("、".join(q))}</span></p>' if any(q) else '') + f'<p class="same">{"".join(link(m) for m in o)}</p>', src(c), ('kind', '書簡') if '書簡' in c['kind'] else None))
+            if o: ev.append((d, '交', f or '・'.join(o) + {'書簡（期間）': 'との書簡', '書簡': 'との書簡', '誌上': 'と誌上で交流', '葬儀': 'と葬儀で同席', '同居': 'と同居', '絶交': 'と絶交', '旅行': 'と旅行', '訪問': 'と会う', '会合': 'と同席'}.get(c['kind'], 'との交流'), P_(clean(c['detail'], SAID)) + (f'<p class="stage"><b>{"掲載" if c["kind"] == "誌上" else PIN}</b><span>{e(clean(c["place"]))}</span></p>' if c.get('place') and clean(c['place']) else '') + (f'<p class="stage"><b>{"ほかに" if c["kind"] in ("書簡", "書簡（期間）", "誌上") else "同席"}</b><span>{e("、".join(q))}</span></p>' if any(q) else '') + f'<p class="same">{"".join(link(m) for m in o)}</p>', src(c), ('kind', '書簡') if '書簡' in c['kind'] else None))
     seen = {p['page'] for p in PHOTO.get(n, [])}   # 年譜の写真と同じ原画の切り抜きは載せない
     for p in AGES.get(n, []):
         if p['page'] not in seen: ev.append((iso_dt(p.get('date') or p['year']), '写', f'{p["age"]}歳{"頃" if p.get("year_approx") else ""}の{n}', f'<img src="../img/{e(p["file"])}" alt="{p["age"]}歳の{e(n)}" width="{p["w"]}" height="{p["h"]}" loading="lazy">' + (f'<p>{e(p["cap"])}</p>' if n not in p['cap'] else ''), f'<small class="lic"><a href="{e(p["page"])}" target="_blank" rel="noopener">{e(p.get("by") or "作者不詳")}／{e(p["lic"])}</a></small>', None))
@@ -554,7 +563,7 @@ def person(n):
         for d, k, h, body, s, i in ys[y]:
             nd = f'<i class="nd">{num[i] if i in num else {"生": "生", "没": "没", "小": ""}.get(k) if k in "生没小" else ico(i[1] if isinstance(i, tuple) else k)}</i>'
             if isinstance(i, tuple): i = None
-            it = f'<li class="it k{k}"' + (f' data-s="{i}"' if i is not None and spot(S[i % RET]) else '') + f'><time>{e('' if d[3] in ('この年', 'この頃') else d[3])}</time>{nd}<div><h3>{e(h)}{read(n, h)}</h3>{body}{s}</div></li>'
+            it = f'<li class="it k{k}"' + (f' data-s="{i}"' if i is not None and spot(S[i % RET]) else '') + f'><time>{e('' if d[3] in ('この年', 'この頃') else d[3]).replace('〜', '〜<wbr>')}</time>{nd}<div><h3>{e(h)}{read(n, h)}</h3>{body}{s}</div></li>'
             if k == '小': minor.append((len(li), it))
             li += it
         if len(minor) > 8:   # 多作の年（全集の書誌が数百件ある人がいる）は、主要でない作品を年の末尾に畳む
