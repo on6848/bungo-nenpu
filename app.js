@@ -10,7 +10,7 @@ const maps = [...document.querySelectorAll('.map')].map(el => {
   const mk = {};
   for (const p of D.p) { if (p.m != null) { mk[p.i] = mk[p.m]; continue; } const s = p.q ? 30 : p.n ? 20 : 13, h = s * (p.q ? .5 : 1.2);   // 町まで分からない場所は、点線の丸で「このあたり」を示す
     mk[p.i] = L.marker(p.g, {icon: L.divIcon({className: 'pt' + (p.n ? '' : ' t') + (p.q ? ' q' : ''), html: p.n || '', iconSize: [s, s], iconAnchor: [s / 2, h], tooltipAnchor: [0, -h]}), title: p.t + '（' + p.y + '）', alt: p.t}).addTo(m).on('click', () => { const t = document.querySelector(`[data-s="${p.i}"]`); if (t) scrollBy({top: t.getBoundingClientRect().top - line() + 20}); }); }
-  return {m, mk, fit, near, w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), at: -1, tk: D.m[+el.dataset.m][0] === '東京',
+  return {m, mk, fit, near, pref: prefLines(m), w: L.layerGroup().addTo(m), v: L.layerGroup().addTo(m), at: -1, tk: D.m[+el.dataset.m][0] === '東京',
     to(k) { if (k == null || k === this.at) return; this.at = k; b = D.l[k][1]; this.tk = D.l[k][0] === '東京'; el.previousSibling.textContent = D.l[k][0]; fit(); }};
 });
 // 移動の矢印。その項目を初めて読んだときだけ、前の住まいから今の場所まで飛ぶ。最後まで見せた項目では、次から止まった矢印を出す
@@ -93,7 +93,11 @@ function show(el) {
   box[0].parentNode.classList.toggle('ab', !!r); D.m.forEach((m, i) => { box[i].hidden = m[2] === 'w' ? false : r && W ? m[2] !== r : m[2] !== 'd' && m[2] !== 'l'; });
   for (const x of maps) if (x.near && !r) x.to(P.l);
   for (const x of maps) if (x.m.getContainer().offsetWidth && x.m.getSize().x !== x.m.getContainer().offsetWidth) { x.m.invalidateSize({animate: false}); x.fit(); }   // 隠れていた地図は、表示した時点で大きさを合わせてから矢印を引く
-  ward(P.w); before(+el.dataset.s); cur = el;
+  ward(P.w);
+  // 今いる場所の都道府県を塗り、どこまでがその都道府県かを示す
+  const pf = maps.map(x => x.pref(!r && P.g)).find(Boolean), k = (c, w) => `<svg width="22" height="8" aria-hidden="true"><path d="M0 4H22" fill="none" stroke="${c}" stroke-width="${w}" stroke-dasharray="9 3 2 3"/></svg>`;
+  if (!r) now.insertAdjacentHTML('beforeend', `<span class="wd">${pf ? `<span>${k('#1f2328', 2.4)}今の${pf}</span>` : ''}<span>${k('#4b5563', 1.6)}県境</span></span>`);
+  before(+el.dataset.s); cur = el;
 }
 // 読んでいる年と年齢、その年までに撮られた写真を見出しの帯に出す
 const hero = document.querySelector('.hero'), here = document.querySelector('.here'), yrs = [...document.querySelectorAll('.yr')];

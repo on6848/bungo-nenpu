@@ -6,6 +6,7 @@ for (const T of document.querySelectorAll('.town')) {
   const li = [...T.querySelectorAll('li')], G = li.map(l => l.dataset.g.split(',').map(Number)), pin = [], sp = matchMedia('(max-width:860px)'); let cur = -1;
   const m = L.map(T.querySelector('.map'), {zoomSnap: .1, zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, touchZoom: false, boxZoom: false, keyboard: false}).setView(G[0], 10);
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {maxZoom: 18}).addTo(m);
+  prefLines(m)(G.every(g => g[0] > 35.5 && g[0] < 35.9 && g[1] > 138.9 && g[1] < 140) ? G[0] : null);   // 東京の町の一覧では、東京都の外側を灰色にする
   function on(i) { if (i === cur) return; for (const [k, v] of [[cur, false], [i, true]]) if (k >= 0) { li[k].classList.toggle('on', v); pin[k].getElement()?.classList.toggle('on', v); if (v) pin[k].bindTooltip(li[k].querySelector('h3').firstChild.data, {permanent: true, direction: 'top', offset: [0, -2], className: 'cur'}); else pin[k].unbindTooltip(); } cur = i; }
   function read() { if (!T.offsetWidth) return; const y = innerHeight * (sp.matches ? .62 : .3); let k = 0; li.forEach((l, i) => { if (l.getBoundingClientRect().top <= y) k = i; }); on(k); }
   function draw() { if (!T.offsetWidth) return; m.invalidateSize({animate: false}); m.fitBounds(L.latLngBounds(G), {paddingTopLeft: [26, 60], paddingBottomRight: [26, 18], animate: false}); read(); }   // ほかの画面を見ている間は大きさが 0 なので、表示されたときに描く
