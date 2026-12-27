@@ -4444,5 +4444,37 @@
    "year_approx": true,
    "basis": "Wikimedia Commons の説明に「晩年の山田美妙」「1910年頃」とある。元の本の写真説明は未確認。月日は不明で、年齢は1910年−1868年とした。"
   }
+ ],
+ "中野重治": [
+  {
+   "file": "nakano-age-1947.jpg",
+   "year": 1947,
+   "age": 45,
+   "cap": "妻の原泉、娘と",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakano_Shigeharu_and_Hara_Izumi.jpg",
+   "by": "『アサヒグラフ』1947年3月5日号",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 253,
+   "h": 322,
+   "crop_note": "妻・娘との写真から、右の本人のみを切り抜いた",
+   "year_approx": true,
+   "basis": "Commons の説明文「中野重治・原泉夫妻 中央は娘の卯女」「1947年3月5日以前」。3人のうち中央が娘、左の女性が妻の原泉、右の男性が本人。撮影年は掲載誌の発行年を採った"
+  },
+  {
+   "file": "nakano-age-1950.jpg",
+   "year": 1950,
+   "age": 48,
+   "cap": "上半身の肖像",
+   "page": "https://commons.wikimedia.org/wiki/File:Shigeharu_Nakano_01.jpg",
+   "by": "『昭和文学全集』6巻（角川書店、1953年1月）",
+   "lic": "パブリックドメイン",
+   "licurl": "",
+   "w": 330,
+   "h": 420,
+   "crop_note": "上半身を切り抜いた",
+   "year_approx": false,
+   "basis": "Commons の日付欄に「1950」とある（掲載書は1953年1月刊で、日付欄は刊行年と別の年を示す）。掲載書の説明文そのものは未確認"
+  }
  ]
 }
