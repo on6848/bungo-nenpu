@@ -161,6 +161,7 @@ details.when summary{cursor:pointer;color:var(--sub);width:max-content;max-width
 .net a:hover text:not(.k){text-decoration:underline}.net a:focus-visible{outline:2px solid var(--mark)}.net .dim line:not(.h){opacity:.12}.net .dim line.o.h{stroke:#1f4e79;stroke-width:1.6}.net .dim a:not(.h){opacity:.3}
 @media(max-width:860px){.net svg.nw{display:none}.net svg.nn{display:block}.net .nn text{font-size:11.5px}.net .nn text.k{font-size:10.5px}}
 .pt.q::before{border-radius:50%;border:2px dashed #4a5561;background:#ffffffb0;transform:none}.pt.q.on::before{background:#1f4e79b8;border-color:var(--mark)}.pt.q.pv::before{background:#b4cde2b0;border-color:#1f4e79}
+.ah .ride{left:-20px;top:-15px;width:40px;height:30px}.ah .ride svg{overflow:visible;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff)}.ride path,.ride circle{fill:#1f4e79;stroke:none}.ah .ride .l{fill:none;stroke:#1f4e79;stroke-width:2.2;stroke-linecap:round}.ah .ride .o{fill:#fff;stroke:#fff;stroke-width:1}.ah .ride .sea{stroke-width:1.8;clip-path:inset(-4px 0 -4px 14px)}.ah .ride .bow{opacity:0}
 .hop{position:absolute;left:0;top:0;overflow:visible}.ah .hop path{fill:none;stroke:#1f4e79;stroke-width:3}
 .person .mp>b{max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* 狭い画面でも、誰の年譜かが常に見えるように名前の帯を固定し、地図と年はその下に置く */

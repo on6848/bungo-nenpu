@@ -17,31 +17,54 @@ const maps = [...document.querySelectorAll('.map')].map(el => {
 const seen = new Set(), calm = matchMedia('(prefers-reduced-motion:reduce)'), HEAD = 'M1 2 17 9 1 16 5 9z';
 const head_ = (r, s = '') => `<i style="${s}"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="rotate:${r}rad"><path d="${HEAD}"/></svg></i>`;
 const mark = (v, g, html) => L.marker(g, {interactive: false, keyboard: false, zIndexOffset: 5000, icon: L.divIcon({className: 'ah', iconSize: [0, 0], html})}).addTo(v).getElement();
-function arrow(m, v, a, b, i, last, two) {
+// 移動手段が分かる移動では、線の上を乗り物が進み、着いた後は矢印の途中に残る。絵は右向きで、左へ進むときは左右を反転する
+const wheel = (x, y, r) => `<g class="wh" style="transform-origin:${x}px ${y}px"><circle cx="${x}" cy="${y}" r="${r}"/><path class="o" d="M${x - r} ${y}h${2 * r}M${x} ${y - r}v${2 * r}"/></g>`, man = (x, y) => `<circle cx="${x}" cy="${y}" r="3"/><path class="l" d="M${x} ${y + 3}v8"/>`;
+const RIDE = {
+  船: '<g class="bob"><path d="M4 18h32l-5 9H9z"/><path d="M11 12h16v6H11z"/><path d="M15 4h5v8h-5z"/></g><path class="bow l" d="M37 21q4 0 5 5M39 17q6 1 7 7"/><path class="sea l" d="M-14 29q3-4 6 0t6 0 6 0 6 0 6 0 6 0 6 0 6 0 6 0 6 0"/>',
+  飛行機: '<path d="M39 15q0-2.4-5-2.4h-9L16 1h-4l5 11.6H9L6 8H3l2 7-2 7h3l3-4.6h8L12 29h4l9-11.6h9q5 0 5-2.4z"/>',
+  鉄道: '<path d="M3 9h12v14H3zM15 13h20v10H15zM29 6h4v7h-4zM1 6h16v3H1zM35 19l5 6h-5z"/>' + wheel(9, 25, 3.5) + wheel(20, 25, 3.5) + wheel(30, 25, 3.5),
+  車: '<path d="M3 15h6l4-8h13l5 8h6v9H3z"/><path class="o" d="M12 14l2.5-5H19v5zM21 9h4l3 5h-7z"/>' + wheel(11, 24, 4) + wheel(30, 24, 4),
+  人力車: '<path d="M3 14q0-10 11-11v11h3v6H5z"/><path class="l" d="M16 17h17"/>' + wheel(10, 22, 6) + man(33, 5) + '<path class="l" d="M33 16l-4 10M33 16l5 9"/>',
+  馬車: '<path d="M2 6h15v14H2z"/><path class="l" d="M17 17h5"/>' + wheel(6, 24, 4) + wheel(14, 24, 4) + '<path d="M22 14h10l4-8 4 4-4 4v6H22z"/><path class="l" d="M24 19v9M34 19v9"/>',
+  徒歩: man(20, 5) + '<path class="l" d="M20 9l-6 5M20 9l6 5"/><g class="sw" style="transform-origin:20px 16px"><path class="l" d="M20 16l-5 12"/></g><g class="ws" style="transform-origin:20px 16px"><path class="l" d="M20 16l5 12"/></g>',
+  馬: man(18, 3) + '<path d="M6 13h20l5-8 6 4-5 5v8H6z"/><path class="l" d="M8 20v9M14 20v9M25 20v9M31 20v9M6 14l-4 7"/>'};
+const turn = (k, x, y) => k === '飛行機' ? `rotate(${Math.atan2(y, x)}rad)` : x < 0 ? 'scaleX(-1)' : 'none';
+const ride_ = (k, x, y, s = '') => `<i class="ride" style="${s}"><svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true" style="transform:${turn(k, x, y)}">${RIDE[k]}</svg></i>`;
+// 進んでいる間だけ、船は波を切って揺れ、車輪は回り、人は足を動かす
+function run(e, t) {
+  const go = (q, f, d, x) => e.querySelectorAll(q).forEach(p => p.animate(f, {duration: d, iterations: Math.ceil(t / d), ...x}));
+  go('.sea', [{transform: 'none'}, {transform: 'translateX(-12px)'}], 500); go('.bow', [{opacity: 0, transform: 'translate(-3px,2px)'}, {opacity: 1, offset: .4}, {opacity: 0, transform: 'translate(-12px,5px)'}], 500);
+  go('.bob', [{transform: 'rotate(-3deg)'}, {transform: 'rotate(3deg)'}, {transform: 'rotate(-3deg)'}], 1000); go('.wh', [{transform: 'rotate(0)'}, {transform: 'rotate(360deg)'}], 700);
+  go('.sw', [{transform: 'rotate(0)'}, {transform: 'rotate(-45deg)'}, {transform: 'rotate(0)'}], 600); go('.ws', [{transform: 'rotate(0)'}, {transform: 'rotate(45deg)'}, {transform: 'rotate(0)'}], 600);
+}
+function arrow(m, v, a, b, i, last, two, k) {
   let A = m.latLngToContainerPoint(a), B = m.latLngToContainerPoint(b); const z = m.getSize(), u = A.distanceTo(B);
   if (two && u) { const s = L.point(B.y - A.y, A.x - B.x).multiplyBy(9 / u); A = A.add(s); B = B.add(s); }   // 往復では、行きと帰りが重ならないように、それぞれ進む向きの左へずらして 2 本並べる
   const l = L.polyline([A, B].map(p => m.containerPointToLatLng(p)), {color: '#1f4e79', weight: 3, interactive: false}).addTo(v);
   const c = z.x && L.LineUtil.clipSegment(A, B, L.bounds([0, 0], z)); if (!c) return false;   // 地図の外から来るときは、地図の端から飛ばす
   const [p, q] = c, x = p.x - q.x, y = p.y - q.y, d = Math.hypot(x, y); if (d < 14) return false;
-  const h = mark(v, m.containerPointToLatLng(q), head_(Math.atan2(-y, -x))); if (d < 40) return false;
+  const h = mark(v, m.containerPointToLatLng(q), head_(Math.atan2(-y, -x))); if (d < (k ? 70 : 40)) return false;
+  const at = two ? .4 : .5, c2 = k && mark(v, m.containerPointToLatLng(L.point(q.x + x * at, q.y + y * at)), ride_(k, -x, -y));   // 着いた後の乗り物の位置。往復では、行きと帰りの乗り物が重ならないようにずらす
   if (seen.has(i) || calm.matches) return true;
-  const o = {duration: 1100, easing: 'ease-in-out'}, e = l.getElement(), n = e.getTotalLength();
+  const o = {duration: k ? 2200 : 1100, easing: 'ease-in-out'}, e = l.getElement(), n = e.getTotalLength();
+  if (c2) { c2.firstChild.animate([{translate: `${x * (1 - at)}px ${y * (1 - at)}px`}, {translate: '0 0'}], o); run(c2, o.duration); }
   if (n) e.animate([{strokeDasharray: `${n} ${n}`, strokeDashoffset: n}, {strokeDasharray: `${n} ${n}`, strokeDashoffset: 0}], o);
   h.firstChild.animate([{translate: `${x}px ${y}px`}, {translate: '0 0'}], o).onfinish = () => last && seen.add(i);
   return true;
 }
 // 近い移動では、まっすぐだと短くて見えないので、前の住まいから弧を描いて飛ばす。飛び終えたら消す
-function hop(m, v, a, b, i, last) {
+function hop(m, v, a, b, i, last, k) {
   if (seen.has(i) || calm.matches) return;
   const p = m.latLngToContainerPoint(a), q = m.latLngToContainerPoint(b), x = p.x - q.x, y = p.y - q.y, up = q.y > 90 ? -1 : 1, d = `M${x} ${y}C${x - 60} ${y + up * 85} 60 ${up * 85} 0 0`;
-  const h = mark(v, b, `<svg class="hop" width="1" height="1" aria-hidden="true"><path d="${d}" pathLength="1"/></svg>` + head_(0, `left:0;top:0;offset-path:path('${d}');offset-anchor:center`)), o = {duration: 1100, easing: 'ease-in-out'};
+  const h = mark(v, b, `<svg class="hop" width="1" height="1" aria-hidden="true"><path d="${d}" pathLength="1"/></svg>` + (k ? ride_(k, k === '飛行機' ? 1 : -x, 0, `left:0;top:0;offset-path:path('${d}');offset-anchor:center;offset-rotate:${k === '飛行機' ? 'auto' : '0deg'}`) : head_(0, `left:0;top:0;offset-path:path('${d}');offset-anchor:center`))), o = {duration: k ? 2200 : 1100, easing: 'ease-in-out'}; if (k) run(h, o.duration);
   h.firstChild.firstChild.animate([{strokeDasharray: '1 1', strokeDashoffset: 1}, {strokeDasharray: '1 1', strokeDashoffset: 0}], o);
   h.lastChild.animate([{offsetDistance: '0%'}, {offsetDistance: '100%'}], o).onfinish = () => { if (last) seen.add(i); h.remove(); };
 }
 // 1 区間を、見えている全ての地図に描く
-function leg(a, b, i, last, two) {
-  let far = false, near; for (const {m, v} of maps) { if (!m.getContainer().offsetWidth) continue; const on = arrow(m, v, a, b, i, last, two); if (!m.getBounds().contains(b)) continue; if (on) far = true; else near = [m, v]; }   // 移った先が見えている地図だけで判定する
-  if (!far && near) hop(...near, a, b, i, last);
+function leg(a, b, i, last, two, k) {
+  const w = b[1] - a[1]; if (Math.abs(w) > 180) a = [a[0], a[1] + Math.sign(w) * 360];   // 地球の近い側を通るように、地図の端から入れる
+  let far = false, near; for (const {m, v} of maps) { if (!m.getContainer().offsetWidth) continue; const on = arrow(m, v, a, b, i, last, two, k); if (!m.getBounds().contains(b)) continue; if (on) far = true; else near = [m, v]; }   // 移った先が見えている地図だけで判定する
+  if (!far && near) hop(...near, a, b, i, last, k);
 }
 // 来た元（p.f）のピンを薄く塗り、今の場所まで矢印を飛ばす。帰りがある旅（p.b）では、続けて帰りの矢印を飛ばす。通り過ぎただけの項目で飛び終わらないよう、少し留まってから始める
 let pv = null, wait;
@@ -49,7 +72,7 @@ function before(i) {
   const at = j => D.p.find(p => p.i === j), c = at(i), a = at(c.f), z = at(c.b), still = seen.has(i) || calm.matches;
   for (const {mk, v} of maps) { if (pv) mk[pv.i].getElement()?.classList.remove('pv'); v.clearLayers(); if (a) mk[a.i].getElement()?.classList.add('pv'); }
   pv = a; clearTimeout(wait); const two = !!(a && z) && String(a.g) === String(z.g);
-  const back = () => z && leg(c.g, z.g, i, true, two), go = () => { if (a) leg(a.g, c.g, i, !z, two); if (still) back(); else if (z) wait = setTimeout(back, a ? 1500 : 0); };
+  const back = () => z && leg(c.g, z.g, i, true, two, c.k), go = () => { if (a) leg(a.g, c.g, i, !z, two, c.h); if (still) back(); else if (z) wait = setTimeout(back, a ? (c.h ? 2600 : 1500) : 0); };
   if (still) go(); else wait = setTimeout(go, 300);
 }
 // 当時の区（実線）と今の区（破線）を東京の地図に重ね、名前を下に書く
