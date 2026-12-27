@@ -239,8 +239,8 @@ def events(n):
             det = moved(n, s, h0, det)
             if q0: det = re.sub(re.escape(q0[1]) + '[村町区市]?から、?', '', det, count=1)   # どこからは「〜を離れる」の行に書いてある
             if re.search('入学|卒業|転校|編入|採用|退職', a) and '推薦' not in a and any(abs(fy(z) - s['start']) < .35 for _, m in member(n) for z in (m['from'], m.get('to')) if z): a = ''   # 学校・勤め先の項目に書いてある
-        ev.append((d, '住' if s['kind'] == '居住' else '旅', h_, (left(*q0) if s['kind'] == '居住' and q0 else '') + ('' if P[n].index(s) in gone else stayed(s)) + (f'<p>{e(det)}{flag}</p>' if det or flag else '') + f'{P_(a) if a and a not in det and a not in ('この頃', 'この年', '頃', 'ころ', place(s) + '着', h_, h0) else ""}{x}', src(s) if not flag else '', i))
-    for i, h, d, t, x in back: ev.append((d, '旅', t, left(P[n][i], place(P[n][i])) + P_(x), src(P[n][i]), RET + i))   # 旅行から戻った日
+        ev.append((d, '住' if s['kind'] == '居住' else '旅', h_, ('' if P[n].index(s) in gone else stayed(s)) + (left(*q0, h0, det) + f'{flag}</p>' if s['kind'] == '居住' and q0 else f'<p>{e(det)}{flag}</p>' if det or flag else '') + f'{P_(a) if a and a not in det and a not in ('この頃', 'この年', '頃', 'ころ', place(s) + '着', h_, h0) else ""}{x}', src(s) if not flag else '', i))
+    for i, h, d, t, x in back: ev.append((d, '旅', t, left(P[n][i], place(P[n][i]), x or t, x) + '</p>', src(P[n][i]), RET + i))   # 旅行から戻った日
     def mem(g, gk, k, verb, close, lab):
         for o in g:
             for m in o['members']:
@@ -393,8 +393,20 @@ def bar(v):   # 期間の長さの棒。10 年で最大の長さになる
     return f'<i style="width:{max(3, min(v[1], 10) * 12):.0f}px"></i><b>{v[0]}</b>'
 def stayed(s):   # 離れる項目がない滞在は、着いた項目に期間を出す
     return f'<p class="len">ここに滞在 {bar(v)}</p>' if (v := stay_len(s)) else ''
-def left(s, w):   # 移る項目に「（期間）いた（場所）を離れる」を出す
-    return f'<p class="len">{bar(v) + "いた" if (v := stay_len(s)) else ""}{e(w)}を離れる</p>'
+def left(s, fr, h, t):
+    """移る項目の本文。「（期間）いた（場所）を離れ、（移った先）へ転居。」の1文で始める"""
+    a, _, b = t.partition('。'); v = re.search('(?:へ|に)?(?:転居|移住|戻る)$', h); v = v[0] if v and v[0][0] in 'へに' else 'へ転居'
+    bare = lambda x: re.sub('（(?:[^（）]|（[^（）]*）)*）', '', x).strip()
+    if a in ('転居', '移住', '戻る'): a, _, b = b.partition('。')   # 「転居。（住所）。」の書き方
+    a = re.sub('(^|、)' + re.escape(bare(fr)) + '[村町区市]?から、?', r'\1', re.sub('^[^。、（）]{1,30}から、?(?=.*(?:移|転居))', '', a))
+    if a in ('転居', '移住', '戻る'): a, _, b = b.partition('。')
+    if not re.search('(?:[へに](?:転居|移住|移り|移る|戻り|戻る|帰り|帰る)|上京|帰郷|帰国|帰京)', a):
+        if NOUN(bare(a)) and re.search('(?:[0-9０-９]|丁目|番地|[町村区市方宅荘館寮]|借家|貸家|付近)$', bare(a)): a += v
+        else: a, b = h, '。'.join(x for x in (a, b) if x)
+    a = re.sub('^' + re.escape(bare(fr)) + '[村町区市]?から(?=転居$|移住$)', '', a)
+    a = re.sub('(教師|書生)へ(?:転居|移住)$', r'\1になる', re.sub('(学校|予備校)へ(?:転居|移住)$', r'\1へ移る', a))
+    k = stay_len(s); bar_ = f'<i class="bar" style="width:{max(3, min(k[1], 10) * 12):.0f}px"></i><b>{k[0]}</b>いた' if k else ''
+    return f'<p>{bar_}{e(fr)}を離れ、{e(a.rstrip("。"))}。{e(b)}'
 def home_before(n, s, h):
     """この住まいへ移る直前の住まいと、その呼び名。続けて移ったと言えないときは None"""
     if s['kind'] != '居住': return None
@@ -768,7 +780,7 @@ def test():
     for n in NAMES:
         t = [x[2] for x in events(n) if x[1] == '学']; a = sum(bool(re.search('(に入学|へ転入学|に編入学|に再入学)$', x)) for x in t); z = sum(bool(re.search('(を(卒業|中退|修了|除籍|離れる)|から転校する)$', x)) for x in t); assert a == 0 or z > 0, (n, a, z)
     t = [x[2] for n in ('北原白秋', '若山牧水', '夏目漱石') for x in events(n)]; g = lambda a, b: t.index(a) < t.index(b); assert g('柳河高等小学校を修了', '中学伝習館に入学') and g('羽坂尋常小学校に入学', '坪谷尋常小学校に入学') and g('錦華学校に入学', '錦華学校を卒業')   # 進学の並び
-    k = next(x for x in events('坂口安吾') if x[2] == '大井へ転居'); assert '池袋を離れる</p><p>東京府荏原郡大井町字元芝849（現・品川区東大井）へ転居。献吉の日英醸造への通勤の便を図り一家で転居</p>' in k[3], k[3]
+    k = next(x for x in events('坂口安吾') if x[2] == '大井へ転居'); assert '池袋を離れ、東京府荏原郡大井町字元芝849（現・品川区東大井）へ転居。献吉の日英醸造への通勤の便を図り一家で転居</p>' in k[3], k[3]
     k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
     assert years([{'start': 1890.5, 'end': 1891.2}, {'start': 1892, 'end': None}, {'start': 1900, 'end': 1901}]) == '1890〜1892年、1900〜1901年'
     for t in TREND: assert set(learn.L[t[0]][3]) <= set(t[5].split()) and all(t[1] - 1 <= int(learn.year(W, n, w)) <= t[4] + 1 for n, w in learn.L[t[0]][3].items()), t[0]   # 解説の作品は、その潮流の人の、その時期の作品

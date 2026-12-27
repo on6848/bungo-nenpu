@@ -166,5 +166,5 @@ details.when summary{cursor:pointer;color:var(--sub);width:max-content;max-width
 .person .mp>b{max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* 狭い画面でも、誰の年譜かが常に見えるように名前の帯を固定し、地図と年はその下に置く */
 @media(max-width:860px){.person .top{position:sticky;top:0;height:44px;padding-top:0;padding-bottom:0;background:#fff}.here{flex:none;white-space:nowrap}.here img{width:28px;height:34px}.person .top>a:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.person .maps{top:44px}.person .yr>h2{top:calc(34vh + 44px)}.person{scroll-padding-top:calc(36vh + 44px)}}
-.len{display:flex;align-items:center;gap:6px;margin:2px 0;font-size:13px;color:var(--ink)}.len i{display:block;height:7px;background:#1f4e79;flex:none}.len b{margin-right:-4px}.wd{display:block}
+.len{display:flex;align-items:center;gap:6px;margin:2px 0;font-size:13px;color:var(--ink)}.len i{display:block;height:7px;background:#1f4e79;flex:none}.len b{margin-right:-4px}i.bar{display:inline-block;height:7px;background:#1f4e79;margin-right:5px}.wd{display:block}
 .loc{background:#fff;border:1px solid #9ca3af;border-radius:3px;padding:2px 4px;text-align:center}.loc b{display:block;font-size:12px}.loc svg{display:block}@media(max-width:860px){.loc{transform:scale(.75);transform-origin:top right}}
