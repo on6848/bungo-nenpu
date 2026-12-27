@@ -267,6 +267,9 @@ def events(n):
     for x in LIKES.get(n, []):   # 好物・趣味・人柄は、出典で分かる時期の項目として載せる
         if x.get('year') and x['kind'] in ICON:
             ev.append(((int(x['year']), None, None, 'この頃'), '好', x['title'], f'<p>{e(x["text"])}</p>', f'<details class="src"><summary>出典</summary><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["src"])}</a>{f'<p>時期の根拠：{e(x["year_basis"])}</p>' if x.get("year_basis") else ""}</details>', ('kind', '酒' if x['kind'] == '飲み物' and re.search('お酒|晩酌|ワイン', x['title']) and '代わり' not in x['title'] else x['kind'])))
+    for x in LECTURES.get(n, []):   # 話した講演と聴いた講演
+        o = ''.join(link(m) for m in x.get('others') or [] if m in SLUG and m != n)
+        ev.append((iso_dt(x['date']), '講', x['head'], f'<p>{e(x["text"])}' + ('<span class="flag">出典未確認</span>' if x.get('weak') else '') + '</p>' + (f'<p class="same">{o}</p>' if o else ''), src({'source_title': x['src'], 'url': x['url']}), None))
     for x in SHOPS.get(n, []):   # 通った店
         ev.append((iso_dt(x['date']) if x['date'] else (int(x['year']), None, None, 'この頃'), '店', shop(x), f'<p>{e(x["text"])}</p><p class="stage"><b>{PIN}</b><span>{e(x["place"])}</span></p>' + ''.join(f'<p class="stage"><b>{t}</b>' + ''.join(f'<span>{e(q["item"])}{"　" + e(q["price"]) if q["price"] else ""}<small>{q["year"]}年</small></span>' for q in v) + '</p>' for t, v in (('当時の品書き', x['menu']), ('現在の品書き', x['menu_now'])) if v)
             + (f'<p class="stage"><a href="{e(x["site"])}" target="_blank" rel="noopener">店の公式サイト</a></p>' if x['site'] else '') + ''.join(map(figure, x['photo'])), f'<details class="src"><summary>出典</summary><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["src"])}</a><p>根拠：{e(x["basis"])}</p><p>時期の根拠：{e(x["year_basis"])}</p></details>', None))
@@ -473,7 +476,7 @@ def extra_json(f):
     """調査で足すデータ。ファイルがなければ、その欄を出さない"""
     return json.load(open(f'{H}/{f}', encoding='utf-8')) if os.path.exists(f'{H}/{f}') else {}
 CTX, LIKES, AGES = extra_json('context.json'), extra_json('likes.json'), extra_json('ages.json')
-SHOPS = extra_json('shops.json'); AOZORA = extra_json('aozora.json'); MODE = extra_json('modes.json'); [s.update(ride=MODE[f'{n}|{s["start"]}']) for n in P for s in P[n] if f'{n}|{s["start"]}' in MODE]; READ = {}   # 「著者|題」→ 青空文庫の本文。READ は「著者|見出し」→ 本文
+SHOPS = extra_json('shops.json'); LECTURES = extra_json('lectures.json'); AOZORA = extra_json('aozora.json'); MODE = extra_json('modes.json'); [s.update(ride=MODE[f'{n}|{s["start"]}']) for n in P for s in P[n] if f'{n}|{s["start"]}' in MODE]; READ = {}   # 「著者|題」→ 青空文庫の本文。READ は「著者|見出し」→ 本文
 WORKS = {k: v for f in sorted(os.listdir(H)) if re.fullmatch(r'works-.*\.json', f) for k, v in extra_json(f).items()}   # 「著者|題」→ どんな作品かの 1 文
 FACTS = extra_json('facts.json')   # 「定義|集まり|人物|始まり」→ 表示用の説明文 text、在学の終わり方 end、説明文から分けた出来事 events
 def ending(m, f):   # 在学の終わり方。記録から分からないときは None（年譜では「離れる」）。facts.json の false は、終わりを events に書いてあることを表す
@@ -481,6 +484,7 @@ def ending(m, f):   # 在学の終わり方。記録から分からないとき�
     if 'end' in m: return m['end']   # 学校の調査で確かめた終わり方（卒業・中退・修了・転校、不明は None）
     t = m.get('note') or ''; g, q = '卒業' in t, bool(re.search('中退|退学|除籍', t))
     return '卒業' if g and not q else '中退' if q and not g else None
+ICON.update({'講': '<path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4M8 21h8"/>'})
 ICON.update({'店': '<path d="M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6"/>', '酒': '<path d="M8 3h5v4c0 2 3 3 3 7v6H5v-6c0-4 3-5 3-7zM18 16h4l-1 4h-2z"/>', '書簡': '<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>', '国': '<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-7 10 7z"/>', '街': '<path d="M3 21h18M5 21V4h8v17M13 21V9h6v12M8 8h2M8 12h2M8 16h2"/>',
     '食べ物': '<path d="M3 11h18a9 9 0 0 1-18 0zM9 7c-1-2 1-3 0-5M14 7c-1-2 1-3 0-5"/>', '飲み物': '<path d="M5 8h12v7a6 6 0 0 1-12 0zM17 10h2a2.5 2.5 0 0 1 0 5h-2M9 2v3M13 2v3"/>',
     '好きなもの': '<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>', '趣味': '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.2 6L12 16.7 6.5 19.6l1.2-6L3.2 9.4l6.1-.8z"/>',
