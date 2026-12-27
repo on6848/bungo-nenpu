@@ -245,13 +245,13 @@ def events(n):
                     f = FACTS.get(f'{lab}|{o[gk]}|{n}|{m["from"]}', {}); d = iso_dt(m['from']); d = (d[0], None, None, 'この頃') if m.get('period_assumed') else d; z = m.get('to'); same = z and str(z) == str(m['from'])
                     dead = z and fy(z) >= end - .02
                     mates = {q['name']: q for q in reversed(o['members']) if q['name'] in SLUG and q['name'] != n and not q.get('unverified') and q.get('from')}; mates = sorted(mates.items(), key=lambda q: str(q[1]['from'])); role = f['role'] if 'role' in f else (m['roles'][0]['role'] if m.get('roles') and m['roles'][0]['from'] == m['from'] else m.get('role')) or ''   # 後から就いた役職は、分けた出来事の側に書く
-                    pupil = '学生' in role or '生徒' in role; w = ending(m, f) if pupil else f.get('end', '辞める'); shut = close and z and not same and not dead and not m.get('period_assumed') and w   # 改称・休職など、辞めたと言えない終わりは facts.json の end を null にして出さない
+                    pupil = '学生' in role or '生徒' in role; w = ending(m, f) if pupil else f.get('end', '辞める'); shut = close and z and not dead and f.get('end') is not False and (pupil or not same and not m.get('period_assumed') and w)   # 入学には必ず終わりの項目を付ける。 改称・休職など、辞めたと言えない終わりは facts.json の end を null にして出さない
                     x = P_('。'.join(filter(None, [re.search('（(.*?)）', role)[1] if '（' in role else '', f['text'] if 'text' in f else clean(m.get('note'))]))) + (f'<p class="same"><b>{("同じ章を受けた文豪" if re.search("勲章|褒章", o[gk]) else verb) or e(o[gk]) + "で過ごした文豪"}</b>' + ''.join(f'<span>{link(q)}<small>{span(ym(r["from"])[0], ym(r["to"])[0]) if r.get("to") else str(ym(r["from"])[0]) + "年〜"}</small></span>' for q, r in mates) + '</p>' if mates else ''); n0 = len(ev)
                     r_ = re.sub('（.*?）', '', role); g_ = kind(f.get('name') or re.sub('（(?:受章者|受賞者|[^）]*を含む|[0-9–]+)）' + ('|（[^）]*主宰）' if r_ == '主宰' else ''), '', o[gk]))
-                    if f.get('start', 1): ev.append((d, k, g_.replace('徴用・', '') + ('を受章' if '勲章' in g_ or r_ == '受章者' else 'を受賞' if r_ == '受賞者' else f['start_as'] if 'start_as' in f else 'に入学' if r_ in ('学生', '生徒') else join(g_) if r_ == '社員' else GIVE[r_] if r_ in GIVE else f'の{ {'編集': '編集者', '常連': '常連の寄稿者' if '雑誌『' in g_ else '常連'}.get(r_, r_)}になる' if r_ else 'に加わる' if k == '会' else 'に入る'), x, src(m), None))
-                    for v in f.get('events', []): ev.append((iso_dt(v['date']), k, kind(v['title']), P_(v.get('text')), src({'source_title': v['src'], 'url': v['url']}), None))
-                    if shut and r_ not in GIVE and r_ != '常連': ev.append((iso_dt(z), k, g_ + (f'を{w}' if pupil else 'を返上' if '勲章' in g_ else ('を退社' if join(g_) == 'に入社' else 'を離れる' if join(g_) != 'に勤める' else 'を退職') if r_ == '社員' else 'を離れる' if r_ in ('同人', '発起人') else f'の{r_}を辞める' if r_ else 'を離れる'), '', src(m), None))
-                    if pupil and len(ev) > n0: sch.append((d, z and iso_dt(z), ev[n0] if f.get('start', 1) else None, ev[-1] if shut else None))
+                    if f.get('start', 1): ev.append((d, k, g_.replace('徴用・', '') + ('を受章' if '勲章' in g_ or r_ == '受章者' else 'を受賞' if r_ == '受賞者' else 'で学ぶ' if pupil and not z else f['start_as'] if 'start_as' in f else 'に入学' if r_ in ('学生', '生徒') else join(g_) if r_ == '社員' else GIVE[r_] if r_ in GIVE else f'の{ {'編集': '編集者', '常連': '常連の寄稿者' if '雑誌『' in g_ else '常連'}.get(r_, r_)}になる' if r_ else 'に加わる' if k == '会' else 'に入る'), x, src(m), None))
+                    for v in f.get('events', []): ev.append((iso_dt(v['date']), v.get('k', k), kind(v['title']), P_(v.get('text')), src({'source_title': v['src'], 'url': v['url']}), None))
+                    if shut and r_ not in GIVE and r_ != '常連': ev.append((iso_dt(z) if not (pupil and m.get('period_assumed')) else (iso_dt(z)[0], None, None, 'この頃'), k, m['end_title'] if pupil and m.get('end_title') else g_ + (('から転校する' if w == '転校' else f'を{w}' if w else 'を離れる') if pupil else 'を返上' if '勲章' in g_ else ('を退社' if join(g_) == 'に入社' else 'を離れる' if join(g_) != 'に勤める' else 'を退職') if r_ == '社員' else 'を離れる' if r_ in ('同人', '発起人') else f'の{r_}を辞める' if r_ else 'を離れる'), '', src({'source_title': m['end_source'], 'url': m['end_url']} if m.get('end_source') else m), None))
+                    if pupil and len(ev) > n0: sch.append((d, z and ((iso_dt(z)[0], None, None, '') if m.get('period_assumed') else iso_dt(z)), ev[n0] if f.get('start', 1) else None, ev[-1] if shut else None))
     mem(DD['orgs'], 'org', '学', '', True, 'D'); mem(A['groups'], 'group', '会', '同じ会・雑誌の文豪', True, 'A'); mem(HH['orgs'], 'org', '会', '同じ団体の文豪', True, 'H')
     for b in B['edges']:
         if n in (b['master'], b['disciple']) and not b.get('unverified') and b.get('from'):
@@ -303,6 +303,7 @@ def events(n):
     pos = {}   # 月の分からない在学の始まりは、同じ年に終わりの月があればその前。月の分からない終わりは、同じ年の進学の前
     for a, z, x, y in sch:
         if x and not a[1] and z and z[0] == a[0]: k = key(z); pos[id(x)] = (*k[:2], k[2] - .4) if z[1] else (a[0], 13, -.7)
+        if y and z[1] and a != z: k = key(z); pos[id(y)] = (*k[:2], -.2 if any(b[:2] == z[:2] and not b[2] for b, *_ in sch if b != a) else k[2] - .2)   # 終わりは、同じ日付の進学より前
         if y and not z[1]: pos[id(y)] = min([(z[0], 13, -1)] + [(q[0], q[1], q[2] - .5) for q in (key(b) for b, *_ in sch if b[0] == z[0] and b[1])]) if a[0] < z[0] else (z[0], 13, .5)
     return sorted(ev, key=lambda x: pos[id(x)] if id(x) in pos else (x[0][0], *next(d for w, d in BEFORE.items() if w in x[3])) if not x[0][1] and any(w in x[3] for w in BEFORE) else at[x[5]] if x[1] in '住旅' and x[5] in at else key(x[0]))   # 月の分からない出来事のうち、後に起きたことの日付が分かるものは BEFORE の位置に置く
 def shop(x):   # 店の項目の題：食べた品か飲んだ品があれば、それを書く
@@ -475,9 +476,9 @@ CTX, LIKES, AGES = extra_json('context.json'), extra_json('likes.json'), extra_j
 SHOPS = extra_json('shops.json'); AOZORA = extra_json('aozora.json'); MODE = extra_json('modes.json'); [s.update(ride=MODE[f'{n}|{s["start"]}']) for n in P for s in P[n] if f'{n}|{s["start"]}' in MODE]; READ = {}   # 「著者|題」→ 青空文庫の本文。READ は「著者|見出し」→ 本文
 WORKS = {k: v for f in sorted(os.listdir(H)) if re.fullmatch(r'works-.*\.json', f) for k, v in extra_json(f).items()}   # 「著者|題」→ どんな作品かの 1 文
 FACTS = extra_json('facts.json')   # 「定義|集まり|人物|始まり」→ 表示用の説明文 text、在学の終わり方 end、説明文から分けた出来事 events
-def ending(m, f):   # 在学の終わり方。記録から分からないときは None（終わりの項目を出さない）
-    if 'end' in f: return f['end']
-    if 'end' in m: return m['end']   # 学校の調査で確かめた終わり方（卒業・中退・修了。転校・不明は None）
+def ending(m, f):   # 在学の終わり方。記録から分からないときは None（年譜では「離れる」）。facts.json の false は、終わりを events に書いてあることを表す
+    if f.get('end'): return f['end']
+    if 'end' in m: return m['end']   # 学校の調査で確かめた終わり方（卒業・中退・修了・転校、不明は None）
     t = m.get('note') or ''; g, q = '卒業' in t, bool(re.search('中退|退学|除籍', t))
     return '卒業' if g and not q else '中退' if q and not g else None
 ICON.update({'店': '<path d="M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6"/>', '酒': '<path d="M8 3h5v4c0 2 3 3 3 7v6H5v-6c0-4 3-5 3-7zM18 16h4l-1 4h-2z"/>', '書簡': '<path d="M3 6h18v13H3zM3 7l9 7 9-7"/>', '国': '<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-7 10 7z"/>', '街': '<path d="M3 21h18M5 21V4h8v17M13 21V9h6v12M8 8h2M8 12h2M8 16h2"/>',
@@ -719,6 +720,11 @@ def test():
         ev = events(n); a, b = life(n); assert ev; bad = [x[:3] for x in ev if x[0][0] < int(a)]; assert not bad, (n, bad)
         h = kuten(person(n)); assert len(re.findall(r'<li class="it', h)) == len(re.findall(r'<li class="it[^>]*?><time>', h)) and '>この年<' not in h and '>この頃<' not in h and 'の在学が終わる</h3>' not in h, n   # 全項目が日付の欄で始まる（年しか分からない項目は空欄）
     assert shop({'shop': '船橋屋', 'kind': '菓子', 'ate': ['葛餅'], 'year_to': None}) == '菓子店「船橋屋」で葛餅を食べる' and shop({'shop': 'ルパン', 'kind': '酒場', 'ate': ['ビール'], 'year_to': None}) == '酒場「ルパン」でビールを飲む' and not re.search(r'<p class="to"><b>[^<]*まで</b>', h)
+    for o in DD['orgs']:   # 入学には必ず終わりがある
+        for m in o['members']:
+            f = FACTS.get(f"D|{o['org']}|{m['name']}|{m.get('from')}", {}); assert not (m['name'] in SLUG and re.search('学生|生徒', m.get('role') or '') and f.get('end') is False) or f.get('events'), (m['name'], o['org'])
+    for n in NAMES:
+        t = [x[2] for x in events(n) if x[1] == '学']; a = sum(bool(re.search('(に入学|へ転入学|に編入学|に再入学)$', x)) for x in t); z = sum(bool(re.search('(を(卒業|中退|修了|除籍|離れる)|から転校する)$', x)) for x in t); assert a == 0 or z > 0, (n, a, z)
     t = [x[2] for n in ('北原白秋', '若山牧水', '夏目漱石') for x in events(n)]; g = lambda a, b: t.index(a) < t.index(b); assert g('柳河高等小学校を修了', '中学伝習館に入学') and g('羽坂尋常小学校に入学', '坪谷尋常小学校に入学') and g('錦華学校に入学', '錦華学校を卒業')   # 進学の並び
     k = next(x for x in events('坂口安吾') if x[2] == '大井へ転居'); assert '<p>池袋から東京府荏原郡大井町字元芝849（現・品川区東大井）へ転居。献吉の日英醸造への通勤の便を図り一家で転居</p>' in k[3], k[3]
     k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
