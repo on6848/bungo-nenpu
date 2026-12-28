@@ -754,6 +754,19 @@ def wardmap():
         box = f'<path class="cb" d="{path([[[max(p[0] for p in cen), min(p[1] for p in cen)], [max(p[0] for p in cen), max(p[1] for p in cen)], [min(p[0] for p in cen), max(p[1] for p in cen)], [min(p[0] for p in cen), min(p[1] for p in cen)]]])}"/>' if small else ''
         return f'<figure{" class=sm" if small else ""}><figcaption>{t}</figcaption><svg viewBox="-6 -6 712 {ht + 12:.0f}" role="img" aria-label="{t}の昔の区と今の区"><g class="o">{"".join(f"<path d=\"{path(O[k]["g"])}\"/>" for k in ks)}</g><g class="w">{"".join(f"<path d=\"{path(v["g"])}\"/>" for v in N.values())}</g>{box}{lb}</svg></figure>'
     return '<p class="wk"><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="o"/></svg>1932〜1947年の35区</span><span><svg width="34" height="12" aria-hidden="true"><path d="M1 6H33" class="w"/></svg>今の23区</span><span class="n">灰色の文字：名前が変わった区の今の名前</span></p><div class="wards">' + fig([k + '区' for k in C15], '中心部（1878年からの15区）', False) + fig(list(O), '全体（1932年に20区を加えた範囲）', True) + '</div>' if WARDS else ''
+def test_photo():
+    """photo.py が、caps.txt にない写真の記録を残し、同じ file の記録を置き換え、新しい写真を足すこと（取得済みの画像を使い、通信はしない）"""
+    import hashlib, subprocess, tempfile
+    from PIL import Image
+    x = lambda t: {'title': f'File:{t}.jpg', 'w': 100, 'url': '', 'thumb': '', 'artist': '', 'page': t, 'lic': 'CC0', 'licurl': ''}
+    f = lambda t: f"dazai-{hashlib.md5(f'File:{t}.jpg'.encode()).hexdigest()[:6]}.jpg"
+    with tempfile.TemporaryDirectory() as d:
+        w = lambda p, s: open(f'{d}/{p}', 'w', encoding='utf-8').write(s); os.mkdir(f'{d}/img')
+        for t in 'ab': Image.new('RGB', (8, 8)).save(f'{d}/{t}.jpg')
+        old = {'太宰治': [{'file': f('a'), 'cap': '旧'}, {'file': 'z.jpg'}], '三好達治': [{'file': 'm.jpg'}]}
+        w('photos.json', json.dumps(old)); w('c.json', json.dumps({'太宰治': {'files': [x('a'), x('b')]}})); w('caps.txt', '太宰治|a.jpg|1930|新\n太宰治|b.jpg|1931|追加\n')
+        subprocess.run([sys.executable, f'{H}/photo.py', 'c.json', '.'], cwd=d, check=True, stdout=subprocess.DEVNULL)
+        new = json.load(open(f'{d}/photos.json', encoding='utf-8')); assert new['三好達治'] == old['三好達治'] and [(p['file'], p.get('cap')) for p in new['太宰治']] == [(f('a'), '新'), ('z.jpg', None), (f('b'), '追加')], new
 def test():
     g = lambda k, a, z, p='日': {'kind': k, 'start': a, 'end': z, 'start_precision': p, 'end_precision': p, 'town_lat': 35, 'town_lon': 139}
     assert stay_len({'start': 1927.0, 'end': 1928.5, 'start_precision': '月', 'end_precision': '月'})[0] == '1年6か月'
@@ -787,6 +800,7 @@ def test():
     assert learn.yen(1905) == '約1,600円' and learn.yen(1965) == '約2.5円' and set(learn.L) == {t[0] for t in TREND}
     q = ' '.join(w for _, w in GROUPS).split(); assert sorted(q) == sorted(NAMES), set(NAMES) ^ set(q)
     h = era('太宰治', 1945, True); assert '玉音放送' in h.split('<details>')[0]
+    test_photo()
     print('合格', {n: len(events(n)) for n in NAMES})
 if __name__ == '__main__':
     if sys.argv[1:] == ['test']: test()
