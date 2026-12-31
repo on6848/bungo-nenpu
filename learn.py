@@ -49,7 +49,10 @@ def trends(TREND, W, SLUG, thumb):
         s = ''.join(f'　<a href="{v}" target="_blank" rel="noopener">{site(v)}「{x}」</a>' for x, v in [(u.split('/')[-1].split('-')[0], u)] + [q for q in SRC.get(t, []) if q[1] != u])
         o += f'<li id="c{k[t]}">{S(ic)}<div class="th"><h3>{e(t)}</h3><p>{int(a)}〜{int(b)}年</p></div><div class="tb"><p class="df">{e(d)}</p>' + (f'<p class="rl">{r}</p>' if r else '') + (f'<div class="tw">{f}</div>' if f else '') + f'<details class="src"><summary>時期の決め方と出典</summary><p>{e(why)}{s}</p></details></div></li>'
     return f'<h2 class="s">潮流どうしの関係</h2>{relmap(k, TREND)}<h2 class="s">潮流ごとの解説</h2><ol class="tc">{o}</ol>'
-def year(W, n, t): return min(str(w['from'])[:4] for w in W if w['author'] == n and w.get('from') and not w.get('unverified') and w['title'].split('（')[0] == t)
+def year(W, n, t):
+    """作品の発表の年。詩集の題で登録された収録作の初出の記録は、ほかに記録がないときだけ使う"""
+    q = [w for w in W if w['author'] == n and w.get('from') and not w.get('unverified') and w['title'].split('（')[0] == t]
+    return min(str(w['from'])[:4] for w in [w for w in q if not ('初出欄：' in (w.get('note') or '') and '収録作' in w['note'])] or q)
 def relmap(k, TREND):
     """上から下へ年代順。自然主義に反発した潮流を 1 本の線にまとめる"""
     P = {'啓蒙期の文学': (66, 30), '写実主義': (66, 104), '写生（俳句・短歌の革新）': (222, 104), '自然主義': (66, 190), '余裕派・高踏派': (222, 190), '耽美派': (222, 250), '白樺派': (222, 310), '新現実主義・新思潮派': (222, 370), '新感覚派': (222, 430), 'プロレタリア文学': (378, 430), '新興芸術派': (222, 490), '日本浪曼派': (222, 550)}
