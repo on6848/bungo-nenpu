@@ -797,6 +797,7 @@ def test():
     k = same_town('夏目漱石', next(s for s in P['夏目漱石'] if '愚陀仏庵' in s['detail'])); assert [m for m, _ in k['同じ時期']] == ['正岡子規'], k.keys()
     assert years([{'start': 1890.5, 'end': 1891.2}, {'start': 1892, 'end': None}, {'start': 1900, 'end': 1901}]) == '1890〜1892年、1900〜1901年'
     for t in TREND: assert set(learn.L[t[0]][3]) <= set(t[5].split()) and all(t[1] - 1 <= int(learn.year(W, n, w)) <= t[4] + 1 for n, w in learn.L[t[0]][3].items()), t[0]   # 解説の作品は、その潮流の人の、その時期の作品
+    assert [learn.year(W, *x) for x in (('萩原朔太郎', '月に吠える'), ('三好達治', '艸千里'), ('梶井基次郎', '檸檬'))] == ['1917', '1939', '1925']   # 詩集は収録作の初出でなく刊行の年
     assert learn.yen(1905) == '約1,600円' and learn.yen(1965) == '約2.5円' and set(learn.L) == {t[0] for t in TREND}
     q = ' '.join(w for _, w in GROUPS).split(); assert sorted(q) == sorted(NAMES), set(NAMES) ^ set(q)
     h = era('太宰治', 1945, True); assert '玉音放送' in h.split('<details>')[0]
